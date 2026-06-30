@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4b0002/SBCK/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十
+  hash: sha256:fc7edd399a5c4b93723eb0c091bf64e56e24c30195c1519067c68513a4d2c8fb
+metadata:
+  title: 蔡中郎集
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-08-30 11:47:54.087025'
+  source:
+    repository: kanripo
+    path: KR4b0002/KR4b0002_002.txt
+  image_base_urls:
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:d5477e5dbb41e42a6a535088de1f2b63f7f7412f8412b762d5904f6f2ba2bf9e

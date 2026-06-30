@@ -1,0 +1,1390 @@
+canonical_identifier: bkk:krp/KR4b0002/bkk/v1/markers/5
+seq: 5
+markers:
+  front:
+  - {type: variant, offset: 0, length: 696, content: 蔡中郎集卷五光武濟陽宮碑惟漢再受命曰世祖光武皇帝考南頓君初為濟陽令濟陽有武帝行過宮常封閉帝將生考以令舍下溼開宮後殿居之建平元年十二月甲子夜帝生時有赤光室中皆明使卜者王長卜之長曰此善事不可言歲有嘉禾一莖九穗長于凡禾因為尊諱王室中微哀平短祚姦臣王莽媮有神器十有八年罪成惡熟天人致誅帝乃龍見白水淵躍昆滍破前隊之眾殄二公之師牧兵略地經營河朔戮力戎功翼戴更始義不即命帝位闕焉于是群公諸將據河洛之文協符瑞之珍僉曰曆數在帝踐祚允宜乃以建武元年六月乙未即位鄗縣之陽五成之陌祀漢配天不失舊物享國三十有六年方內乂安蠻夷率服巡狩泰山禪梁父皇代之遐迹帝者之上儀罔不畢舉道德餘慶延于無窮先民有言樂樂其所自生而禮不忘其本是以虞稱媯汭姬美周原皇天乃眷神宮實始于此厥迹邈哉所謂神麗顯融越不可尚小臣河南尹鞏瑋先祖銀艾封侯歷世卿尹受漢厚恩瑋以商箕餘烈郡舉孝廉為大官丞來在濟陽願見神宮追惟桑梓襃述之義用敢作頌赫矣炎光爰耀其輝篤生聖皇二漢之微稽度乾則誕育靈姿黃孼作慝篡握天機帝赫斯怒爰整其師應期潛見扶陽而飛禍亂克定群凶殄夷匡復帝載萬國以綏巡于四岳展義省方登封降禪升中于皇爰茲初基天命孔彰子子孫孫保之無疆太尉汝南李公碑公諱咸字元卓汝南西平人蓋秦將李信之後孝武大將軍廣之冑也枝流葉布家于茲土文武繼踵世為著姓曾祖父江夏太守伯父東郡太守公受純懿之資萃忠清之節夙夜嚴慄孝配大舜敦詩書而悅禮樂觀天文而察地理明略兼動與神合契抗流行操邁伯夷色過孔父舉孝廉除郎中光祿茂才遷衛國公相授高密令勤恤民隱政成功簡遷徐州刺吏百司震肅饕餮風靡惡直醜正公事去官帝念其勤家被榮命漁陽太守還遷度遼將軍協德魏絳和戎綏邊徵河南尹母憂乞行服闋奔命孝和皇帝時機密久缺百僚僉允詔, SBCK: ''}
+  - {type: variant, offset: 0, length: 0, content: '', WYG: 欽定四庫全書}
+  - {type: page-break, offset: 0, content: '', id: KR4b0002_WYG_005-1a, image: WYG1063/WYG1063-0195a.png}
+  - {type: variant, offset: 0, length: 0, content: '', krp: 欽定四庫全書}
+  body:
+  - {type: variant, offset: 4, length: 1, content: 卷, WYG: 巻}
+  - {type: variant, offset: 4, length: 1, content: 卷, krp: 巻}
+  - {type: xml-element, offset: 6, content: '', id: KR4b0002_CHANT_005-bkkxmlele1}
+  - {type: 'tls:seg', offset: 6, content: '', id: KR4b0002_CHANT_005-1a.1}
+  - {type: 'tls:seg', offset: 6, content: '', id: KR4b0002_CHANT_005-1a.2}
+  - {type: punctuation, offset: 6, content: 《, id: KR4b0002_CHANT_005-bkkpn1}
+  - {type: variant, offset: 6, length: 0, content: '', WYG: 漢蔡邕撰陳太丘碑先生諱實字仲弓潁川許昌人也含元精之和應期運之數兼資九徳總修百行於郷黨則恂恂焉斌斌焉善誘善導仁而愛人使夫少長咸安懷之其為道也用行舍藏進退可度不徼許以干時不遷怒以臨下四為郡功曺五辟豫州六辟三府再辟大將軍宰聞喜半嵗太丘一年徳務中庸教敦不肅政以禮成化行有謐㑹遭黨事禁錮二十年樂天知命澹然自逸交不諂上愛不黷下見幾而作不俟終日及文書赦宥時年已七十遂隠丘山懸車告老四門備禮閒心静居大將軍何公司徒袁公前後招辟使人曉諭云欲特表便可入踐常伯超補三事佩紆金紫光國垂勲先生曰絶望已久餙巾待期而已皆遂不至𢎞農楊公東海陳公每在衮職羣僚賀之皆舉手曰潁川陳君命世絕倫大位未躋慙於文仲竊位之負故時人髙其徳重於公相之位也年八十有三中平三年八月丙子遭疾而終臨没顧命留葬所卒時服素棺槨財周襯䘮事惟約用過乎儉羣公百僚莫不咨嗟巖藪知名失聲揮涕大將軍弔祠錫以嘉諡曰徵士陳君禀岳凟之精苞靈曜之純天不憗遺一老俾屏我王梁崩哲萎於時靡憲縉紳儒林論徳謀績諡曰文範先生傳曰郁郁乎文哉書曰洪範九疇彜倫攸叙文為徳表範為士則存誨沒號不亦宜乎三公遣令史祭以中牢刺史敬弔太守南陽曺府君命官作誄曰赫矣陳君命世是生含光醇徳為士作程資始既正守終又令奉禮而沒休矣清聲遣官屬掾吏前後赴㑹刋石作銘府丞與比縣會塟荀慈明韓元長等五百餘人緦麻設位哀以送之逺近會塟千人以上河南尹种府君臨郡追歎功徳述錄高行以為逺近鮮能及之重部大掾以成斯銘可謂存榮沒哀死而不朽者也乃作銘曰峩峩崇岳吐符降神於皇先生抱寳懐珍如何昊穹既喪斯文微言圯絶來者曷聞交交黄鳥爰集於棘命不可贖哀有何極陳太丘廟碑銘維中平五年春三月癸未豫州刺史典以褒功述徳政之大經是以作諡封墓興於周禮衛鼎晉銘其昭有實故太丘長潁川許昌陳實字仲弓含聖哲之清和盡人才之上美光明配於日月廣大資乎天地辟四府宰三城神化著於民物形表圖於丹青巍巍乎其不可尚也洋洋乎其不可測也儉約違時懸車致仕徵辟交至遂不屑就春秋八十有三寢疾而終大將軍賜諡羣后建碑國人立廟先生有二子季方元方皆命世希有繼期特立季方盛年早亡亦圖容加謚元方在喪毁瘁消形嘔血純孝過哀率禮不越於時嘉異畫像郡國欽盛徳之休明懿鍾鼎之碩義乃樹碑鐫石垂世寵光詞曰於皇先王冠耀八荒闡徳之宇探道之綱繼期立表以訓四方惟亮天工羣生之望高明允實有馥其芳載徳奕世休有烈光欽慕在人舊有憲章過牧斯州庻奉清塵棄予而邁靡瞻靡聞嗟我懷矣曷所咨詢告哀金石式昭其勤文範先生陳仲弓銘君諱實字仲弓潁川許人也其先出於有虞氏中葉當周之盛徳有媯滿者武王配以大姬而封諸太昊之墟是為陳胡公春秋之末失其爵土遂以國氏焉世篤懿徳令聞丕顯君膺皇靈之清和受明哲之上姿憑先民之遐迹秉𤣥妙之淑行投足而襲其軌施舍而合其量夫其仁愛温柔足以孕育羣生廣大寛裕足以包覆無方剛毅强固足以威暴矯邪正身體化足以陶冶世人先生有四徳者故言斯可象静斯可效是以邦之子弟遐方後生莫不同情瞻仰由其模範從其趣尚戾很斯和爭訟化讓雖嚴威猛政廹以刑戮未若先生潛導之速也其立朝事上也恭順貞厲含章直方無顯諌以彰直不割高而引長常幹州郡腹心之任義則進之以達道否則退之以光操然後徳立名宣葢於當世辟司徒府納規陳謀匡弼三事人用昭明台階允寧遷聞喜長清風暢於所漸儉節溢於監司郡政有錯爭之不從即解綬去復辟太尉府遷太丘長民之治情斂慾反於端懿者猶草木之偃於翔風百卉之挺於春陽也以所執不協所屬色斯舉矣不俟終日辟大將軍府道之行廢有分於命乃罹密網以就禁錮潛伏不試十有八年大忌蠲除舉賢良方正大將軍司徒並辟君曰七十有懸車之禮况我過諸遂不應其命容止法度老而彌壯凡所履行事類博審不可勝數畧舉首目具實錄記在乎其傳春秋八十有三中平三年八月丙子卒大將軍三公使御屬徃弔祠㑹塟作誄謚曰文範先生刺史太守樹碑頌徳許令以下至於國人立廟舊邑四時烝嘗歡哀承祀其如祖禰先生存獲重稱亡歆血食修行於已得斯於人固上世之所罕有前哲之所不過也孤嗣紀銜恤在疚敢錄言行終始所守乃有二三友生咨度禮則咸曰君化道神速行於有國法施於民祀典所宗鄉人之祠非此遺孤所得専也昔者先生甚樂兹土築室講誨精靈所寧紀順奉雅意遂定兆域宜有銘勒表墳墓俾後生之歌詠徳音者知丘封之存斯也乃作銘曰於熈文考天授𢎞造淵𤣥其深巍峩其高剛而無虐柔而不撓誕鋪模憲示世作教君之誨矣民胥效矣道行斯進發乃斯止鮮我顯泰旣多幽否舍榮取辱湼而不緇徳之休明賤不為恥超邈其猷莫與方軌郭有道林宗碑先生名泰字林宗太原界休人也其先出自有周王季之穆有虢叔者實有懿徳文王咨焉建國命氏或謂之郭即其後也先生誕膺天衷聰睿明哲孝友温恭仁篤柔惠夫其器量𢎞深姿度廣大浩浩焉汪汪焉奥夫不可測已若乃砥節礪行直道正辭貞固足以幹事隠括足以矯時遂考覽六籍探綜圖緯周流華夏游集帝學收文武之將墜拯㣲言之未絶於時纓緌之徒紳佩之士望形表而景附聆嘉聲而響和者猶百川之歸巨海鱗介之宗龜龍也時乃潛隠衡門收朋勤誨童䝉賴焉用祛其蔽州郡聞徳虛已備禮莫之能致羣公休之遂辟司徒掾又舉有道皆以疾辭將蹈洪崖之遐迹紹巢由之絶軌翔區外以舒翼超天衢之高峙禀命不融享年四十有三以建寧二年正月乙亥卒凡我四方同好之人永懷哀悼靡所置念乃相與推先生之徳以圖不朽之事僉以為先民既沒而徳音猶存者亦頼之於紀述也今其如何而闕斯禮於是建碑表墓昭銘景行俾芳烈奮乎百世令聞顯於無窮其詞曰於休先生明徳通𤣥純懿淑靈受之自天崇壯幽濬如山如淵禮樂是悅詩書是敦匪惟摭華乃尋厥根宫牆重仞允得其門懿乎其純確乎其操洋洋搢紳言觀其高棲遲泌丘善誘能教赫赫三事幾行其招委辭召貢保此清妙降年不永民斯悲悼爰勒兹銘摛其光耀嗟爾来世是則是效}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-1b, image: WYG1063/WYG1063-0195b.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-2a, image: WYG1063/WYG1063-0196a.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-2b, image: WYG1063/WYG1063-0196b.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-3a, image: WYG1063/WYG1063-0196c.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-3b, image: WYG1063/WYG1063-0196d.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-4a, image: WYG1063/WYG1063-0197a.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-4b, image: WYG1063/WYG1063-0197b.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-5a, image: WYG1063/WYG1063-0197c.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-5b, image: WYG1063/WYG1063-0197d.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-6a, image: WYG1063/WYG1063-0198a.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-6b, image: WYG1063/WYG1063-0198b.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-7a, image: WYG1063/WYG1063-0198c.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-7b, image: WYG1063/WYG1063-0198d.png}
+  - {type: page-break, offset: 6, content: '', id: KR4b0002_WYG_005-8a, image: WYG1063/WYG1063-0199a.png}
+  - {type: variant, offset: 6, length: 0, content: '', krp: 漢蔡邕撰陳太丘碑先生諱實字仲弓潁川許昌人也含元精之和應期運之數兼資九徳總修百行於郷黨則恂恂焉斌斌焉善誘善導仁而愛人使夫少長咸安懷之其為道也用行舍藏進退可度不徼許以干時不遷怒以臨下四為郡功曺五辟豫州六辟三府再辟大將軍宰聞喜半嵗太丘一年徳務中庸教敦不肅政以禮成化行有謐㑹遭黨事禁錮二十年樂天知命澹然自逸交不諂上愛不黷下見幾而作不俟終日及文書赦宥時年已七十遂隠丘山懸車告老四門備禮閒心静居大將軍何公司徒袁公前後招辟使人曉諭云欲特表便可入踐常伯超補三事佩紆金紫光國垂勲先生曰絶望已久餙巾待期而已皆遂不至𢎞農楊公東海陳公每在衮職羣僚賀之皆舉手曰潁川陳君命世絕倫大位未躋慙於文仲竊位之負故時人髙其徳重於公相之位也年八十有三中平三年八月丙子遭疾而終臨没顧命留葬所卒時服素棺槨財周襯䘮事惟約用過乎儉羣公百僚莫不咨嗟巖藪知名失聲揮涕大將軍弔祠錫以嘉諡曰徵士陳君禀岳凟之精苞靈曜之純天不憗遺一老俾屏我王梁崩哲萎於時靡憲縉紳儒林論徳謀績諡曰文範先生傳曰郁郁乎文哉書曰洪範九疇彜倫攸叙文為徳表範為士則存誨沒號不亦宜乎三公遣令史祭以中牢刺史敬弔太守南陽曺府君命官作誄曰赫矣陳君命世是生含光醇徳為士作程資始既正守終又令奉禮而沒休矣清聲遣官屬掾吏前後赴㑹刋石作銘府丞與比縣會塟荀慈明韓元長等五百餘人緦麻設位哀以送之逺近會塟千人以上河南尹种府君臨郡追歎功徳述錄高行以為逺近鮮能及之重部大掾以成斯銘可謂存榮沒哀死而不朽者也乃作銘曰峩峩崇岳吐符降神於皇先生抱寳懐珍如何昊穹既喪斯文微言圯絶來者曷聞交交黄鳥爰集於棘命不可贖哀有何極陳太丘廟碑銘維中平五年春三月癸未豫州刺史典以褒功述徳政之大經是以作諡封墓興於周禮衛鼎晉銘其昭有實故太丘長潁川許昌陳實字仲弓含聖哲之清和盡人才之上美光明配於日月廣大資乎天地辟四府宰三城神化著於民物形表圖於丹青巍巍乎其不可尚也洋洋乎其不可測也儉約違時懸車致仕徵辟交至遂不屑就春秋八十有三寢疾而終大將軍賜諡羣后建碑國人立廟先生有二子季方元方皆命世希有繼期特立季方盛年早亡亦圖容加謚元方在喪毁瘁消形嘔血純孝過哀率禮不越於時嘉異畫像郡國欽盛徳之休明懿鍾鼎之碩義乃樹碑鐫石垂世寵光詞曰於皇先王冠耀八荒闡徳之宇探道之綱繼期立表以訓四方惟亮天工羣生之望高明允實有馥其芳載徳奕世休有烈光欽慕在人舊有憲章過牧斯州庻奉清塵棄予而邁靡瞻靡聞嗟我懷矣曷所咨詢告哀金石式昭其勤文範先生陳仲弓銘君諱實字仲弓潁川許人也其先出於有虞氏中葉當周之盛徳有媯滿者武王配以大姬而封諸太昊之墟是為陳胡公春秋之末失其爵土遂以國氏焉世篤懿徳令聞丕顯君膺皇靈之清和受明哲之上姿憑先民之遐迹秉𤣥妙之淑行投足而襲其軌施舍而合其量夫其仁愛温柔足以孕育羣生廣大寛裕足以包覆無方剛毅强固足以威暴矯邪正身體化足以陶冶世人先生有四徳者故言斯可象静斯可效是以邦之子弟遐方後生莫不同情瞻仰由其模範從其趣尚戾很斯和爭訟化讓雖嚴威猛政廹以刑戮未若先生潛導之速也其立朝事上也恭順貞厲含章直方無顯諌以彰直不割高而引長常幹州郡腹心之任義則進之以達道否則退之以光操然後徳立名宣葢於當世辟司徒府納規陳謀匡弼三事人用昭明台階允寧遷聞喜長清風暢於所漸儉節溢於監司郡政有錯爭之不從即解綬去復辟太尉府遷太丘長民之治情斂慾反於端懿者猶草木之偃於翔風百卉之挺於春陽也以所執不協所屬色斯舉矣不俟終日辟大將軍府道之行廢有分於命乃罹密網以就禁錮潛伏不試十有八年大忌蠲除舉賢良方正大將軍司徒並辟君曰七十有懸車之禮况我過諸遂不應其命容止法度老而彌壯凡所履行事類博審不可勝數畧舉首目具實錄記在乎其傳春秋八十有三中平三年八月丙子卒大將軍三公使御屬徃弔祠㑹塟作誄謚曰文範先生刺史太守樹碑頌徳許令以下至於國人立廟舊邑四時烝嘗歡哀承祀其如祖禰先生存獲重稱亡歆血食修行於已得斯於人固上世之所罕有前哲之所不過也孤嗣紀銜恤在疚敢錄言行終始所守乃有二三友生咨度禮則咸曰君化道神速行於有國法施於民祀典所宗鄉人之祠非此遺孤所得専也昔者先生甚樂兹土築室講誨精靈所寧紀順奉雅意遂定兆域宜有銘勒表墳墓俾後生之歌詠徳音者知丘封之存斯也乃作銘曰於熈文考天授𢎞造淵𤣥其深巍峩其高剛而無虐柔而不撓誕鋪模憲示世作教君之誨矣民胥效矣道行斯進發乃斯止鮮我顯泰旣多幽否舍榮取辱湼而不緇徳之休明賤不為恥超邈其猷莫與方軌郭有道林宗碑先生名泰字林宗太原界休人也其先出自有周王季之穆有虢叔者實有懿徳文王咨焉建國命氏或謂之郭即其後也先生誕膺天衷聰睿明哲孝友温恭仁篤柔惠夫其器量𢎞深姿度廣大浩浩焉汪汪焉奥夫不可測已若乃砥節礪行直道正辭貞固足以幹事隠括足以矯時遂考覽六籍探綜圖緯周流華夏游集帝學收文武之將墜拯㣲言之未絶於時纓緌之徒紳佩之士望形表而景附聆嘉聲而響和者猶百川之歸巨海鱗介之宗龜龍也時乃潛隠衡門收朋勤誨童䝉賴焉用祛其蔽州郡聞徳虛已備禮莫之能致羣公休之遂辟司徒掾又舉有道皆以疾辭將蹈洪崖之遐迹紹巢由之絶軌翔區外以舒翼超天衢之高峙禀命不融享年四十有三以建寧二年正月乙亥卒凡我四方同好之人永懷哀悼靡所置念乃相與推先生之徳以圖不朽之事僉以為先民既沒而徳音猶存者亦頼之於紀述也今其如何而闕斯禮於是建碑表墓昭銘景行俾芳烈奮乎百世令聞顯於無窮其詞曰於休先生明徳通𤣥純懿淑靈受之自天崇壯幽濬如山如淵禮樂是悅詩書是敦匪惟摭華乃尋厥根宫牆重仞允得其門懿乎其純確乎其操洋洋搢紳言觀其高棲遲泌丘善誘能教赫赫三事幾行其招委辭召貢保此清妙降年不永民斯悲悼爰勒兹銘摛其光耀嗟爾来世是則是效}
+  - {type: variant, offset: 10, length: 1, content: 宮, WYG: 宫}
+  - {type: variant, offset: 10, length: 1, content: 宮, krp: 宫}
+  - {type: punctuation, offset: 12, content: 》, id: KR4b0002_CHANT_005-bkkpn2}
+  - {type: xml-element, offset: 12, content: '', id: KR4b0002_CHANT_005-bkkxmlele2}
+  - {type: xml-element, offset: 12, content: '', id: KR4b0002_CHANT_005-bkkxmlele3}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR4b0002_CHANT_005-1a.3}
+  - {type: punctuation, offset: 17, content: ，, id: KR4b0002_CHANT_005-bkkpn3}
+  - {type: 'tls:seg', offset: 17, content: '', id: KR4b0002_CHANT_005-1a.4}
+  - {type: punctuation, offset: 18, content: ：, id: KR4b0002_CHANT_005-bkkpn4}
+  - {type: 'tls:seg', offset: 18, content: '', id: KR4b0002_CHANT_005-1a.5}
+  - {type: punctuation, offset: 24, content: ，, id: KR4b0002_CHANT_005-bkkpn5}
+  - {type: 'tls:seg', offset: 24, content: '', id: KR4b0002_CHANT_005-1a.6}
+  - {type: punctuation, offset: 28, content: ，, id: KR4b0002_CHANT_005-bkkpn6}
+  - {type: 'tls:seg', offset: 28, content: '', id: KR4b0002_CHANT_005-1a.7}
+  - {type: punctuation, offset: 33, content: ，, id: KR4b0002_CHANT_005-bkkpn7}
+  - {type: 'tls:seg', offset: 33, content: '', id: KR4b0002_CHANT_005-1a.8}
+  - {type: variant, offset: 40, length: 1, content: 宮, WYG: 宫}
+  - {type: variant, offset: 40, length: 1, content: 宮, krp: 宫}
+  - {type: punctuation, offset: 41, content: ，, id: KR4b0002_CHANT_005-bkkpn8}
+  - {type: 'tls:seg', offset: 41, content: '', id: KR4b0002_CHANT_005-1a.9}
+  - {type: punctuation, offset: 44, content: ，, id: KR4b0002_CHANT_005-bkkpn9}
+  - {type: 'tls:seg', offset: 44, content: '', id: KR4b0002_CHANT_005-1a.10}
+  - {type: punctuation, offset: 47, content: ，, id: KR4b0002_CHANT_005-bkkpn10}
+  - {type: 'tls:seg', offset: 47, content: '', id: KR4b0002_CHANT_005-1a.11}
+  - {type: variant, offset: 52, length: 1, content: 溼, WYG: 濕}
+  - {type: variant, offset: 52, length: 1, content: 溼, krp: 濕}
+  - {type: punctuation, offset: 53, content: 。, id: KR4b0002_CHANT_005-bkkpn11}
+  - {type: 'tls:seg', offset: 53, content: '', id: KR4b0002_CHANT_005-1a.12}
+  - {type: variant, offset: 54, length: 1, content: 宮, WYG: 宫}
+  - {type: variant, offset: 54, length: 1, content: 宮, krp: 宫}
+  - {type: punctuation, offset: 59, content: 。, id: KR4b0002_CHANT_005-bkkpn12}
+  - {type: 'tls:seg', offset: 59, content: '', id: KR4b0002_CHANT_005-1a.13}
+  - {type: punctuation, offset: 69, content: ，, id: KR4b0002_CHANT_005-bkkpn13}
+  - {type: 'tls:seg', offset: 69, content: '', id: KR4b0002_CHANT_005-1a.14}
+  - {type: punctuation, offset: 71, content: ，, id: KR4b0002_CHANT_005-bkkpn14}
+  - {type: 'tls:seg', offset: 71, content: '', id: KR4b0002_CHANT_005-1a.15}
+  - {type: variant, offset: 74, length: 1, content: 光, WYG: 灮}
+  - {type: variant, offset: 74, length: 1, content: 光, krp: 灮}
+  - {type: punctuation, offset: 75, content: ，, id: KR4b0002_CHANT_005-bkkpn15}
+  - {type: 'tls:seg', offset: 75, content: '', id: KR4b0002_CHANT_005-1a.16}
+  - {type: punctuation, offset: 79, content: ，, id: KR4b0002_CHANT_005-bkkpn16}
+  - {type: 'tls:seg', offset: 79, content: '', id: KR4b0002_CHANT_005-1a.17}
+  - {type: punctuation, offset: 86, content: 。, id: KR4b0002_CHANT_005-bkkpn17}
+  - {type: 'tls:seg', offset: 86, content: '', id: KR4b0002_CHANT_005-1a.18}
+  - {type: punctuation, offset: 88, content: ：, id: KR4b0002_CHANT_005-bkkpn18}
+  - {type: 'tls:seg', offset: 88, content: '', id: KR4b0002_CHANT_005-1a.19}
+  - {type: punctuation, offset: 88, content: 「, id: KR4b0002_CHANT_005-bkkpn19}
+  - {type: punctuation, offset: 91, content: ，, id: KR4b0002_CHANT_005-bkkpn20}
+  - {type: 'tls:seg', offset: 91, content: '', id: KR4b0002_CHANT_005-1a.20}
+  - {type: punctuation, offset: 94, content: 。, id: KR4b0002_CHANT_005-bkkpn21}
+  - {type: punctuation, offset: 94, content: 」, id: KR4b0002_CHANT_005-bkkpn22}
+  - {type: 'tls:seg', offset: 94, content: '', id: KR4b0002_CHANT_005-1a.21}
+  - {type: variant, offset: 94, length: 1, content: 歲, WYG: 嵗}
+  - {type: variant, offset: 94, length: 1, content: 歲, krp: 嵗}
+  - {type: punctuation, offset: 98, content: ，, id: KR4b0002_CHANT_005-bkkpn23}
+  - {type: 'tls:seg', offset: 98, content: '', id: KR4b0002_CHANT_005-1a.22}
+  - {type: variant, offset: 100, length: 0, content: '', WYG: 生}
+  - {type: variant, offset: 100, length: 0, content: '', krp: 生}
+  - {type: variant, offset: 101, length: 1, content: 穗, WYG: 穂}
+  - {type: variant, offset: 101, length: 1, content: 穗, krp: 穂}
+  - {type: punctuation, offset: 102, content: ，, id: KR4b0002_CHANT_005-bkkpn24}
+  - {type: 'tls:seg', offset: 102, content: '', id: KR4b0002_CHANT_005-1a.23}
+  - {type: variant, offset: 103, length: 1, content: 于, WYG: 於}
+  - {type: variant, offset: 103, length: 1, content: 于, krp: 於}
+  - {type: punctuation, offset: 106, content: ，, id: KR4b0002_CHANT_005-bkkpn25}
+  - {type: 'tls:seg', offset: 106, content: '', id: KR4b0002_CHANT_005-1a.24}
+  - {type: punctuation, offset: 110, content: 。, id: KR4b0002_CHANT_005-bkkpn26}
+  - {type: 'tls:seg', offset: 110, content: '', id: KR4b0002_CHANT_005-1a.25}
+  - {type: punctuation, offset: 114, content: ，, id: KR4b0002_CHANT_005-bkkpn27}
+  - {type: 'tls:seg', offset: 114, content: '', id: KR4b0002_CHANT_005-1a.26}
+  - {type: punctuation, offset: 118, content: 。, id: KR4b0002_CHANT_005-bkkpn28}
+  - {type: 'tls:seg', offset: 118, content: '', id: KR4b0002_CHANT_005-1a.27}
+  - {type: variant, offset: 122, length: 1, content: 媮, WYG: 偷}
+  - {type: variant, offset: 122, length: 1, content: 媮, krp: 偷}
+  - {type: substitution, offset: 122, original: 媮, replacement: 偷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1102}}
+  - {type: punctuation, offset: 130, content: ，, id: KR4b0002_CHANT_005-bkkpn29}
+  - {type: 'tls:seg', offset: 130, content: '', id: KR4b0002_CHANT_005-1a.28}
+  - {type: punctuation, offset: 134, content: ，, id: KR4b0002_CHANT_005-bkkpn30}
+  - {type: 'tls:seg', offset: 134, content: '', id: KR4b0002_CHANT_005-1a.29}
+  - {type: punctuation, offset: 138, content: 。, id: KR4b0002_CHANT_005-bkkpn31}
+  - {type: 'tls:seg', offset: 138, content: '', id: KR4b0002_CHANT_005-1a.30}
+  - {type: punctuation, offset: 144, content: ，, id: KR4b0002_CHANT_005-bkkpn32}
+  - {type: 'tls:seg', offset: 144, content: '', id: KR4b0002_CHANT_005-1a.31}
+  - {type: variant, offset: 147, length: 1, content: 滍, WYG: 上}
+  - {type: variant, offset: 147, length: 1, content: 滍, krp: 上}
+  - {type: punctuation, offset: 148, content: 。, id: KR4b0002_CHANT_005-bkkpn33}
+  - {type: 'tls:seg', offset: 148, content: '', id: KR4b0002_CHANT_005-1a.32}
+  - {type: variant, offset: 152, length: 1, content: 眾, WYG: 衆}
+  - {type: variant, offset: 152, length: 1, content: 眾, krp: 衆}
+  - {type: substitution, offset: 152, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 153, content: ，, id: KR4b0002_CHANT_005-bkkpn34}
+  - {type: 'tls:seg', offset: 153, content: '', id: KR4b0002_CHANT_005-1a.33}
+  - {type: variant, offset: 153, length: 1, content: 殄, WYG: 彌}
+  - {type: variant, offset: 153, length: 1, content: 殄, krp: 彌}
+  - {type: punctuation, offset: 158, content: 。, id: KR4b0002_CHANT_005-bkkpn35}
+  - {type: 'tls:seg', offset: 158, content: '', id: KR4b0002_CHANT_005-1a.34}
+  - {type: variant, offset: 158, length: 1, content: 牧, WYG: 收}
+  - {type: page-break, offset: 158, content: '', id: KR4b0002_WYG_005-8b, image: WYG1063/WYG1063-0199b.png}
+  - {type: variant, offset: 158, length: 1, content: 牧, krp: 收}
+  - {type: variant, offset: 160, length: 1, content: 略, WYG: 畧}
+  - {type: variant, offset: 160, length: 1, content: 略, krp: 畧}
+  - {type: punctuation, offset: 162, content: ，, id: KR4b0002_CHANT_005-bkkpn36}
+  - {type: 'tls:seg', offset: 162, content: '', id: KR4b0002_CHANT_005-1a.35}
+  - {type: punctuation, offset: 166, content: 。, id: KR4b0002_CHANT_005-bkkpn37}
+  - {type: 'tls:seg', offset: 166, content: '', id: KR4b0002_CHANT_005-1a.36}
+  - {type: punctuation, offset: 170, content: ，, id: KR4b0002_CHANT_005-bkkpn38}
+  - {type: 'tls:seg', offset: 170, content: '', id: KR4b0002_CHANT_005-1a.37}
+  - {type: punctuation, offset: 174, content: ，, id: KR4b0002_CHANT_005-bkkpn39}
+  - {type: 'tls:seg', offset: 174, content: '', id: KR4b0002_CHANT_005-1a.38}
+  - {type: variant, offset: 174, length: 1, content: 義, WYG: 又}
+  - {type: variant, offset: 174, length: 1, content: 義, krp: 又}
+  - {type: punctuation, offset: 178, content: ，, id: KR4b0002_CHANT_005-bkkpn40}
+  - {type: 'tls:seg', offset: 178, content: '', id: KR4b0002_CHANT_005-1a.39}
+  - {type: punctuation, offset: 182, content: 。, id: KR4b0002_CHANT_005-bkkpn41}
+  - {type: 'tls:seg', offset: 182, content: '', id: KR4b0002_CHANT_005-1a.40}
+  - {type: variant, offset: 182, length: 1, content: 于, WYG: 於}
+  - {type: variant, offset: 182, length: 1, content: 于, krp: 於}
+  - {type: variant, offset: 184, length: 1, content: 群, WYG: 羣}
+  - {type: variant, offset: 184, length: 1, content: 群, krp: 羣}
+  - {type: substitution, offset: 184, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
+  - {type: punctuation, offset: 190, content: 、, id: KR4b0002_CHANT_005-bkkpn42}
+  - {type: punctuation, offset: 193, content: ，, id: KR4b0002_CHANT_005-bkkpn43}
+  - {type: 'tls:seg', offset: 193, content: '', id: KR4b0002_CHANT_005-1a.41}
+  - {type: variant, offset: 193, length: 1, content: 協, WYG: 叶}
+  - {type: variant, offset: 193, length: 1, content: 協, krp: 叶}
+  - {type: punctuation, offset: 198, content: 。, id: KR4b0002_CHANT_005-bkkpn44}
+  - {type: 'tls:seg', offset: 198, content: '', id: KR4b0002_CHANT_005-1a.42}
+  - {type: punctuation, offset: 200, content: ：, id: KR4b0002_CHANT_005-bkkpn45}
+  - {type: 'tls:seg', offset: 200, content: '', id: KR4b0002_CHANT_005-1a.43}
+  - {type: variant, offset: 200, length: 1, content: 曆, WYG: 厯}
+  - {type: variant, offset: 200, length: 1, content: 曆, krp: 厯}
+  - {type: punctuation, offset: 204, content: ，, id: KR4b0002_CHANT_005-bkkpn46}
+  - {type: 'tls:seg', offset: 204, content: '', id: KR4b0002_CHANT_005-1a.44}
+  - {type: punctuation, offset: 208, content: 。, id: KR4b0002_CHANT_005-bkkpn47}
+  - {type: 'tls:seg', offset: 208, content: '', id: KR4b0002_CHANT_005-1a.45}
+  - {type: punctuation, offset: 218, content: ，, id: KR4b0002_CHANT_005-bkkpn48}
+  - {type: 'tls:seg', offset: 218, content: '', id: KR4b0002_CHANT_005-1a.46}
+  - {type: punctuation, offset: 224, content: 。, id: KR4b0002_CHANT_005-bkkpn49}
+  - {type: 'tls:seg', offset: 224, content: '', id: KR4b0002_CHANT_005-1a.47}
+  - {type: variant, offset: 224, length: 1, content: 五, WYG: 九}
+  - {type: variant, offset: 224, length: 1, content: 五, krp: 九}
+  - {type: variant, offset: 225, length: 1, content: 成, WYG: 域}
+  - {type: variant, offset: 225, length: 1, content: 成, krp: 域}
+  - {type: punctuation, offset: 228, content: ，, id: KR4b0002_CHANT_005-bkkpn50}
+  - {type: 'tls:seg', offset: 228, content: '', id: KR4b0002_CHANT_005-1a.48}
+  - {type: punctuation, offset: 232, content: ，, id: KR4b0002_CHANT_005-bkkpn51}
+  - {type: 'tls:seg', offset: 232, content: '', id: KR4b0002_CHANT_005-1a.49}
+  - {type: punctuation, offset: 236, content: ，, id: KR4b0002_CHANT_005-bkkpn52}
+  - {type: 'tls:seg', offset: 236, content: '', id: KR4b0002_CHANT_005-1a.50}
+  - {type: punctuation, offset: 243, content: 。, id: KR4b0002_CHANT_005-bkkpn53}
+  - {type: 'tls:seg', offset: 243, content: '', id: KR4b0002_CHANT_005-1a.51}
+  - {type: variant, offset: 244, length: 1, content: 內, WYG: 内}
+  - {type: variant, offset: 244, length: 1, content: 內, krp: 内}
+  - {type: punctuation, offset: 247, content: ，, id: KR4b0002_CHANT_005-bkkpn54}
+  - {type: 'tls:seg', offset: 247, content: '', id: KR4b0002_CHANT_005-1a.52}
+  - {type: punctuation, offset: 251, content: ，, id: KR4b0002_CHANT_005-bkkpn55}
+  - {type: 'tls:seg', offset: 251, content: '', id: KR4b0002_CHANT_005-1a.53}
+  - {type: variant, offset: 251, length: 1, content: 巡, WYG: 廵}
+  - {type: variant, offset: 251, length: 1, content: 巡, krp: 廵}
+  - {type: variant, offset: 253, length: 1, content: 泰, WYG: 太}
+  - {type: variant, offset: 253, length: 1, content: 泰, krp: 太}
+  - {type: punctuation, offset: 255, content: ，, id: KR4b0002_CHANT_005-bkkpn56}
+  - {type: 'tls:seg', offset: 255, content: '', id: KR4b0002_CHANT_005-1a.54}
+  - {type: punctuation, offset: 258, content: 、, id: KR4b0002_CHANT_005-bkkpn57}
+  - {type: punctuation, offset: 263, content: ，, id: KR4b0002_CHANT_005-bkkpn58}
+  - {type: 'tls:seg', offset: 263, content: '', id: KR4b0002_CHANT_005-1a.55}
+  - {type: punctuation, offset: 268, content: ，, id: KR4b0002_CHANT_005-bkkpn59}
+  - {type: 'tls:seg', offset: 268, content: '', id: KR4b0002_CHANT_005-1a.56}
+  - {type: punctuation, offset: 272, content: 。, id: KR4b0002_CHANT_005-bkkpn60}
+  - {type: 'tls:seg', offset: 272, content: '', id: KR4b0002_CHANT_005-1a.57}
+  - {type: variant, offset: 273, length: 1, content: 德, WYG: 徳}
+  - {type: variant, offset: 273, length: 1, content: 德, krp: 徳}
+  - {type: punctuation, offset: 276, content: ，, id: KR4b0002_CHANT_005-bkkpn61}
+  - {type: 'tls:seg', offset: 276, content: '', id: KR4b0002_CHANT_005-1a.58}
+  - {type: variant, offset: 277, length: 1, content: 于, WYG: 於}
+  - {type: variant, offset: 277, length: 1, content: 于, krp: 於}
+  - {type: punctuation, offset: 280, content: ，, id: KR4b0002_CHANT_005-bkkpn62}
+  - {type: 'tls:seg', offset: 280, content: '', id: KR4b0002_CHANT_005-1a.59}
+  - {type: punctuation, offset: 284, content: ：, id: KR4b0002_CHANT_005-bkkpn63}
+  - {type: 'tls:seg', offset: 284, content: '', id: KR4b0002_CHANT_005-1a.60}
+  - {type: punctuation, offset: 290, content: ，, id: KR4b0002_CHANT_005-bkkpn64}
+  - {type: 'tls:seg', offset: 290, content: '', id: KR4b0002_CHANT_005-1a.61}
+  - {type: punctuation, offset: 296, content: ，, id: KR4b0002_CHANT_005-bkkpn65}
+  - {type: 'tls:seg', offset: 296, content: '', id: KR4b0002_CHANT_005-1a.62}
+  - {type: punctuation, offset: 302, content: ，, id: KR4b0002_CHANT_005-bkkpn66}
+  - {type: 'tls:seg', offset: 302, content: '', id: KR4b0002_CHANT_005-1a.63}
+  - {type: punctuation, offset: 306, content: 。, id: KR4b0002_CHANT_005-bkkpn67}
+  - {type: 'tls:seg', offset: 306, content: '', id: KR4b0002_CHANT_005-1a.64}
+  - {type: punctuation, offset: 310, content: ，, id: KR4b0002_CHANT_005-bkkpn68}
+  - {type: 'tls:seg', offset: 310, content: '', id: KR4b0002_CHANT_005-1a.65}
+  - {type: variant, offset: 311, length: 1, content: 宮, WYG: 宫}
+  - {type: variant, offset: 311, length: 1, content: 宮, krp: 宫}
+  - {type: variant, offset: 314, length: 1, content: 于, WYG: 於}
+  - {type: variant, offset: 314, length: 1, content: 于, krp: 於}
+  - {type: punctuation, offset: 316, content: 。, id: KR4b0002_CHANT_005-bkkpn69}
+  - {type: 'tls:seg', offset: 316, content: '', id: KR4b0002_CHANT_005-1a.66}
+  - {type: variant, offset: 317, length: 1, content: 迹, WYG: 跡}
+  - {type: variant, offset: 317, length: 1, content: 迹, krp: 跡}
+  - {type: punctuation, offset: 320, content: ，, id: KR4b0002_CHANT_005-bkkpn70}
+  - {type: 'tls:seg', offset: 320, content: '', id: KR4b0002_CHANT_005-1a.67}
+  - {type: punctuation, offset: 326, content: ，, id: KR4b0002_CHANT_005-bkkpn71}
+  - {type: 'tls:seg', offset: 326, content: '', id: KR4b0002_CHANT_005-1a.68}
+  - {type: page-break, offset: 326, content: '', id: KR4b0002_WYG_005-9a, image: WYG1063/WYG1063-0199c.png}
+  - {type: punctuation, offset: 330, content: ，, id: KR4b0002_CHANT_005-bkkpn72}
+  - {type: 'tls:seg', offset: 330, content: '', id: KR4b0002_CHANT_005-1a.69}
+  - {type: punctuation, offset: 337, content: ，, id: KR4b0002_CHANT_005-bkkpn73}
+  - {type: 'tls:seg', offset: 337, content: '', id: KR4b0002_CHANT_005-1a.70}
+  - {type: punctuation, offset: 343, content: ，, id: KR4b0002_CHANT_005-bkkpn74}
+  - {type: 'tls:seg', offset: 343, content: '', id: KR4b0002_CHANT_005-1a.71}
+  - {type: variant, offset: 343, length: 1, content: 歷, WYG: 歴}
+  - {type: variant, offset: 343, length: 1, content: 歷, krp: 歴}
+  - {type: punctuation, offset: 347, content: ，, id: KR4b0002_CHANT_005-bkkpn75}
+  - {type: 'tls:seg', offset: 347, content: '', id: KR4b0002_CHANT_005-1a.72}
+  - {type: punctuation, offset: 351, content: ，, id: KR4b0002_CHANT_005-bkkpn76}
+  - {type: 'tls:seg', offset: 351, content: '', id: KR4b0002_CHANT_005-1a.73}
+  - {type: punctuation, offset: 357, content: 。, id: KR4b0002_CHANT_005-bkkpn77}
+  - {type: 'tls:seg', offset: 357, content: '', id: KR4b0002_CHANT_005-1a.74}
+  - {type: variant, offset: 360, length: 1, content: 廉, WYG: 亷}
+  - {type: variant, offset: 360, length: 1, content: 廉, krp: 亷}
+  - {type: punctuation, offset: 361, content: ，, id: KR4b0002_CHANT_005-bkkpn78}
+  - {type: 'tls:seg', offset: 361, content: '', id: KR4b0002_CHANT_005-1a.75}
+  - {type: punctuation, offset: 365, content: ，, id: KR4b0002_CHANT_005-bkkpn79}
+  - {type: 'tls:seg', offset: 365, content: '', id: KR4b0002_CHANT_005-1a.76}
+  - {type: variant, offset: 365, length: 1, content: 來, WYG: 来}
+  - {type: variant, offset: 365, length: 1, content: 來, krp: 来}
+  - {type: variant, offset: 366, length: 1, content: 在, WYG: 任}
+  - {type: variant, offset: 366, length: 1, content: 在, krp: 任}
+  - {type: punctuation, offset: 369, content: 。, id: KR4b0002_CHANT_005-bkkpn80}
+  - {type: 'tls:seg', offset: 369, content: '', id: KR4b0002_CHANT_005-1a.77}
+  - {type: variant, offset: 372, length: 1, content: 宮, WYG: 宫}
+  - {type: variant, offset: 372, length: 1, content: 宮, krp: 宫}
+  - {type: punctuation, offset: 373, content: ，, id: KR4b0002_CHANT_005-bkkpn81}
+  - {type: 'tls:seg', offset: 373, content: '', id: KR4b0002_CHANT_005-1a.78}
+  - {type: punctuation, offset: 377, content: 。, id: KR4b0002_CHANT_005-bkkpn82}
+  - {type: 'tls:seg', offset: 377, content: '', id: KR4b0002_CHANT_005-1a.79}
+  - {type: variant, offset: 377, length: 1, content: 襃, WYG: 褒}
+  - {type: variant, offset: 377, length: 1, content: 襃, krp: 褒}
+  - {type: substitution, offset: 377, original: 襃, replacement: 褒, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1497}}
+  - {type: variant, offset: 378, length: 1, content: 述, WYG: 實}
+  - {type: variant, offset: 378, length: 1, content: 述, krp: 實}
+  - {type: punctuation, offset: 381, content: ，, id: KR4b0002_CHANT_005-bkkpn83}
+  - {type: 'tls:seg', offset: 381, content: '', id: KR4b0002_CHANT_005-1a.80}
+  - {type: punctuation, offset: 385, content: 。, id: KR4b0002_CHANT_005-bkkpn84}
+  - {type: xml-element, offset: 385, content: '', id: KR4b0002_CHANT_005-bkkxmlele4}
+  - {type: xml-element, offset: 385, content: '', id: KR4b0002_CHANT_005-bkkxmlele5}
+  - {type: 'tls:seg', offset: 385, content: '', id: KR4b0002_CHANT_005-2a.1}
+  - {type: 'tls:seg', offset: 385, content: '', id: KR4b0002_CHANT_005-2a.2}
+  - {type: variant, offset: 385, length: 0, content: '', WYG: 頌曰}
+  - {type: variant, offset: 385, length: 0, content: '', krp: 頌曰}
+  - {type: punctuation, offset: 389, content: ，, id: KR4b0002_CHANT_005-bkkpn85}
+  - {type: 'tls:seg', offset: 389, content: '', id: KR4b0002_CHANT_005-2a.3}
+  - {type: punctuation, offset: 393, content: ，, id: KR4b0002_CHANT_005-bkkpn86}
+  - {type: 'tls:seg', offset: 393, content: '', id: KR4b0002_CHANT_005-2a.4}
+  - {type: punctuation, offset: 397, content: ，, id: KR4b0002_CHANT_005-bkkpn87}
+  - {type: 'tls:seg', offset: 397, content: '', id: KR4b0002_CHANT_005-2a.5}
+  - {type: punctuation, offset: 401, content: ，, id: KR4b0002_CHANT_005-bkkpn88}
+  - {type: 'tls:seg', offset: 401, content: '', id: KR4b0002_CHANT_005-2a.6}
+  - {type: punctuation, offset: 405, content: ，, id: KR4b0002_CHANT_005-bkkpn89}
+  - {type: 'tls:seg', offset: 405, content: '', id: KR4b0002_CHANT_005-2a.7}
+  - {type: variant, offset: 408, length: 1, content: 姿, WYG: 資}
+  - {type: variant, offset: 408, length: 1, content: 姿, krp: 資}
+  - {type: punctuation, offset: 409, content: 。, id: KR4b0002_CHANT_005-bkkpn90}
+  - {type: 'tls:seg', offset: 409, content: '', id: KR4b0002_CHANT_005-2a.8}
+  - {type: variant, offset: 409, length: 1, content: 黃, WYG: 黄}
+  - {type: variant, offset: 409, length: 1, content: 黃, krp: 黄}
+  - {type: variant, offset: 410, length: 1, content: 孼, WYG: 孽}
+  - {type: variant, offset: 410, length: 1, content: 孼, krp: 孽}
+  - {type: substitution, offset: 410, original: 孼, replacement: 孽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1558}}
+  - {type: punctuation, offset: 413, content: ，, id: KR4b0002_CHANT_005-bkkpn91}
+  - {type: 'tls:seg', offset: 413, content: '', id: KR4b0002_CHANT_005-2a.9}
+  - {type: variant, offset: 413, length: 1, content: 篡, WYG: 簒}
+  - {type: variant, offset: 413, length: 1, content: 篡, krp: 簒}
+  - {type: punctuation, offset: 417, content: 。, id: KR4b0002_CHANT_005-bkkpn92}
+  - {type: 'tls:seg', offset: 417, content: '', id: KR4b0002_CHANT_005-2a.10}
+  - {type: punctuation, offset: 421, content: ，, id: KR4b0002_CHANT_005-bkkpn93}
+  - {type: 'tls:seg', offset: 421, content: '', id: KR4b0002_CHANT_005-2a.11}
+  - {type: punctuation, offset: 425, content: 。, id: KR4b0002_CHANT_005-bkkpn94}
+  - {type: 'tls:seg', offset: 425, content: '', id: KR4b0002_CHANT_005-2a.12}
+  - {type: variant, offset: 428, length: 1, content: 見, WYG: 發}
+  - {type: variant, offset: 428, length: 1, content: 見, krp: 發}
+  - {type: punctuation, offset: 429, content: ，, id: KR4b0002_CHANT_005-bkkpn95}
+  - {type: 'tls:seg', offset: 429, content: '', id: KR4b0002_CHANT_005-2a.13}
+  - {type: punctuation, offset: 433, content: 。, id: KR4b0002_CHANT_005-bkkpn96}
+  - {type: 'tls:seg', offset: 433, content: '', id: KR4b0002_CHANT_005-2a.14}
+  - {type: punctuation, offset: 437, content: ，, id: KR4b0002_CHANT_005-bkkpn97}
+  - {type: 'tls:seg', offset: 437, content: '', id: KR4b0002_CHANT_005-2a.15}
+  - {type: variant, offset: 437, length: 1, content: 群, WYG: 羣}
+  - {type: variant, offset: 437, length: 1, content: 群, krp: 羣}
+  - {type: substitution, offset: 437, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
+  - {type: punctuation, offset: 441, content: 。, id: KR4b0002_CHANT_005-bkkpn98}
+  - {type: 'tls:seg', offset: 441, content: '', id: KR4b0002_CHANT_005-2a.16}
+  - {type: punctuation, offset: 445, content: ，, id: KR4b0002_CHANT_005-bkkpn99}
+  - {type: 'tls:seg', offset: 445, content: '', id: KR4b0002_CHANT_005-2a.17}
+  - {type: variant, offset: 448, length: 1, content: 綏, WYG: 熈}
+  - {type: variant, offset: 448, length: 1, content: 綏, krp: 熈}
+  - {type: punctuation, offset: 449, content: 。, id: KR4b0002_CHANT_005-bkkpn100}
+  - {type: 'tls:seg', offset: 449, content: '', id: KR4b0002_CHANT_005-2a.18}
+  - {type: variant, offset: 449, length: 1, content: 巡, WYG: 廵}
+  - {type: variant, offset: 449, length: 1, content: 巡, krp: 廵}
+  - {type: variant, offset: 450, length: 1, content: 于, WYG: 於}
+  - {type: variant, offset: 450, length: 1, content: 于, krp: 於}
+  - {type: substitution, offset: 452, original: 岳, replacement: 嶽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4348}}
+  - {type: punctuation, offset: 453, content: ，, id: KR4b0002_CHANT_005-bkkpn101}
+  - {type: 'tls:seg', offset: 453, content: '', id: KR4b0002_CHANT_005-2a.19}
+  - {type: punctuation, offset: 457, content: 。, id: KR4b0002_CHANT_005-bkkpn102}
+  - {type: 'tls:seg', offset: 457, content: '', id: KR4b0002_CHANT_005-2a.20}
+  - {type: punctuation, offset: 461, content: ，, id: KR4b0002_CHANT_005-bkkpn103}
+  - {type: 'tls:seg', offset: 461, content: '', id: KR4b0002_CHANT_005-2a.21}
+  - {type: variant, offset: 462, length: 0, content: '', WYG: 於}
+  - {type: variant, offset: 462, length: 0, content: '', krp: 於}
+  - {type: variant, offset: 463, length: 1, content: 于, WYG: ''}
+  - {type: variant, offset: 463, length: 1, content: 于, krp: ''}
+  - {type: punctuation, offset: 465, content: 。, id: KR4b0002_CHANT_005-bkkpn104}
+  - {type: 'tls:seg', offset: 465, content: '', id: KR4b0002_CHANT_005-2a.22}
+  - {type: variant, offset: 466, length: 1, content: 茲, WYG: 兹}
+  - {type: variant, offset: 466, length: 1, content: 茲, krp: 兹}
+  - {type: punctuation, offset: 469, content: ，, id: KR4b0002_CHANT_005-bkkpn105}
+  - {type: 'tls:seg', offset: 469, content: '', id: KR4b0002_CHANT_005-2a.23}
+  - {type: punctuation, offset: 473, content: 。, id: KR4b0002_CHANT_005-bkkpn106}
+  - {type: 'tls:seg', offset: 473, content: '', id: KR4b0002_CHANT_005-2a.24}
+  - {type: punctuation, offset: 477, content: ，, id: KR4b0002_CHANT_005-bkkpn107}
+  - {type: 'tls:seg', offset: 477, content: '', id: KR4b0002_CHANT_005-2a.25}
+  - {type: punctuation, offset: 481, content: 。, id: KR4b0002_CHANT_005-bkkpn108}
+  - {type: xml-element, offset: 481, content: '', id: KR4b0002_CHANT_005-bkkxmlele6}
+  - {type: xml-element, offset: 481, content: '', id: KR4b0002_CHANT_005-bkkxmlele7}
+  - {type: 'tls:seg', offset: 481, content: '', id: KR4b0002_CHANT_005-3a.1}
+  - {type: 'tls:seg', offset: 481, content: '', id: KR4b0002_CHANT_005-3a.2}
+  - {type: punctuation, offset: 481, content: 《, id: KR4b0002_CHANT_005-bkkpn109}
+  - {type: page-break, offset: 481, content: '', id: KR4b0002_WYG_005-9b, image: WYG1063/WYG1063-0199d.png}
+  - {type: variant, offset: 483, length: 1, content: 汝, WYG: 橋公廟碑橋氏之先出自黄帝帝塟於橋山子孫咸以為氏漢興世以禮樂為業高祖諱仁位至大鴻臚列名於儒林祖侍中廣川相考東莱太守公禀性貞純㓜有𢎞姿剛而不虐威而不猛聞仁必行睹義斯居文以典術守以繼固弱冠従政當官而行刺史周公辟舉従事所部二千石受取有驗公紏發贓罪致之於理時有椒房桂戚之託周公累息公不為之動史魚之勁直山甫之不阿於是始形舉孝亷除郎中洛陽左尉特進潁王梁不疑為河}
+  - {type: page-break, offset: 483, content: '', id: KR4b0002_WYG_005-10a, image: WYG1063/WYG1063-0200a.png}
+  - {type: variant, offset: 483, length: 1, content: 汝, krp: 橋公廟碑橋氏之先出自黄帝帝塟於橋山子孫咸以為氏漢興世以禮樂為業高祖諱仁位至大鴻臚列名於儒林祖侍中廣川相考東莱太守公禀性貞純㓜有𢎞姿剛而不虐威而不猛聞仁必行睹義斯居文以典術守以繼固弱冠従政當官而行刺史周公辟舉従事所部二千石受取有驗公紏發贓罪致之於理時有椒房桂戚之託周公累息公不為之動史魚之勁直山甫之不阿於是始形舉孝亷除郎中洛陽左尉特進潁王梁不疑為河}
+  - {type: variant, offset: 485, length: 1, content: 李, WYG: 尹當事以對是時畏其權寵而為屈辱者多矣公不折節解印綬去辟司徒舉高第補侍御史以詔書考司𨽻校尉趙祁事廷尉郭貞私與公書非接使御命之儀公封書以聞貞以文章得用鬼薪公離司冦辟大將軍梁公幕府屢以救正於其隆指將軍嘉之無言不讎又以高第補侍御史在職旬月羌戎匪茹震驚隴漢西府舉公拜凉州刺史威名克宣凶虜革心清風席捲至則無事車師後部阿羅多卑君相與爭國兵作亂公遣従事牛稱何傳舉輕騎奉辭責罪收阿羅多卑君繫燉煌正處以聞阿羅多為王卑君侯稱以奉使副指除侯部不動干戈揮鞭而定西域之事人以為美談又值饉荒諸郡饑餒公開倉廪以貸救其命主者以舊典宜先請公曰若先請民已死廩訖乃上之詔報曰邉榖不得妄出𤣥擅出於是𤣥有汲黯憂民之心後不以為常公達於事情剖斷不疑皆此類也遷齊相視民如保赤子討惡若赴水火刑明賞遂民知勸懼臨淄令賂財贓多罪止正受鞠就刑没齒無怨竟以不先請免官徵拜上谷太守民有父子俱行凶人人惡言當道曉之不止其子殺之而捕得公以其見悔辨直不舉文書以遇赦令蕃縣有帝舜廟以故事齊祠户曺史張機有懲罰貨祠巫言託以舜命約公云不得譴公覺其奸態收考首伏即日伏辜遷漢陽太守上邽令皇甫禎贓罪明審收考髠鉗死於冀市後以病去徵拜議郎司徒長史循王悝桓帝同産以懷逆謀黜封癭陶王以公長於􅁭帶拜鉅鹿太守悝畏怖明憲檢於靜息自將作大匠徴未到而章榜先入故轉拜議郎遂用免官徴度遼將軍遷河南尹少府大鴻臚司徒司空託病而去悉引衆灾雖非已負公皆以自劾遜位嵗餘拜尚書令時河間相葢升以朝廷在藩國時鄰近舊恩歴河南太守太中大夫在郡受取數億以上創毒深刻公表升㑹放狼籍不顧天網損辱國家為上招怨當肆市朝以謝兆民幸遇贖令罪除惡在可免升官禁錮終身沒入財賂非法之物以充帑藏懲戒羣下連表上不納而升遷為侍中公稱病辭徙拜光禄大夫復拜太尉如前遜位復拜少府病不就職拜太中大夫凡所獲禄皆公府所特表選臨難受位自九列之後乃以丕貤公紀綱張弛勇决不囘見是非而作速於察機巧燕居從容申申夭夭和樂寛裕愛士親仁凡見公容貌聞公聲音莫不熙怡悅懌思樂模則來者忘歸去者願還雅性謙克不吝於利雖欲衆子羣孫並在仕次曾無順媚一言之求身沒之日無獲大位在百里者莫得好縣比方公孫未有若兹者也初公為舍於舊里弟卒推與其孤至於卒世柩殯無所清儉仁與之效於斯為著巍巍乎若徳允世之表儀也已公諱𤣥字公祖少辟孝亷辟司徒大将軍府為侍御史牧一州典五郡出將邉營入掌機宻歴三卿同三司享年七十五光和七年夏五月甲寅以太中大夫薨於京師朝廷所以弔贈如前傳之儀九月乙酉塟於某所三孤故臣門人相與述公言行咨度禮制文徳銘於三鼎武功勒於鉦鉞官簿次第事之實録書於碑隂俾爾昆裔永有仰於碑隂云光光烈考伊漢元公克明克哲實叡實聰如淵之浚如岳之崇威壯虓虎文繁雕龍撫柔疆垂戎狄率従敷教中夏五典咸通帝謂我后朕嘉君功命君三事時亮天工公拜稽首輔翼惟恭左右天子祗厥勲庸庶績既熈黎民時雍上下謐寧八方和同不顯伊徳作憲萬邦太尉橋公碑頌公諱𤣥字公祖梁國睢陽人也大鴻臚之曽孫廣州相之孫東莱太守之元子也膺受純性誕有特表岐嶷而超等總角而逸羣至於初紳髙明卓異為衆傑雄其性疾華尚樸有折而不撓臨大節而不可奪之風經藝傳記周覽博渉瑰奇在前靡所不識當世是以服重器歸髙明州郡交請待以訪㫁歴端首則義可行處𤓰牙而威以布察孝亷除郎中洛陽左尉以公事去辟司徒舉高第侍御史直道而徃用免其任辟大將軍西府表拜凉州刺史遷齊相以公事去詔書印綬即家拜上谷太守遷漢陽太守徵拜議郎司徒長史鉅鹿太守被詔書為將作大匠為受罰者所章拜議郎即徵拜度遼將軍遷河南尹少府大鴻臚遂陟司空司徒託痾遜回起家拜尚書令以疾篤稱拜光禄大夫後拜太尉久病自替復為少府太中大夫春秋七十五光和七年五月甲寅薨公性質直不憚强禦在憲臺則有盡規之忠領州郡則有虎豹之威其拔賢如旋流討惡如霆撃每所臨向清風先翔逺近豫震兹可謂超越衆庻彰於逺邇者巳於是故吏司徒博陵崔烈廷尉河南吳整等以為至徳在已揚之由人茍不皦述夫何考焉乃共勒嘉石永昭芳烈遂作頌曰赫矣橋父秉文握武内為宗幹出為藩輔在憲彈枉竟由厥矩允牧於凉刈彼裔土爰將度道亦用齊斧敷教四畿旋統京宇敦兹五服衆庻是與膺踐七命翼我哲聖登空補衮陟徒訓敬尹尉清宸熈帝之政終始為貞典章以定遺愛在民皇哀其命立石刋銘莫遁斯聴䰟而有靈萬億其盛東鼎銘維建寧三年秋八月丁丑延公於玉堂前廷乃詔曰其以大鴻臚橋𤣥為司空再拜稽首以讓帝曰俞往三讓然後受命公乃䖍恭夙夜帝采勤施八方旁作穆穆以對揚天子丕顯休命越在先民毗於天子罔不著其股肱畢其思心式率天行式昭徳音公亦克紹厥猷鑒於法罔敢不法憲於誡罔敢不誡用總是羣后保乂室家勛在方䇿民咸曰休哉惟帝念功越若来二月丁丑遷於司徒中鼎銘維建寧四年三月丁丑延公登於玉堂前廷乃制詔曰其以司空橋𤣥為司徒公拜稽首以譲帝曰俞往三讓然後受命公允廸厥徳宣力肆勤戰戰兢兢以役帝事率夫百辟媚於天子天子曰都慎厥身修思永同寅協恭以和天衷徳則昭之違則塞之回乃不敢不弼枉乃不敢不匡股肱之事既克三事之由允備灾𤯝作見乃引其責曰凡庻徵不若彛倫不叙是惟臣之職祗以疾告表越十月庚午記此西鼎銘維光和元年冬十二月丁巳延公入崇徳殿前乃制詔曰其以光禄大夫𤣥為太尉公拜稽首曰臣聞之三讓莫或克從臣不敢辭臣犬馬齒七十可以生可以死其戮力閑私悉心在公以盡為臣之節於時侍従陛階與聞公之昌言者莫不惕厲如履薄氷既乃碑表百代黄鉞銘孝桓之季年鮮卑入塞盗起匈奴左部梁州叛羌逼廹兵誅淫衍東夷髙句麗翮子百固逆謀並發三垂騷然為國憂念西府表橋公昔在凉州柔逺能邇不煩軍師而車師克定及在上谷漢陽連在營郡膂力方剛明集士衆徵拜度遼将軍始受旄鉞鉦鼓之任扞禦三􅂷公以吏士頻年在外勤於奔命人馬疲羸撓鈍請且息州營横發之役以補困憊朝廷許之於是儲廪豐饒奉使不懸人逸馬畜弓勁矢利而經用省息官有餘資執事無放㪚之尤簿書有進入之贏治兵示威戎士踊躍旌旗耀日金鼓霆奮守有山岳之固攻有必克之勢羌戎授首於西疆百固氷散於塞上鮮卑賔服烽燧不舉眎事三年馬不帶鐵弓不出韔乃以吉金作兹鉦鉞軍鼓陳之東階以昭公文武之盛烈銘曰帝命将軍秉兹黄鉞威靈振耀如火之烈公之在位羣狄斯柔齊斧罔設人士斯休漢太尉楊}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-10b, image: WYG1063/WYG1063-0200b.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-11a, image: WYG1063/WYG1063-0200c.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-11b, image: WYG1063/WYG1063-0200d.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-12a, image: WYG1063/WYG1063-0201a.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-12b, image: WYG1063/WYG1063-0201b.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-13a, image: WYG1063/WYG1063-0201c.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-13b, image: WYG1063/WYG1063-0201d.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-14a, image: WYG1063/WYG1063-0202a.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-14b, image: WYG1063/WYG1063-0202b.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-15a, image: WYG1063/WYG1063-0202c.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-15b, image: WYG1063/WYG1063-0202d.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-16a, image: WYG1063/WYG1063-0203a.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-16b, image: WYG1063/WYG1063-0203b.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-17a, image: WYG1063/WYG1063-0203c.png}
+  - {type: page-break, offset: 485, content: '', id: KR4b0002_WYG_005-17b, image: WYG1063/WYG1063-0203d.png}
+  - {type: variant, offset: 485, length: 1, content: 李, krp: 尹當事以對是時畏其權寵而為屈辱者多矣公不折節解印綬去辟司徒舉高第補侍御史以詔書考司𨽻校尉趙祁事廷尉郭貞私與公書非接使御命之儀公封書以聞貞以文章得用鬼薪公離司冦辟大將軍梁公幕府屢以救正於其隆指將軍嘉之無言不讎又以高第補侍御史在職旬月羌戎匪茹震驚隴漢西府舉公拜凉州刺史威名克宣凶虜革心清風席捲至則無事車師後部阿羅多卑君相與爭國兵作亂公遣従事牛稱何傳舉輕騎奉辭責罪收阿羅多卑君繫燉煌正處以聞阿羅多為王卑君侯稱以奉使副指除侯部不動干戈揮鞭而定西域之事人以為美談又值饉荒諸郡饑餒公開倉廪以貸救其命主者以舊典宜先請公曰若先請民已死廩訖乃上之詔報曰邉榖不得妄出𤣥擅出於是𤣥有汲黯憂民之心後不以為常公達於事情剖斷不疑皆此類也遷齊相視民如保赤子討惡若赴水火刑明賞遂民知勸懼臨淄令賂財贓多罪止正受鞠就刑没齒無怨竟以不先請免官徵拜上谷太守民有父子俱行凶人人惡言當道曉之不止其子殺之而捕得公以其見悔辨直不舉文書以遇赦令蕃縣有帝舜廟以故事齊祠户曺史張機有懲罰貨祠巫言託以舜命約公云不得譴公覺其奸態收考首伏即日伏辜遷漢陽太守上邽令皇甫禎贓罪明審收考髠鉗死於冀市後以病去徵拜議郎司徒長史循王悝桓帝同産以懷逆謀黜封癭陶王以公長於襟帶拜鉅鹿太守悝畏怖明憲檢於靜息自將作大匠徴未到而章榜先入故轉拜議郎遂用免官徴度遼將軍遷河南尹少府大鴻臚司徒司空託病而去悉引衆灾雖非已負公皆以自劾遜位嵗餘拜尚書令時河間相葢升以朝廷在藩國時鄰近舊恩歴河南太守太中大夫在郡受取數億以上創毒深刻公表升㑹放狼籍不顧天網損辱國家為上招怨當肆市朝以謝兆民幸遇贖令罪除惡在可免升官禁錮終身沒入財賂非法之物以充帑藏懲戒羣下連表上不納而升遷為侍中公稱病辭徙拜光禄大夫復拜太尉如前遜位復拜少府病不就職拜太中大夫凡所獲禄皆公府所特表選臨難受位自九列之後乃以丕貤公紀綱張弛勇决不囘見是非而作速於察機巧燕居從容申申夭夭和樂寛裕愛士親仁凡見公容貌聞公聲音莫不熙怡悅懌思樂模則來者忘歸去者願還雅性謙克不吝於利雖欲衆子羣孫並在仕次曾無順媚一言之求身沒之日無獲大位在百里者莫得好縣比方公孫未有若兹者也初公為舍於舊里弟卒推與其孤至於卒世柩殯無所清儉仁與之效於斯為著巍巍乎若徳允世之表儀也已公諱𤣥字公祖少辟孝亷辟司徒大将軍府為侍御史牧一州典五郡出將邉營入掌機宻歴三卿同三司享年七十五光和七年夏五月甲寅以太中大夫薨於京師朝廷所以弔贈如前傳之儀九月乙酉塟於某所三孤故臣門人相與述公言行咨度禮制文徳銘於三鼎武功勒於鉦鉞官簿次第事之實録書於碑隂俾爾昆裔永有仰於碑隂云光光烈考伊漢元公克明克哲實叡實聰如淵之浚如岳之崇威壯虓虎文繁雕龍撫柔疆垂戎狄率従敷教中夏五典咸通帝謂我后朕嘉君功命君三事時亮天工公拜稽首輔翼惟恭左右天子祗厥勲庸庶績既熈黎民時雍上下謐寧八方和同不顯伊徳作憲萬邦太尉橋公碑頌公諱𤣥字公祖梁國睢陽人也大鴻臚之曽孫廣州相之孫東莱太守之元子也膺受純性誕有特表岐嶷而超等總角而逸羣至於初紳髙明卓異為衆傑雄其性疾華尚樸有折而不撓臨大節而不可奪之風經藝傳記周覽博渉瑰奇在前靡所不識當世是以服重器歸髙明州郡交請待以訪㫁歴端首則義可行處𤓰牙而威以布察孝亷除郎中洛陽左尉以公事去辟司徒舉高第侍御史直道而徃用免其任辟大將軍西府表拜凉州刺史遷齊相以公事去詔書印綬即家拜上谷太守遷漢陽太守徵拜議郎司徒長史鉅鹿太守被詔書為將作大匠為受罰者所章拜議郎即徵拜度遼將軍遷河南尹少府大鴻臚遂陟司空司徒託痾遜回起家拜尚書令以疾篤稱拜光禄大夫後拜太尉久病自替復為少府太中大夫春秋七十五光和七年五月甲寅薨公性質直不憚强禦在憲臺則有盡規之忠領州郡則有虎豹之威其拔賢如旋流討惡如霆撃每所臨向清風先翔逺近豫震兹可謂超越衆庻彰於逺邇者巳於是故吏司徒博陵崔烈廷尉河南吳整等以為至徳在已揚之由人茍不皦述夫何考焉乃共勒嘉石永昭芳烈遂作頌曰赫矣橋父秉文握武内為宗幹出為藩輔在憲彈枉竟由厥矩允牧於凉刈彼裔土爰將度道亦用齊斧敷教四畿旋統京宇敦兹五服衆庻是與膺踐七命翼我哲聖登空補衮陟徒訓敬尹尉清宸熈帝之政終始為貞典章以定遺愛在民皇哀其命立石刋銘莫遁斯聴䰟而有靈萬億其盛東鼎銘維建寧三年秋八月丁丑延公於玉堂前廷乃詔曰其以大鴻臚橋𤣥為司空再拜稽首以讓帝曰俞往三讓然後受命公乃䖍恭夙夜帝采勤施八方旁作穆穆以對揚天子丕顯休命越在先民毗於天子罔不著其股肱畢其思心式率天行式昭徳音公亦克紹厥猷鑒於法罔敢不法憲於誡罔敢不誡用總是羣后保乂室家勛在方䇿民咸曰休哉惟帝念功越若来二月丁丑遷於司徒中鼎銘維建寧四年三月丁丑延公登於玉堂前廷乃制詔曰其以司空橋𤣥為司徒公拜稽首以譲帝曰俞往三讓然後受命公允廸厥徳宣力肆勤戰戰兢兢以役帝事率夫百辟媚於天子天子曰都慎厥身修思永同寅協恭以和天衷徳則昭之違則塞之回乃不敢不弼枉乃不敢不匡股肱之事既克三事之由允備灾𤯝作見乃引其責曰凡庻徵不若彛倫不叙是惟臣之職祗以疾告表越十月庚午記此西鼎銘維光和元年冬十二月丁巳延公入崇徳殿前乃制詔曰其以光禄大夫𤣥為太尉公拜稽首曰臣聞之三讓莫或克從臣不敢辭臣犬馬齒七十可以生可以死其戮力閑私悉心在公以盡為臣之節於時侍従陛階與聞公之昌言者莫不惕厲如履薄氷既乃碑表百代黄鉞銘孝桓之季年鮮卑入塞盗起匈奴左部梁州叛羌逼廹兵誅淫衍東夷髙句麗翮子百固逆謀並發三垂騷然為國憂念西府表橋公昔在凉州柔逺能邇不煩軍師而車師克定及在上谷漢陽連在營郡膂力方剛明集士衆徵拜度遼将軍始受旄鉞鉦鼓之任扞禦三垂公以吏士頻年在外勤於奔命人馬疲羸撓鈍請且息州營横發之役以補困憊朝廷許之於是儲廪豐饒奉使不懸人逸馬畜弓勁矢利而經用省息官有餘資執事無放㪚之尤簿書有進入之贏治兵示威戎士踊躍旌旗耀日金鼓霆奮守有山岳之固攻有必克之勢羌戎授首於西疆百固氷散於塞上鮮卑賔服烽燧不舉眎事三年馬不帶鐵弓不出韔乃以吉金作兹鉦鉞軍鼓陳之東階以昭公文武之盛烈銘曰帝命将軍秉兹黄鉞威靈振耀如火之烈公之在位羣狄斯柔齊斧罔設人士斯休漢太尉楊}
+  - {type: punctuation, offset: 488, content: 》, id: KR4b0002_CHANT_005-bkkpn110}
+  - {type: xml-element, offset: 488, content: '', id: KR4b0002_CHANT_005-bkkxmlele8}
+  - {type: xml-element, offset: 488, content: '', id: KR4b0002_CHANT_005-bkkxmlele9}
+  - {type: 'tls:seg', offset: 488, content: '', id: KR4b0002_CHANT_005-3a.3}
+  - {type: variant, offset: 490, length: 0, content: '', WYG: 賜字伯獻𢎞農華隂人姬姓之國有楊侯者公其後也其在漢室赤泉侯佐髙丞相翼宣}
+  - {type: variant, offset: 490, length: 0, content: '', krp: 賜字伯獻𢎞農華隂人姬姓之國有楊侯者公其後也其在漢室赤泉侯佐髙丞相翼宣}
+  - {type: punctuation, offset: 491, content: ，, id: KR4b0002_CHANT_005-bkkpn111}
+  - {type: 'tls:seg', offset: 491, content: '', id: KR4b0002_CHANT_005-3a.4}
+  - {type: variant, offset: 491, length: 0, content: '', WYG: 以盛徳光於前朝祖司徒考太尉繼跡宰司咸有勛烈公承家崇軌受天醇素欽承奉構閑於伐柯烈風雖變不易其趣文藝典籍尋道入奥操清行朗潛晦幽閒不荅州郡之命辟大将軍府不得已而應之遷陳倉令公乃因是行退居廬公車特徵以病辭司空舉髙第拜侍中越騎校尉帝篤先業将問故訓公以羣公之舉進授尚書於禁中遷少府光禄勲敬揆百事莫不時序庻尹知恤閶闔推清列作司空地平天成隂陽不忒公遂身避託疾告退又以光禄大夫受命司徒敬敷五品宣洽人倫爕和化理股肱耳目之任靡不克明及至太尉四時順動三光耀潤羣生豐遂太和交薄三公六卿五蹈三堦受爵開國應位特進非盛徳休功假於天人孰能該備寵榮兼包令錫如公之至者乎公體資明哲長於知見凡所辟選升諸帝朝者莫非瑰才逸秀并叅儲佐惟我下流二三小臣穢損清風愧於前人乃糾合同僚各以所審紀公勲蹟刋石立銘以􅇺永懐銘曰天䧏純嘏篤生柔嘉俾𦙍祖考光輔國家三葉在服帝載用和粤暨我公尤執丕貞在棟伊隆於鼎斯寧徳被宇宙華夏以清受兹介福履祚孔成為邑河渭衮冕紱珽以佐天子祗事三靈丕顯伊徳萬邦作程爰銘爰賛式昭懿聲文烈侯楊公碑公諱賜}
+  - {type: page-break, offset: 491, content: '', id: KR4b0002_WYG_005-18a, image: WYG1063/WYG1063-0204a.png}
+  - {type: page-break, offset: 491, content: '', id: KR4b0002_WYG_005-18b, image: WYG1063/WYG1063-0204b.png}
+  - {type: page-break, offset: 491, content: '', id: KR4b0002_WYG_005-19a, image: WYG1063/WYG1063-0204c.png}
+  - {type: variant, offset: 491, length: 0, content: '', krp: 以盛徳光於前朝祖司徒考太尉繼跡宰司咸有勛烈公承家崇軌受天醇素欽承奉構閑於伐柯烈風雖變不易其趣文藝典籍尋道入奥操清行朗潛晦幽閒不荅州郡之命辟大将軍府不得已而應之遷陳倉令公乃因是行退居廬公車特徵以病辭司空舉髙第拜侍中越騎校尉帝篤先業将問故訓公以羣公之舉進授尚書於禁中遷少府光禄勲敬揆百事莫不時序庻尹知恤閶闔推清列作司空地平天成隂陽不忒公遂身避託疾告退又以光禄大夫受命司徒敬敷五品宣洽人倫爕和化理股肱耳目之任靡不克明及至太尉四時順動三光耀潤羣生豐遂太和交薄三公六卿五蹈三堦受爵開國應位特進非盛徳休功假於天人孰能該備寵榮兼包令錫如公之至者乎公體資明哲長於知見凡所辟選升諸帝朝者莫非瑰才逸秀并叅儲佐惟我下流二三小臣穢損清風愧於前人乃糾合同僚各以所審紀公勲蹟刋石立銘以慰永懐銘曰天䧏純嘏篤生柔嘉俾𦙍祖考光輔國家三葉在服帝載用和粤暨我公尤執丕貞在棟伊隆於鼎斯寧徳被宇宙華夏以清受兹介福履祚孔成為邑河渭衮冕紱珽以佐天子祗事三靈丕顯伊徳萬邦作程爰銘爰賛式昭懿聲文烈侯楊公碑公諱賜}
+  - {type: variant, offset: 492, length: 6, content: 元卓汝南西平, WYG: 伯獻兼通五典周覽篇籍以為尚書帝王之要政有國之大本也是以三葉相承研其精義五代之微言王政之約綱罔不尋其端源䆒其條貫凛乎其見聖}
+  - {type: variant, offset: 492, length: 6, content: 元卓汝南西平, krp: 伯獻兼通五典周覽篇籍以為尚書帝王之要政有國之大本也是以三葉相承研其精義五代之微言王政之約綱罔不尋其端源䆒其條貫凛乎其見聖}
+  - {type: punctuation, offset: 494, content: ，, id: KR4b0002_CHANT_005-bkkpn112}
+  - {type: 'tls:seg', offset: 494, content: '', id: KR4b0002_CHANT_005-3a.5}
+  - {type: punctuation, offset: 499, content: 。, id: KR4b0002_CHANT_005-bkkpn113}
+  - {type: 'tls:seg', offset: 499, content: '', id: KR4b0002_CHANT_005-3a.6}
+  - {type: variant, offset: 499, length: 5, content: 蓋秦將李信, WYG: ''}
+  - {type: variant, offset: 499, length: 5, content: 蓋秦將李信, krp: ''}
+  - {type: variant, offset: 505, length: 0, content: '', WYG: 情㫖也葢以蹈騰餘縦思髙游夏初潛山澤授誨童冠}
+  - {type: variant, offset: 505, length: 0, content: '', krp: 情㫖也葢以蹈騰餘縦思髙游夏初潛山澤授誨童冠}
+  - {type: punctuation, offset: 506, content: ，, id: KR4b0002_CHANT_005-bkkpn114}
+  - {type: 'tls:seg', offset: 506, content: '', id: KR4b0002_CHANT_005-3a.7}
+  - {type: variant, offset: 506, length: 2, content: 孝武, WYG: 生賴以發袪蒙蔽文其材素者不可勝數乃由宰府遂作帝臣於時聖幼将入學羣公以温故知新徳宜師保乃以越騎校尉陟於先生之列帝坐已北面以納}
+  - {type: page-break, offset: 506, content: '', id: KR4b0002_WYG_005-19b, image: WYG1063/WYG1063-0204d.png}
+  - {type: variant, offset: 506, length: 2, content: 孝武, krp: 生賴以發袪蒙蔽文其材素者不可勝數乃由宰府遂作帝臣於時聖幼将入學羣公以温故知新徳宜師保乃以越騎校尉陟於先生之列帝坐已北面以納}
+  - {type: variant, offset: 509, length: 1, content: 將, WYG: 誨其教人善誘則恂恂焉罔不伸也引情致喻則誾誾焉罔不釋也迄用有成緝熈光明惟帝念功六在九卿三事勛假皇天澤充區域疆土建封申増戸邑人臣之極位兼而有之然處豐益約九命滋恭可謂髙朗令終有始有卒者已於是門生大将}
+  - {type: variant, offset: 509, length: 1, content: 將, krp: 誨其教人善誘則恂恂焉罔不伸也引情致喻則誾誾焉罔不釋也迄用有成緝熈光明惟帝念功六在九卿三事勛假皇天澤充區域疆土建封申増戸邑人臣之極位兼而有之然處豐益約九命滋恭可謂髙朗令終有始有卒者已於是門生大将}
+  - {type: variant, offset: 511, length: 1, content: 廣, WYG: 何進等瞻仰洙泗公喪}
+  - {type: variant, offset: 511, length: 1, content: 廣, krp: 何進等瞻仰洙泗公喪}
+  - {type: variant, offset: 513, length: 10, content: 冑也枝流葉布家于茲土, WYG: 禮糾合朋徒稽諸典制僉以為匡弼之功政事之實詔策之文則史臣志其詳若夫道術之美授之方策則是門人二三小子所特貫綜敢竭不才譔録所審言於碑乃申頌曰巍巍聖猷匪師不昭士子困䝉匪師不教於皇文父邈哉伊超如玉之固如岳之喬鑚之斯堅仰之彌髙示我顯徳授我無隠正席傳道承帝之問誨兹一人萬邦作順微微我徒實頼遺訓}
+  - {type: page-break, offset: 513, content: '', id: KR4b0002_WYG_005-20a, image: WYG1063/WYG1063-0205a.png}
+  - {type: variant, offset: 513, length: 10, content: 冑也枝流葉布家于茲土, krp: 禮糾合朋徒稽諸典制僉以為匡弼之功政事之實詔策之文則史臣志其詳若夫道術之美授之方策則是門人二三小子所特貫綜敢竭不才譔録所審言於碑乃申頌曰巍巍聖猷匪師不昭士子困䝉匪師不教於皇文父邈哉伊超如玉之固如岳之喬鑚之斯堅仰之彌髙示我顯徳授我無隠正席傳道承帝之問誨兹一人萬邦作順微微我徒實頼遺訓}
+  - {type: substitution, offset: 513, original: 冑, replacement: 胄, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4138}}
+  - {type: punctuation, offset: 515, content: 。, id: KR4b0002_CHANT_005-bkkpn115}
+  - {type: 'tls:seg', offset: 515, content: '', id: KR4b0002_CHANT_005-3a.8}
+  - {type: punctuation, offset: 519, content: ，, id: KR4b0002_CHANT_005-bkkpn116}
+  - {type: 'tls:seg', offset: 519, content: '', id: KR4b0002_CHANT_005-3a.9}
+  - {type: punctuation, offset: 523, content: 。, id: KR4b0002_CHANT_005-bkkpn117}
+  - {type: 'tls:seg', offset: 523, content: '', id: KR4b0002_CHANT_005-3a.10}
+  - {type: variant, offset: 525, length: 2, content: 繼踵, WYG: 作式元勛既奮光啟爵土垂統末𦙍存榮亾哀没而不泯司空文烈侯楊公碑曰漢有國師司空文烈侯楊公公維司徒之孫太尉公之𦙍子皇祖考以懿徳胥及肄勤式建休勲起洪範公祗服𢎞業克丕堂構小乃不敢不慎大亦不敢不戒用罔有擇言失行在於其躬洎在辟舉先志載言罔不攸該乃自宰臣以従王事立功不有用辭其禄逮作御史允執國憲納於侍中在帝左右爰董武事王師孔閑羣公以舊徳碩儒道通術明宜建師保延入華光侍宴路寢敷典誥之精㫖達聖王之聰叡帝以機宻齊栗常伯劇任鮮克知臧以釐其采命公再作少府俾率其屬以熈庻績天地作險國家丕承軍門袪禁式遏寇虐命公再作光禄亦總其熊羆之士不貳心之臣保乂帝家嵓嵓大理惟制民命命公作民尉惟刑之恤旁施四方惟明折獄蔽罪於憲之中亦惟三禮六樂國之元幹命公作太常明徳惟馨八音克諧神人以和永}
+  - {type: page-break, offset: 525, content: '', id: KR4b0002_WYG_005-20b, image: WYG1063/WYG1063-0205b.png}
+  - {type: page-break, offset: 525, content: '', id: KR4b0002_WYG_005-21a, image: WYG1063/WYG1063-0205c.png}
+  - {type: variant, offset: 525, length: 2, content: 繼踵, krp: 作式元勛既奮光啟爵土垂統末𦙍存榮亾哀没而不泯司空文烈侯楊公碑曰漢有國師司空文烈侯楊公公維司徒之孫太尉公之𦙍子皇祖考以懿徳胥及肄勤式建休勲起洪範公祗服𢎞業克丕堂構小乃不敢不慎大亦不敢不戒用罔有擇言失行在於其躬洎在辟舉先志載言罔不攸該乃自宰臣以従王事立功不有用辭其禄逮作御史允執國憲納於侍中在帝左右爰董武事王師孔閑羣公以舊徳碩儒道通術明宜建師保延入華光侍宴路寢敷典誥之精㫖達聖王之聰叡帝以機宻齊栗常伯劇任鮮克知臧以釐其采命公再作少府俾率其屬以熈庻績天地作險國家丕承軍門袪禁式遏寇虐命公再作光禄亦總其熊羆之士不貳心之臣保乂帝家嵓嵓大理惟制民命命公作民尉惟刑之恤旁施四方惟明折獄蔽罪於憲之中亦惟三禮六樂國之元幹命公作太常明徳惟馨八音克諧神人以和永}
+  - {type: punctuation, offset: 527, content: ，, id: KR4b0002_CHANT_005-bkkpn118}
+  - {type: 'tls:seg', offset: 527, content: '', id: KR4b0002_CHANT_005-3a.11}
+  - {type: variant, offset: 528, length: 2, content: 為著, WYG: 豐年溥天率土而衆莫外命公作司空公惟戢之翊明其政時惟休哉惟天隂隲下民彜倫所由順序命公作司徒而敬敷五教以親百}
+  - {type: variant, offset: 528, length: 2, content: 為著, krp: 豐年溥天率土而衆莫外命公作司空公惟戢之翊明其政時惟休哉惟天隂隲下民彜倫所由順序命公作司徒而敬敷五教以親百}
+  - {type: punctuation, offset: 531, content: 。, id: KR4b0002_CHANT_005-bkkpn119}
+  - {type: 'tls:seg', offset: 531, content: '', id: KR4b0002_CHANT_005-3a.12}
+  - {type: variant, offset: 531, length: 2, content: 曾祖, WYG: ''}
+  - {type: variant, offset: 531, length: 2, content: 曾祖, krp: ''}
+  - {type: variant, offset: 534, length: 2, content: 江夏, WYG: 義母慈兄友弟恭子孝時惟休哉昭孝於辟雍命公作三老帝躬以祇敬遵有虞於上庠茫茫大運垂光烈曜命公作}
+  - {type: page-break, offset: 534, content: '', id: KR4b0002_WYG_005-21b, image: WYG1063/WYG1063-0205d.png}
+  - {type: variant, offset: 534, length: 2, content: 江夏, krp: 義母慈兄友弟恭子孝時惟休哉昭孝於辟雍命公作三老帝躬以祇敬遵有虞於上庠茫茫大運垂光烈曜命公作}
+  - {type: variant, offset: 537, length: 7, content: 守伯父東郡太守, WYG: 尉璇璣運周七精循軌時惟休哉帝欲宣力於四方}
+  - {type: variant, offset: 537, length: 7, content: 守伯父東郡太守, krp: 尉璇璣運周七精循軌時惟休哉帝欲宣力於四方}
+  - {type: punctuation, offset: 538, content: ，, id: KR4b0002_CHANT_005-bkkpn120}
+  - {type: 'tls:seg', offset: 538, content: '', id: KR4b0002_CHANT_005-3a.13}
+  - {type: punctuation, offset: 544, content: 。, id: KR4b0002_CHANT_005-bkkpn121}
+  - {type: 'tls:seg', offset: 544, content: '', id: KR4b0002_CHANT_005-3a.14}
+  - {type: variant, offset: 545, length: 3, content: 受純懿, WYG: 則翼}
+  - {type: variant, offset: 545, length: 3, content: 受純懿, krp: 則翼}
+  - {type: variant, offset: 549, length: 4, content: 資萃忠清, WYG: 辟道或違公則弼}
+  - {type: variant, offset: 549, length: 4, content: 資萃忠清, krp: 辟道或違公則弼}
+  - {type: punctuation, offset: 550, content: ，, id: KR4b0002_CHANT_005-bkkpn122}
+  - {type: 'tls:seg', offset: 550, content: '', id: KR4b0002_CHANT_005-3a.15}
+  - {type: variant, offset: 554, length: 1, content: 節, WYG: 䖍恭}
+  - {type: variant, offset: 554, length: 1, content: 節, krp: 䖍恭}
+  - {type: punctuation, offset: 555, content: 。, id: KR4b0002_CHANT_005-bkkpn123}
+  - {type: 'tls:seg', offset: 555, content: '', id: KR4b0002_CHANT_005-3a.16}
+  - {type: variant, offset: 557, length: 2, content: 嚴慄, WYG: 不敢荒寧用對揚天子丕顯休命天子大簡其勲用授爵賜封侯於臨晉功成化洽景命有傾帝乃震慟執書以泣命於左中郎将郭儀作䇿賜公驃騎将軍臨晉侯印綬兼號特進諡以文烈寵命畢備而後即世肆其孤彪敢儀古式昭銘景烈銘曰天鍳有漢誕生元輔世作三事勛在王府乃及伊公克光前矩悉心畢力𦙍其祖武化洽羣心澤漫綿宇帝曰文烈朕嘉君功為邑河渭建兹土封申備九錫以祚其庸位此特進於異羣公昔在申吕匡佐周宣崧髙作頌大雅揚言今我文烈帝載用熙參光日月比功四時身殁名存永世慕思太傅文恭侯胡公碑公諱廣字伯始交趾都尉之元子也公應天淑靈履性貞固九徳咸修百行畢備遭家不造童而夙孤上奉繼親下慈弱弟崎嶇險約之中以盡}
+  - {type: page-break, offset: 557, content: '', id: KR4b0002_WYG_005-22a, image: WYG1063/WYG1063-0206a.png}
+  - {type: page-break, offset: 557, content: '', id: KR4b0002_WYG_005-22b, image: WYG1063/WYG1063-0206b.png}
+  - {type: variant, offset: 557, length: 2, content: 嚴慄, krp: 不敢荒寧用對揚天子丕顯休命天子大簡其勲用授爵賜封侯於臨晉功成化洽景命有傾帝乃震慟執書以泣命於左中郎将郭儀作䇿賜公驃騎将軍臨晉侯印綬兼號特進諡以文烈寵命畢備而後即世肆其孤彪敢儀古式昭銘景烈銘曰天鍳有漢誕生元輔世作三事勛在王府乃及伊公克光前矩悉心畢力𦙍其祖武化洽羣心澤漫綿宇帝曰文烈朕嘉君功為邑河渭建兹土封申備九錫以祚其庸位此特進於異羣公昔在申吕匡佐周宣崧髙作頌大雅揚言今我文烈帝載用熙參光日月比功四時身殁名存永世慕思太傅文恭侯胡公碑公諱廣字伯始交趾都尉之元子也公應天淑靈履性貞固九徳咸修百行畢備遭家不造童而夙孤上奉繼親下慈弱弟崎嶇險約之中以盡}
+  - {type: substitution, offset: 558, original: 慄, replacement: 栗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0895}}
+  - {type: punctuation, offset: 559, content: ，, id: KR4b0002_CHANT_005-bkkpn124}
+  - {type: 'tls:seg', offset: 559, content: '', id: KR4b0002_CHANT_005-3a.17}
+  - {type: variant, offset: 560, length: 6, content: 配大舜敦詩書, WYG: 友之道及至入學従訓歴觀古今生}
+  - {type: variant, offset: 560, length: 6, content: 配大舜敦詩書, krp: 友之道及至入學従訓歴觀古今生}
+  - {type: punctuation, offset: 563, content: 。, id: KR4b0002_CHANT_005-bkkpn125}
+  - {type: 'tls:seg', offset: 563, content: '', id: KR4b0002_CHANT_005-3a.18}
+  - {type: punctuation, offset: 564, content: 《, id: KR4b0002_CHANT_005-bkkpn126}
+  - {type: punctuation, offset: 565, content: 》, id: KR4b0002_CHANT_005-bkkpn127}
+  - {type: punctuation, offset: 565, content: 《, id: KR4b0002_CHANT_005-bkkpn128}
+  - {type: punctuation, offset: 566, content: 》, id: KR4b0002_CHANT_005-bkkpn129}
+  - {type: variant, offset: 567, length: 7, content: 悅禮樂觀天文而, WYG: 知之聞一睹十兼以周覽六經博總羣議旁貫憲法通識國典年二十七}
+  - {type: variant, offset: 567, length: 7, content: 悅禮樂觀天文而, krp: 知之聞一睹十兼以周覽六經博總羣議旁貫憲法通識國典年二十七}
+  - {type: punctuation, offset: 570, content: ，, id: KR4b0002_CHANT_005-bkkpn130}
+  - {type: 'tls:seg', offset: 570, content: '', id: KR4b0002_CHANT_005-3a.19}
+  - {type: variant, offset: 575, length: 22, content: 地理明略兼動與神合契抗流行操邁伯夷色過孔父舉, WYG: ''}
+  - {type: variant, offset: 575, length: 22, content: 地理明略兼動與神合契抗流行操邁伯夷色過孔父舉, krp: ''}
+  - {type: punctuation, offset: 577, content: 。, id: KR4b0002_CHANT_005-bkkpn131}
+  - {type: 'tls:seg', offset: 577, content: '', id: KR4b0002_CHANT_005-3a.20}
+  - {type: punctuation, offset: 581, content: ，, id: KR4b0002_CHANT_005-bkkpn132}
+  - {type: 'tls:seg', offset: 581, content: '', id: KR4b0002_CHANT_005-3a.21}
+  - {type: punctuation, offset: 585, content: ，, id: KR4b0002_CHANT_005-bkkpn133}
+  - {type: 'tls:seg', offset: 585, content: '', id: KR4b0002_CHANT_005-3a.22}
+  - {type: punctuation, offset: 588, content: 。, id: KR4b0002_CHANT_005-bkkpn134}
+  - {type: 'tls:seg', offset: 588, content: '', id: KR4b0002_CHANT_005-3a.23}
+  - {type: punctuation, offset: 592, content: ，, id: KR4b0002_CHANT_005-bkkpn135}
+  - {type: 'tls:seg', offset: 592, content: '', id: KR4b0002_CHANT_005-3a.24}
+  - {type: punctuation, offset: 596, content: 。, id: KR4b0002_CHANT_005-bkkpn136}
+  - {type: 'tls:seg', offset: 596, content: '', id: KR4b0002_CHANT_005-3a.25}
+  - {type: variant, offset: 598, length: 1, content: 廉, WYG: 亷}
+  - {type: variant, offset: 598, length: 1, content: 廉, krp: 亷}
+  - {type: punctuation, offset: 599, content: ，, id: KR4b0002_CHANT_005-bkkpn137}
+  - {type: 'tls:seg', offset: 599, content: '', id: KR4b0002_CHANT_005-3a.26}
+  - {type: variant, offset: 602, length: 4, content: 光祿茂才, WYG: 尚書侍郎尚書左丞尚書僕射幹練機事綢繆樞極忠亮惟允簡於帝心智畧周宻冠於庻事}
+  - {type: variant, offset: 602, length: 4, content: 光祿茂才, krp: 尚書侍郎尚書左丞尚書僕射幹練機事綢繆樞極忠亮惟允簡於帝心智畧周宻冠於庻事}
+  - {type: punctuation, offset: 606, content: ，, id: KR4b0002_CHANT_005-bkkpn138}
+  - {type: 'tls:seg', offset: 606, content: '', id: KR4b0002_CHANT_005-3a.27}
+  - {type: variant, offset: 607, length: 47, content: 衛國公相授高密令勤恤民隱政成功簡遷徐州刺吏百司震肅饕餮風靡惡直醜正公事去官帝念其勤家被榮命漁陽, WYG: 濟隂}
+  - {type: variant, offset: 607, length: 47, content: 衛國公相授高密令勤恤民隱政成功簡遷徐州刺吏百司震肅饕餮風靡惡直醜正公事去官帝念其勤家被榮命漁陽, krp: 濟隂}
+  - {type: punctuation, offset: 611, content: ，, id: KR4b0002_CHANT_005-bkkpn139}
+  - {type: 'tls:seg', offset: 611, content: '', id: KR4b0002_CHANT_005-3a.28}
+  - {type: punctuation, offset: 615, content: ，, id: KR4b0002_CHANT_005-bkkpn140}
+  - {type: 'tls:seg', offset: 615, content: '', id: KR4b0002_CHANT_005-3a.29}
+  - {type: punctuation, offset: 619, content: ，, id: KR4b0002_CHANT_005-bkkpn141}
+  - {type: 'tls:seg', offset: 619, content: '', id: KR4b0002_CHANT_005-3a.30}
+  - {type: punctuation, offset: 623, content: 。, id: KR4b0002_CHANT_005-bkkpn142}
+  - {type: 'tls:seg', offset: 623, content: '', id: KR4b0002_CHANT_005-3a.31}
+  - {type: punctuation, offset: 628, content: ，, id: KR4b0002_CHANT_005-bkkpn143}
+  - {type: 'tls:seg', offset: 628, content: '', id: KR4b0002_CHANT_005-3a.32}
+  - {type: punctuation, offset: 632, content: ，, id: KR4b0002_CHANT_005-bkkpn144}
+  - {type: 'tls:seg', offset: 632, content: '', id: KR4b0002_CHANT_005-3a.33}
+  - {type: substitution, offset: 632, original: 饕, replacement: 叨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3422}}
+  - {type: punctuation, offset: 636, content: ，, id: KR4b0002_CHANT_005-bkkpn145}
+  - {type: 'tls:seg', offset: 636, content: '', id: KR4b0002_CHANT_005-3a.34}
+  - {type: punctuation, offset: 640, content: ，, id: KR4b0002_CHANT_005-bkkpn146}
+  - {type: 'tls:seg', offset: 640, content: '', id: KR4b0002_CHANT_005-3a.35}
+  - {type: punctuation, offset: 644, content: 。, id: KR4b0002_CHANT_005-bkkpn147}
+  - {type: 'tls:seg', offset: 644, content: '', id: KR4b0002_CHANT_005-3a.36}
+  - {type: punctuation, offset: 648, content: ，, id: KR4b0002_CHANT_005-bkkpn148}
+  - {type: 'tls:seg', offset: 648, content: '', id: KR4b0002_CHANT_005-3a.37}
+  - {type: punctuation, offset: 652, content: ，, id: KR4b0002_CHANT_005-bkkpn149}
+  - {type: 'tls:seg', offset: 652, content: '', id: KR4b0002_CHANT_005-3a.38}
+  - {type: punctuation, offset: 656, content: ，, id: KR4b0002_CHANT_005-bkkpn150}
+  - {type: 'tls:seg', offset: 656, content: '', id: KR4b0002_CHANT_005-3a.39}
+  - {type: variant, offset: 656, length: 2, content: 還遷, WYG: 其為政也寛裕足以容衆和柔足以安物剛毅足以威暴體仁足以勸俗故禁不用刑勸不用賞其下望之如日月従之如影響思不可忘}
+  - {type: page-break, offset: 656, content: '', id: KR4b0002_WYG_005-23a, image: WYG1063/WYG1063-0206c.png}
+  - {type: variant, offset: 656, length: 2, content: 還遷, krp: 其為政也寛裕足以容衆和柔足以安物剛毅足以威暴體仁足以勸俗故禁不用刑勸不用賞其下望之如日月従之如影響思不可忘}
+  - {type: variant, offset: 659, length: 48, content: 遼將軍協德魏絳和戎綏邊徵河南尹母憂乞行服闋奔命孝和皇帝時機密久缺百僚僉允詔拜尚書歷僕射令納言危行, WYG: ''}
+  - {type: variant, offset: 659, length: 48, content: 遼將軍協德魏絳和戎綏邊徵河南尹母憂乞行服闋奔命孝和皇帝時機密久缺百僚僉允詔拜尚書歷僕射令納言危行, krp: ''}
+  - {type: punctuation, offset: 662, content: ，, id: KR4b0002_CHANT_005-bkkpn151}
+  - {type: 'tls:seg', offset: 662, content: '', id: KR4b0002_CHANT_005-3a.40}
+  - {type: punctuation, offset: 666, content: 。, id: KR4b0002_CHANT_005-bkkpn152}
+  - {type: 'tls:seg', offset: 666, content: '', id: KR4b0002_CHANT_005-3a.41}
+  - {type: punctuation, offset: 670, content: ，, id: KR4b0002_CHANT_005-bkkpn153}
+  - {type: 'tls:seg', offset: 670, content: '', id: KR4b0002_CHANT_005-3a.42}
+  - {type: punctuation, offset: 674, content: 。, id: KR4b0002_CHANT_005-bkkpn154}
+  - {type: 'tls:seg', offset: 674, content: '', id: KR4b0002_CHANT_005-3a.43}
+  - {type: punctuation, offset: 676, content: ，, id: KR4b0002_CHANT_005-bkkpn155}
+  - {type: 'tls:seg', offset: 676, content: '', id: KR4b0002_CHANT_005-3a.44}
+  - {type: punctuation, offset: 682, content: 。, id: KR4b0002_CHANT_005-bkkpn156}
+  - {type: 'tls:seg', offset: 682, content: '', id: KR4b0002_CHANT_005-3a.45}
+  - {type: punctuation, offset: 687, content: ，, id: KR4b0002_CHANT_005-bkkpn157}
+  - {type: 'tls:seg', offset: 687, content: '', id: KR4b0002_CHANT_005-3a.46}
+  - {type: punctuation, offset: 691, content: ，, id: KR4b0002_CHANT_005-bkkpn158}
+  - {type: 'tls:seg', offset: 691, content: '', id: KR4b0002_CHANT_005-3a.47}
+  - {type: punctuation, offset: 695, content: ，, id: KR4b0002_CHANT_005-bkkpn159}
+  - {type: 'tls:seg', offset: 695, content: '', id: KR4b0002_CHANT_005-3a.48}
+  - {type: variant, offset: 697, length: 1566, content: 尚書歷僕射令納言危行不絀以公事去民神憤怒群公薦之帝曰俞哉徵拜將作大匠大司農大鴻臚大僕射公所莅任憲天心以教育汰垢濁以揚清為國有賞蓋有億兆之心懿鑠之美昭登于上丕顯之化宣聞于下及遷台司位太尉補袞闕敘彝倫天人交格終始無疵雖元凱翼虞周召輔姬未之或踰功遂身退以疾自遜求歸田里告老致仕七十有六熹平四年薨海內咨嗟莫不惻焉故吏潁川太守張溫等相與歎曰名莫隆于不朽德莫盛于萬世銘勒顯于鐘鼎清烈光于來裔刊石立碑載德不泯詞曰天垂三台地建五岳降生我哲應鼎之足奕世載德名昭圖錄既文且武桓桓紹續外則折衝內則大麓惟清惟敏品物以熙告老懸車天人靡欺曾不百齡圮我國基人之云亡八極悼思申德作頌光寵宣流鐫紀斯石鴻烈顯休陳留索昏庫上里社銘陳留索昏庫上里社銘曰社祀之建尚矣昔在聖帝有五行之官而共工子句龍為后土及其歾也遂為社祀故曰社者土地之主也周禮建為社位左宗廟右社稷戎醜攸行于是受脤土膏恆動于是祈農又班之于兆民春秋之中命之供祠故自有國至于黎庶莫不祀焉惟斯庫里古陽武之戶牖鄉也春秋時有子華為秦相漢興陳平由此社宰遂佐高帝克定天下為右丞相封曲逆侯永平之世虞延為太尉司徒封公至延熹延弟曾孫放字子仲為尚書外戚梁冀乘寵作亂首策誅之王室以績詔封都亭侯太僕太常司空毗天子而維四方克錯其功往烈有常于是司監爰暨邦人僉以宰相繼踵咸出斯里秦一漢三而虞氏世焉雖有積善餘慶終身之致亦斯社之所相也乃與樹碑作頌以示後昆惟王建祀明事百神乃顧斯社于我兆民明德惟馨其慶聿彰自嬴及漢四輔代昌爰我虞宗乃世重光元勳既立錫茲土疆乃公乃侯帝載用康神人協祚且巨且長凡我里人盡受嘉祥刊銘金石永世不忘陳留太守胡公碑君諱碩字季叡交阯都尉之孫太傅安樂侯之子也其先與楚同姓別封于胡以國為氏臻乎漢奕世載德不替舊勳君幼有嘉表克岐克嶷不見異物習與性成孝于二親養色甯意蒸蒸雍雍曾閔顏萊無以尚也總角入學治孟氏易歐陽尚書韓氏詩博綜古文周覽篇籍言語造次必以經綸加之行己忠儉事施順恕公體所安與眾共之驕吝不萌于內喜慍不形于外可謂無競伊人溫恭淑慎者也初以公在司徒除郎中宿衛十年遭叔父憂以疾自免州郡交辟皆不就後以大將軍高第拜侍御史遷諫議大夫以將軍事免官舉賢良方正不詣公車建寧元年召拜議郎納忠盡規匪懈于位遷侍中虎賁中郎將是年遭疾屢上印綬詔書聽許以侍中養疾其年七月被尚書召不任應命詔使謁者劉悝齎印綬即拜陳留太守君聞使者至加朝服拖紳使者致詔君以手自擊陳辭謝恩其月二十一日遣生奉章食後還與丞相荅意氣精了是日疾遂大漸刻漏未分奄忽而卒時年四十一天子憫悼詔使謁者王謙弔且送葬以中牢具祠賜錢五萬布百疋贈穀三千斛同位畢至赴弔雲集生榮未艾歿有餘哀于是遐邇搢紳爰暨門人相與嘆述君德追痛不永怛切情憭無不永懷行由己作名自人成先民既邁賴茲頌聲嗟哉明哲如何勿銘乃作辭曰猗歟懿德令聞有彰祗服其訓克構克堂孝思維則文藝丕光敦率忠恕眾悅其良綏弱以仁不云我彊爰自登朝進退以方見機而作如鴻之翔乃位常伯恪處左右兼掌虎賁禁戎允理遘茲虐痾帝用悼止俾守陳留庶篤其祉王人既詔景命不俟嗚呼昊天殲我英士如可贖也敦不百己哀哉永傷萬年是紀君諱碩字季叡交阯都尉之孫太傅安樂鄉侯之子也順帝時為郎中桓帝時遭叔父憂以疾自免荊州將軍比辟輒辭疾後以高等拜侍御史遷諫議大夫舉賢良方正病不詣公車建寧元年七月拜陳留太守病加不任應召詔使謁者劉悝即授印綬二十一日卒詔出遣使者王謙以中牢具祠特賜錢五萬布一百疋贈穀三千斛儔類赴送遠近鱗集于是陳留主簿高吉蔡軫等咸以郡選充備官屬來迎者三十四人奔驚跋涉願承清化逢天之戚不獲延祚痛心絕望忉怛永慕乃相與衰絰庭位號咷靈柩將窆申敕脩儀煢煢在疚輿服寮御部引各執其職路人感愴觀者嘆息蓋三綱之序與竝育以舊奉新嗟我行人敢不自勗遂樹碑作銘以表令德於藐下國瞻仰俊乂欽見我君爰綏我惠式昭績恩有勞其顇昊天不弔景命顛墜悠悠蒸黎惆悵喪氣政雖未宣古之遺愛祁祁我君習習冠蓋脩誠以迓曾不東邁靈魂裵𧙪靡所瞻逮惟其傷矣胸肝摧碎勒銘告哀傳于萬代, SBCK: ''}
+  - {type: punctuation, offset: 699, content: 。, id: KR4b0002_CHANT_005-bkkpn160}
+  - {type: 'tls:seg', offset: 699, content: '', id: KR4b0002_CHANT_005-3a.49}
+  - {type: punctuation, offset: 705, content: ，, id: KR4b0002_CHANT_005-bkkpn161}
+  - {type: 'tls:seg', offset: 705, content: '', id: KR4b0002_CHANT_005-3a.50}
+  - {type: variant, offset: 708, length: 17, content: 絀以公事去民神憤怒群公薦之帝曰俞哉, WYG: 可革遺愛結於人心超無窮而垂則}
+  - {type: variant, offset: 708, length: 17, content: 絀以公事去民神憤怒群公薦之帝曰俞哉, krp: 可革遺愛結於人心超無窮而垂則}
+  - {type: punctuation, offset: 709, content: ，, id: KR4b0002_CHANT_005-bkkpn162}
+  - {type: 'tls:seg', offset: 709, content: '', id: KR4b0002_CHANT_005-3a.51}
+  - {type: punctuation, offset: 713, content: ，, id: KR4b0002_CHANT_005-bkkpn163}
+  - {type: 'tls:seg', offset: 713, content: '', id: KR4b0002_CHANT_005-3a.52}
+  - {type: punctuation, offset: 717, content: ，, id: KR4b0002_CHANT_005-bkkpn164}
+  - {type: 'tls:seg', offset: 717, content: '', id: KR4b0002_CHANT_005-3a.53}
+  - {type: substitution, offset: 717, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
+  - {type: punctuation, offset: 721, content: 。, id: KR4b0002_CHANT_005-bkkpn165}
+  - {type: 'tls:seg', offset: 721, content: '', id: KR4b0002_CHANT_005-3a.54}
+  - {type: punctuation, offset: 723, content: ：, id: KR4b0002_CHANT_005-bkkpn166}
+  - {type: 'tls:seg', offset: 723, content: '', id: KR4b0002_CHANT_005-3a.55}
+  - {type: punctuation, offset: 725, content: ，, id: KR4b0002_CHANT_005-bkkpn167}
+  - {type: 'tls:seg', offset: 725, content: '', id: KR4b0002_CHANT_005-3a.56}
+  - {type: variant, offset: 727, length: 4, content: 將作大匠, WYG: ''}
+  - {type: variant, offset: 727, length: 4, content: 將作大匠, krp: ''}
+  - {type: punctuation, offset: 731, content: 、, id: KR4b0002_CHANT_005-bkkpn168}
+  - {type: punctuation, offset: 734, content: 、, id: KR4b0002_CHANT_005-bkkpn169}
+  - {type: variant, offset: 734, length: 49, content: 大鴻臚大僕射公所莅任憲天心以教育汰垢濁以揚清為國有賞蓋有億兆之心懿鑠之美昭登于上丕顯之化宣聞于下及, WYG: 遂作司農}
+  - {type: variant, offset: 734, length: 49, content: 大鴻臚大僕射公所莅任憲天心以教育汰垢濁以揚清為國有賞蓋有億兆之心懿鑠之美昭登于上丕顯之化宣聞于下及, krp: 遂作司農}
+  - {type: punctuation, offset: 737, content: 、, id: KR4b0002_CHANT_005-bkkpn170}
+  - {type: punctuation, offset: 740, content: 。, id: KR4b0002_CHANT_005-bkkpn171}
+  - {type: 'tls:seg', offset: 740, content: '', id: KR4b0002_CHANT_005-3a.57}
+  - {type: substitution, offset: 742, original: 莅, replacement: 蒞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4531}}
+  - {type: punctuation, offset: 744, content: ，, id: KR4b0002_CHANT_005-bkkpn172}
+  - {type: 'tls:seg', offset: 744, content: '', id: KR4b0002_CHANT_005-3a.58}
+  - {type: punctuation, offset: 750, content: ，, id: KR4b0002_CHANT_005-bkkpn173}
+  - {type: 'tls:seg', offset: 750, content: '', id: KR4b0002_CHANT_005-3a.59}
+  - {type: punctuation, offset: 756, content: ，, id: KR4b0002_CHANT_005-bkkpn174}
+  - {type: 'tls:seg', offset: 756, content: '', id: KR4b0002_CHANT_005-3a.60}
+  - {type: punctuation, offset: 760, content: 。, id: KR4b0002_CHANT_005-bkkpn175}
+  - {type: 'tls:seg', offset: 760, content: '', id: KR4b0002_CHANT_005-3a.61}
+  - {type: punctuation, offset: 766, content: ，, id: KR4b0002_CHANT_005-bkkpn176}
+  - {type: 'tls:seg', offset: 766, content: '', id: KR4b0002_CHANT_005-3a.62}
+  - {type: punctuation, offset: 770, content: ，, id: KR4b0002_CHANT_005-bkkpn177}
+  - {type: 'tls:seg', offset: 770, content: '', id: KR4b0002_CHANT_005-3a.63}
+  - {type: punctuation, offset: 774, content: ，, id: KR4b0002_CHANT_005-bkkpn178}
+  - {type: 'tls:seg', offset: 774, content: '', id: KR4b0002_CHANT_005-3a.64}
+  - {type: punctuation, offset: 778, content: ，, id: KR4b0002_CHANT_005-bkkpn179}
+  - {type: 'tls:seg', offset: 778, content: '', id: KR4b0002_CHANT_005-3a.65}
+  - {type: punctuation, offset: 782, content: ，, id: KR4b0002_CHANT_005-bkkpn180}
+  - {type: 'tls:seg', offset: 782, content: '', id: KR4b0002_CHANT_005-3a.66}
+  - {type: variant, offset: 784, length: 3, content: 台司位, WYG: ''}
+  - {type: variant, offset: 784, length: 3, content: 台司位, krp: ''}
+  - {type: punctuation, offset: 786, content: ，, id: KR4b0002_CHANT_005-bkkpn181}
+  - {type: 'tls:seg', offset: 786, content: '', id: KR4b0002_CHANT_005-3a.67}
+  - {type: punctuation, offset: 789, content: ，, id: KR4b0002_CHANT_005-bkkpn182}
+  - {type: 'tls:seg', offset: 789, content: '', id: KR4b0002_CHANT_005-3a.68}
+  - {type: variant, offset: 789, length: 24, content: 補袞闕敘彝倫天人交格終始無疵雖元凱翼虞周召輔姬未, WYG: 以援立}
+  - {type: variant, offset: 789, length: 24, content: 補袞闕敘彝倫天人交格終始無疵雖元凱翼虞周召輔姬未, krp: 以援立}
+  - {type: punctuation, offset: 792, content: ，, id: KR4b0002_CHANT_005-bkkpn183}
+  - {type: 'tls:seg', offset: 792, content: '', id: KR4b0002_CHANT_005-3a.69}
+  - {type: punctuation, offset: 795, content: ，, id: KR4b0002_CHANT_005-bkkpn184}
+  - {type: 'tls:seg', offset: 795, content: '', id: KR4b0002_CHANT_005-3a.70}
+  - {type: punctuation, offset: 799, content: ，, id: KR4b0002_CHANT_005-bkkpn185}
+  - {type: 'tls:seg', offset: 799, content: '', id: KR4b0002_CHANT_005-3a.71}
+  - {type: punctuation, offset: 803, content: 。, id: KR4b0002_CHANT_005-bkkpn186}
+  - {type: 'tls:seg', offset: 803, content: '', id: KR4b0002_CHANT_005-3a.72}
+  - {type: punctuation, offset: 808, content: ，, id: KR4b0002_CHANT_005-bkkpn187}
+  - {type: 'tls:seg', offset: 808, content: '', id: KR4b0002_CHANT_005-3a.73}
+  - {type: punctuation, offset: 812, content: ，, id: KR4b0002_CHANT_005-bkkpn188}
+  - {type: 'tls:seg', offset: 812, content: '', id: KR4b0002_CHANT_005-3a.74}
+  - {type: variant, offset: 814, length: 2, content: 或踰, WYG: ''}
+  - {type: variant, offset: 814, length: 2, content: 或踰, krp: ''}
+  - {type: punctuation, offset: 816, content: ，, id: KR4b0002_CHANT_005-bkkpn189}
+  - {type: 'tls:seg', offset: 816, content: '', id: KR4b0002_CHANT_005-3a.75}
+  - {type: variant, offset: 817, length: 1, content: 遂, WYG: 封安樂鄉侯録尚書事稱疾屢辭䇿賜就第復拜司空功成}
+  - {type: variant, offset: 817, length: 1, content: 遂, krp: 封安樂鄉侯録尚書事稱疾屢辭䇿賜就第復拜司空功成}
+  - {type: punctuation, offset: 820, content: ，, id: KR4b0002_CHANT_005-bkkpn190}
+  - {type: 'tls:seg', offset: 820, content: '', id: KR4b0002_CHANT_005-3a.76}
+  - {type: variant, offset: 820, length: 229, content: 以疾自遜求歸田里告老致仕七十有六熹平四年薨海內咨嗟莫不惻焉故吏潁川太守張溫等相與歎曰名莫隆于不朽德莫盛于萬世銘勒顯于鐘鼎清烈光于來裔刊石立碑載德不泯詞曰天垂三台地建五岳降生我哲應鼎之足奕世載德名昭圖錄既文且武桓桓紹續外則折衝內則大麓惟清惟敏品物以熙告老懸車天人靡欺曾不百齡圮我國基人之云亡八極悼思申德作頌光寵宣流鐫紀斯石鴻烈顯休陳留索昏庫上里社銘陳留索昏庫上里社銘曰社祀之建尚矣昔在聖帝有五行之官而共工子句龍為后土及其歾也遂為社祀故曰社者土地之主也周禮建為社, WYG: 俾}
+  - {type: variant, offset: 820, length: 229, content: 以疾自遜求歸田里告老致仕七十有六熹平四年薨海內咨嗟莫不惻焉故吏潁川太守張溫等相與歎曰名莫隆于不朽德莫盛于萬世銘勒顯于鐘鼎清烈光于來裔刊石立碑載德不泯詞曰天垂三台地建五岳降生我哲應鼎之足奕世載德名昭圖錄既文且武桓桓紹續外則折衝內則大麓惟清惟敏品物以熙告老懸車天人靡欺曾不百齡圮我國基人之云亡八極悼思申德作頌光寵宣流鐫紀斯石鴻烈顯休陳留索昏庫上里社銘陳留索昏庫上里社銘曰社祀之建尚矣昔在聖帝有五行之官而共工子句龍為后土及其歾也遂為社祀故曰社者土地之主也周禮建為社, krp: 俾}
+  - {type: punctuation, offset: 824, content: ，, id: KR4b0002_CHANT_005-bkkpn191}
+  - {type: 'tls:seg', offset: 824, content: '', id: KR4b0002_CHANT_005-3a.77}
+  - {type: punctuation, offset: 828, content: ，, id: KR4b0002_CHANT_005-bkkpn192}
+  - {type: 'tls:seg', offset: 828, content: '', id: KR4b0002_CHANT_005-3a.78}
+  - {type: punctuation, offset: 832, content: ，, id: KR4b0002_CHANT_005-bkkpn193}
+  - {type: 'tls:seg', offset: 832, content: '', id: KR4b0002_CHANT_005-3a.79}
+  - {type: punctuation, offset: 836, content: ，, id: KR4b0002_CHANT_005-bkkpn194}
+  - {type: 'tls:seg', offset: 836, content: '', id: KR4b0002_CHANT_005-3a.80}
+  - {type: punctuation, offset: 841, content: 。, id: KR4b0002_CHANT_005-bkkpn195}
+  - {type: 'tls:seg', offset: 841, content: '', id: KR4b0002_CHANT_005-3a.81}
+  - {type: punctuation, offset: 845, content: ，, id: KR4b0002_CHANT_005-bkkpn196}
+  - {type: 'tls:seg', offset: 845, content: '', id: KR4b0002_CHANT_005-3a.82}
+  - {type: punctuation, offset: 849, content: 。, id: KR4b0002_CHANT_005-bkkpn197}
+  - {type: 'tls:seg', offset: 849, content: '', id: KR4b0002_CHANT_005-3a.83}
+  - {type: punctuation, offset: 858, content: ，, id: KR4b0002_CHANT_005-bkkpn198}
+  - {type: 'tls:seg', offset: 858, content: '', id: KR4b0002_CHANT_005-3a.84}
+  - {type: punctuation, offset: 862, content: ：, id: KR4b0002_CHANT_005-bkkpn199}
+  - {type: 'tls:seg', offset: 862, content: '', id: KR4b0002_CHANT_005-3a.85}
+  - {type: punctuation, offset: 862, content: 「, id: KR4b0002_CHANT_005-bkkpn200}
+  - {type: punctuation, offset: 868, content: ，, id: KR4b0002_CHANT_005-bkkpn201}
+  - {type: 'tls:seg', offset: 868, content: '', id: KR4b0002_CHANT_005-3a.86}
+  - {type: punctuation, offset: 874, content: 。, id: KR4b0002_CHANT_005-bkkpn202}
+  - {type: 'tls:seg', offset: 874, content: '', id: KR4b0002_CHANT_005-3a.87}
+  - {type: punctuation, offset: 880, content: ，, id: KR4b0002_CHANT_005-bkkpn203}
+  - {type: 'tls:seg', offset: 880, content: '', id: KR4b0002_CHANT_005-3a.88}
+  - {type: punctuation, offset: 886, content: 。, id: KR4b0002_CHANT_005-bkkpn204}
+  - {type: 'tls:seg', offset: 886, content: '', id: KR4b0002_CHANT_005-3a.89}
+  - {type: punctuation, offset: 890, content: ，, id: KR4b0002_CHANT_005-bkkpn205}
+  - {type: 'tls:seg', offset: 890, content: '', id: KR4b0002_CHANT_005-3a.90}
+  - {type: punctuation, offset: 894, content: 。, id: KR4b0002_CHANT_005-bkkpn206}
+  - {type: punctuation, offset: 894, content: 」, id: KR4b0002_CHANT_005-bkkpn207}
+  - {type: xml-element, offset: 894, content: '', id: KR4b0002_CHANT_005-bkkxmlele10}
+  - {type: xml-element, offset: 894, content: '', id: KR4b0002_CHANT_005-bkkxmlele11}
+  - {type: 'tls:seg', offset: 894, content: '', id: KR4b0002_CHANT_005-4a.1}
+  - {type: 'tls:seg', offset: 894, content: '', id: KR4b0002_CHANT_005-4a.2}
+  - {type: punctuation, offset: 896, content: ：, id: KR4b0002_CHANT_005-bkkpn208}
+  - {type: 'tls:seg', offset: 896, content: '', id: KR4b0002_CHANT_005-4a.3}
+  - {type: punctuation, offset: 896, content: 「, id: KR4b0002_CHANT_005-bkkpn209}
+  - {type: punctuation, offset: 900, content: ，, id: KR4b0002_CHANT_005-bkkpn210}
+  - {type: 'tls:seg', offset: 900, content: '', id: KR4b0002_CHANT_005-4a.4}
+  - {type: substitution, offset: 903, original: 岳, replacement: 嶽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4348}}
+  - {type: punctuation, offset: 904, content: 。, id: KR4b0002_CHANT_005-bkkpn211}
+  - {type: 'tls:seg', offset: 904, content: '', id: KR4b0002_CHANT_005-4a.5}
+  - {type: punctuation, offset: 908, content: ，, id: KR4b0002_CHANT_005-bkkpn212}
+  - {type: 'tls:seg', offset: 908, content: '', id: KR4b0002_CHANT_005-4a.6}
+  - {type: punctuation, offset: 912, content: 。, id: KR4b0002_CHANT_005-bkkpn213}
+  - {type: 'tls:seg', offset: 912, content: '', id: KR4b0002_CHANT_005-4a.7}
+  - {type: punctuation, offset: 916, content: ，, id: KR4b0002_CHANT_005-bkkpn214}
+  - {type: 'tls:seg', offset: 916, content: '', id: KR4b0002_CHANT_005-4a.8}
+  - {type: substitution, offset: 919, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
+  - {type: punctuation, offset: 920, content: 。, id: KR4b0002_CHANT_005-bkkpn215}
+  - {type: 'tls:seg', offset: 920, content: '', id: KR4b0002_CHANT_005-4a.9}
+  - {type: punctuation, offset: 924, content: ，, id: KR4b0002_CHANT_005-bkkpn216}
+  - {type: 'tls:seg', offset: 924, content: '', id: KR4b0002_CHANT_005-4a.10}
+  - {type: punctuation, offset: 928, content: 。, id: KR4b0002_CHANT_005-bkkpn217}
+  - {type: 'tls:seg', offset: 928, content: '', id: KR4b0002_CHANT_005-4a.11}
+  - {type: punctuation, offset: 932, content: ，, id: KR4b0002_CHANT_005-bkkpn218}
+  - {type: 'tls:seg', offset: 932, content: '', id: KR4b0002_CHANT_005-4a.12}
+  - {type: punctuation, offset: 936, content: 。, id: KR4b0002_CHANT_005-bkkpn219}
+  - {type: 'tls:seg', offset: 936, content: '', id: KR4b0002_CHANT_005-4a.13}
+  - {type: punctuation, offset: 940, content: ，, id: KR4b0002_CHANT_005-bkkpn220}
+  - {type: 'tls:seg', offset: 940, content: '', id: KR4b0002_CHANT_005-4a.14}
+  - {type: punctuation, offset: 944, content: 。, id: KR4b0002_CHANT_005-bkkpn221}
+  - {type: 'tls:seg', offset: 944, content: '', id: KR4b0002_CHANT_005-4a.15}
+  - {type: punctuation, offset: 948, content: ，, id: KR4b0002_CHANT_005-bkkpn222}
+  - {type: 'tls:seg', offset: 948, content: '', id: KR4b0002_CHANT_005-4a.16}
+  - {type: punctuation, offset: 952, content: 。, id: KR4b0002_CHANT_005-bkkpn223}
+  - {type: 'tls:seg', offset: 952, content: '', id: KR4b0002_CHANT_005-4a.17}
+  - {type: punctuation, offset: 956, content: ，, id: KR4b0002_CHANT_005-bkkpn224}
+  - {type: 'tls:seg', offset: 956, content: '', id: KR4b0002_CHANT_005-4a.18}
+  - {type: punctuation, offset: 960, content: 。, id: KR4b0002_CHANT_005-bkkpn225}
+  - {type: 'tls:seg', offset: 960, content: '', id: KR4b0002_CHANT_005-4a.19}
+  - {type: punctuation, offset: 964, content: ，, id: KR4b0002_CHANT_005-bkkpn226}
+  - {type: 'tls:seg', offset: 964, content: '', id: KR4b0002_CHANT_005-4a.20}
+  - {type: punctuation, offset: 968, content: 。, id: KR4b0002_CHANT_005-bkkpn227}
+  - {type: 'tls:seg', offset: 968, content: '', id: KR4b0002_CHANT_005-4a.21}
+  - {type: punctuation, offset: 972, content: ，, id: KR4b0002_CHANT_005-bkkpn228}
+  - {type: 'tls:seg', offset: 972, content: '', id: KR4b0002_CHANT_005-4a.22}
+  - {type: punctuation, offset: 976, content: 。, id: KR4b0002_CHANT_005-bkkpn229}
+  - {type: 'tls:seg', offset: 976, content: '', id: KR4b0002_CHANT_005-4a.23}
+  - {type: punctuation, offset: 980, content: ，, id: KR4b0002_CHANT_005-bkkpn230}
+  - {type: 'tls:seg', offset: 980, content: '', id: KR4b0002_CHANT_005-4a.24}
+  - {type: punctuation, offset: 984, content: 。, id: KR4b0002_CHANT_005-bkkpn231}
+  - {type: punctuation, offset: 984, content: 」, id: KR4b0002_CHANT_005-bkkpn232}
+  - {type: xml-element, offset: 984, content: '', id: KR4b0002_CHANT_005-bkkxmlele12}
+  - {type: xml-element, offset: 984, content: '', id: KR4b0002_CHANT_005-bkkxmlele13}
+  - {type: 'tls:seg', offset: 984, content: '', id: KR4b0002_CHANT_005-5a.1}
+  - {type: 'tls:seg', offset: 984, content: '', id: KR4b0002_CHANT_005-5a.2}
+  - {type: punctuation, offset: 984, content: 《, id: KR4b0002_CHANT_005-bkkpn233}
+  - {type: punctuation, offset: 993, content: 》, id: KR4b0002_CHANT_005-bkkpn234}
+  - {type: xml-element, offset: 993, content: '', id: KR4b0002_CHANT_005-bkkxmlele14}
+  - {type: xml-element, offset: 993, content: '', id: KR4b0002_CHANT_005-bkkxmlele15}
+  - {type: 'tls:seg', offset: 993, content: '', id: KR4b0002_CHANT_005-5a.3}
+  - {type: punctuation, offset: 993, content: 《, id: KR4b0002_CHANT_005-bkkpn235}
+  - {type: punctuation, offset: 1002, content: 》, id: KR4b0002_CHANT_005-bkkpn236}
+  - {type: xml-element, offset: 1002, content: '', id: KR4b0002_CHANT_005-bkkxmlele16}
+  - {type: xml-element, offset: 1002, content: '', id: KR4b0002_CHANT_005-bkkxmlele17}
+  - {type: 'tls:seg', offset: 1002, content: '', id: KR4b0002_CHANT_005-5a.4}
+  - {type: punctuation, offset: 1003, content: ：, id: KR4b0002_CHANT_005-bkkpn237}
+  - {type: 'tls:seg', offset: 1003, content: '', id: KR4b0002_CHANT_005-5a.5}
+  - {type: punctuation, offset: 1009, content: 。, id: KR4b0002_CHANT_005-bkkpn238}
+  - {type: 'tls:seg', offset: 1009, content: '', id: KR4b0002_CHANT_005-5a.6}
+  - {type: punctuation, offset: 1018, content: ，, id: KR4b0002_CHANT_005-bkkpn239}
+  - {type: 'tls:seg', offset: 1018, content: '', id: KR4b0002_CHANT_005-5a.7}
+  - {type: punctuation, offset: 1027, content: 。, id: KR4b0002_CHANT_005-bkkpn240}
+  - {type: 'tls:seg', offset: 1027, content: '', id: KR4b0002_CHANT_005-5a.8}
+  - {type: punctuation, offset: 1031, content: ，, id: KR4b0002_CHANT_005-bkkpn241}
+  - {type: 'tls:seg', offset: 1031, content: '', id: KR4b0002_CHANT_005-5a.9}
+  - {type: punctuation, offset: 1035, content: 。, id: KR4b0002_CHANT_005-bkkpn242}
+  - {type: 'tls:seg', offset: 1035, content: '', id: KR4b0002_CHANT_005-5a.10}
+  - {type: punctuation, offset: 1039, content: 、, id: KR4b0002_CHANT_005-bkkpn243}
+  - {type: punctuation, offset: 1044, content: 。, id: KR4b0002_CHANT_005-bkkpn244}
+  - {type: 'tls:seg', offset: 1044, content: '', id: KR4b0002_CHANT_005-5a.11}
+  - {type: punctuation, offset: 1044, content: 《, id: KR4b0002_CHANT_005-bkkpn245}
+  - {type: punctuation, offset: 1046, content: 》, id: KR4b0002_CHANT_005-bkkpn246}
+  - {type: punctuation, offset: 1046, content: 「, id: KR4b0002_CHANT_005-bkkpn247}
+  - {type: punctuation, offset: 1050, content: ，, id: KR4b0002_CHANT_005-bkkpn248}
+  - {type: 'tls:seg', offset: 1050, content: '', id: KR4b0002_CHANT_005-5a.12}
+  - {type: variant, offset: 1050, length: 22, content: 左宗廟右社稷戎醜攸行于是受脤土膏恆動于是祈農, WYG: 特進}
+  - {type: variant, offset: 1050, length: 22, content: 左宗廟右社稷戎醜攸行于是受脤土膏恆動于是祈農, krp: 特進}
+  - {type: punctuation, offset: 1053, content: ，, id: KR4b0002_CHANT_005-bkkpn249}
+  - {type: 'tls:seg', offset: 1053, content: '', id: KR4b0002_CHANT_005-5a.13}
+  - {type: punctuation, offset: 1056, content: 。, id: KR4b0002_CHANT_005-bkkpn250}
+  - {type: punctuation, offset: 1056, content: 」, id: KR4b0002_CHANT_005-bkkpn251}
+  - {type: 'tls:seg', offset: 1056, content: '', id: KR4b0002_CHANT_005-5a.14}
+  - {type: punctuation, offset: 1060, content: ，, id: KR4b0002_CHANT_005-bkkpn252}
+  - {type: 'tls:seg', offset: 1060, content: '', id: KR4b0002_CHANT_005-5a.15}
+  - {type: punctuation, offset: 1064, content: 。, id: KR4b0002_CHANT_005-bkkpn253}
+  - {type: 'tls:seg', offset: 1064, content: '', id: KR4b0002_CHANT_005-5a.16}
+  - {type: punctuation, offset: 1068, content: ，, id: KR4b0002_CHANT_005-bkkpn254}
+  - {type: 'tls:seg', offset: 1068, content: '', id: KR4b0002_CHANT_005-5a.17}
+  - {type: punctuation, offset: 1072, content: 。, id: KR4b0002_CHANT_005-bkkpn255}
+  - {type: 'tls:seg', offset: 1072, content: '', id: KR4b0002_CHANT_005-5a.18}
+  - {type: variant, offset: 1073, length: 77, content: 班之于兆民春秋之中命之供祠故自有國至于黎庶莫不祀焉惟斯庫里古陽武之戶牖鄉也春秋時有子華為秦相漢興陳平由此社宰遂佐高帝克定天下為右丞相封曲逆侯永平之世虞延為, WYG: 拜}
+  - {type: variant, offset: 1073, length: 77, content: 班之于兆民春秋之中命之供祠故自有國至于黎庶莫不祀焉惟斯庫里古陽武之戶牖鄉也春秋時有子華為秦相漢興陳平由此社宰遂佐高帝克定天下為右丞相封曲逆侯永平之世虞延為, krp: 拜}
+  - {type: punctuation, offset: 1078, content: 。, id: KR4b0002_CHANT_005-bkkpn256}
+  - {type: 'tls:seg', offset: 1078, content: '', id: KR4b0002_CHANT_005-5a.19}
+  - {type: punctuation, offset: 1082, content: ，, id: KR4b0002_CHANT_005-bkkpn257}
+  - {type: 'tls:seg', offset: 1082, content: '', id: KR4b0002_CHANT_005-5a.20}
+  - {type: punctuation, offset: 1086, content: 。, id: KR4b0002_CHANT_005-bkkpn258}
+  - {type: 'tls:seg', offset: 1086, content: '', id: KR4b0002_CHANT_005-5a.21}
+  - {type: punctuation, offset: 1094, content: ，, id: KR4b0002_CHANT_005-bkkpn259}
+  - {type: 'tls:seg', offset: 1094, content: '', id: KR4b0002_CHANT_005-5a.22}
+  - {type: punctuation, offset: 1098, content: 。, id: KR4b0002_CHANT_005-bkkpn260}
+  - {type: 'tls:seg', offset: 1098, content: '', id: KR4b0002_CHANT_005-5a.23}
+  - {type: punctuation, offset: 1102, content: ，, id: KR4b0002_CHANT_005-bkkpn261}
+  - {type: 'tls:seg', offset: 1102, content: '', id: KR4b0002_CHANT_005-5a.24}
+  - {type: punctuation, offset: 1110, content: 。, id: KR4b0002_CHANT_005-bkkpn262}
+  - {type: 'tls:seg', offset: 1110, content: '', id: KR4b0002_CHANT_005-5a.25}
+  - {type: punctuation, offset: 1119, content: 。, id: KR4b0002_CHANT_005-bkkpn263}
+  - {type: 'tls:seg', offset: 1119, content: '', id: KR4b0002_CHANT_005-5a.26}
+  - {type: punctuation, offset: 1121, content: ，, id: KR4b0002_CHANT_005-bkkpn264}
+  - {type: 'tls:seg', offset: 1121, content: '', id: KR4b0002_CHANT_005-5a.27}
+  - {type: punctuation, offset: 1127, content: ，, id: KR4b0002_CHANT_005-bkkpn265}
+  - {type: 'tls:seg', offset: 1127, content: '', id: KR4b0002_CHANT_005-5a.28}
+  - {type: punctuation, offset: 1131, content: ，, id: KR4b0002_CHANT_005-bkkpn266}
+  - {type: 'tls:seg', offset: 1131, content: '', id: KR4b0002_CHANT_005-5a.29}
+  - {type: punctuation, offset: 1135, content: ，, id: KR4b0002_CHANT_005-bkkpn267}
+  - {type: 'tls:seg', offset: 1135, content: '', id: KR4b0002_CHANT_005-5a.30}
+  - {type: punctuation, offset: 1139, content: ，, id: KR4b0002_CHANT_005-bkkpn268}
+  - {type: 'tls:seg', offset: 1139, content: '', id: KR4b0002_CHANT_005-5a.31}
+  - {type: punctuation, offset: 1143, content: 。, id: KR4b0002_CHANT_005-bkkpn269}
+  - {type: 'tls:seg', offset: 1143, content: '', id: KR4b0002_CHANT_005-5a.32}
+  - {type: punctuation, offset: 1147, content: ，, id: KR4b0002_CHANT_005-bkkpn270}
+  - {type: 'tls:seg', offset: 1147, content: '', id: KR4b0002_CHANT_005-5a.33}
+  - {type: punctuation, offset: 1152, content: 、, id: KR4b0002_CHANT_005-bkkpn271}
+  - {type: variant, offset: 1152, length: 16, content: 司徒封公至延熹延弟曾孫放字子仲為, WYG: 復以特進致命休神又拜太尉遜位歸爵旋於舊土徵拜太中大夫}
+  - {type: variant, offset: 1152, length: 16, content: 司徒封公至延熹延弟曾孫放字子仲為, krp: 復以特進致命休神又拜太尉遜位歸爵旋於舊土徵拜太中大夫}
+  - {type: punctuation, offset: 1156, content: ，, id: KR4b0002_CHANT_005-bkkpn272}
+  - {type: 'tls:seg', offset: 1156, content: '', id: KR4b0002_CHANT_005-5a.34}
+  - {type: punctuation, offset: 1159, content: ，, id: KR4b0002_CHANT_005-bkkpn273}
+  - {type: 'tls:seg', offset: 1159, content: '', id: KR4b0002_CHANT_005-5a.35}
+  - {type: punctuation, offset: 1167, content: ，, id: KR4b0002_CHANT_005-bkkpn274}
+  - {type: 'tls:seg', offset: 1167, content: '', id: KR4b0002_CHANT_005-5a.36}
+  - {type: punctuation, offset: 1170, content: 。, id: KR4b0002_CHANT_005-bkkpn275}
+  - {type: 'tls:seg', offset: 1170, content: '', id: KR4b0002_CHANT_005-5a.37}
+  - {type: variant, offset: 1170, length: 21, content: 外戚梁冀乘寵作亂首策誅之王室以績詔封都亭侯, WYG: 令}
+  - {type: variant, offset: 1170, length: 21, content: 外戚梁冀乘寵作亂首策誅之王室以績詔封都亭侯, krp: 令}
+  - {type: punctuation, offset: 1178, content: ，, id: KR4b0002_CHANT_005-bkkpn276}
+  - {type: 'tls:seg', offset: 1178, content: '', id: KR4b0002_CHANT_005-5a.38}
+  - {type: punctuation, offset: 1182, content: 。, id: KR4b0002_CHANT_005-bkkpn277}
+  - {type: 'tls:seg', offset: 1182, content: '', id: KR4b0002_CHANT_005-5a.39}
+  - {type: punctuation, offset: 1186, content: ，, id: KR4b0002_CHANT_005-bkkpn278}
+  - {type: 'tls:seg', offset: 1186, content: '', id: KR4b0002_CHANT_005-5a.40}
+  - {type: punctuation, offset: 1191, content: 、, id: KR4b0002_CHANT_005-bkkpn279}
+  - {type: punctuation, offset: 1193, content: 、, id: KR4b0002_CHANT_005-bkkpn280}
+  - {type: punctuation, offset: 1195, content: 、, id: KR4b0002_CHANT_005-bkkpn281}
+  - {type: variant, offset: 1196, length: 2, content: 空毗, WYG: 徒永康之初以定䇿元功復封前邑録尚書事疾病就第又授太傅入參機衡五蹈九列七統三事諒闇之際三據冢宰和神人於宗伯理水土於下台訓五品於司徒耀三辰於上階光弼六世歴載三十自漢興以来鼎臣元輔耋艾老成勲被萬世與禄終始未有若公者焉春秋八十二建寧五年三月壬戌薨於位}
+  - {type: page-break, offset: 1196, content: '', id: KR4b0002_WYG_005-23b, image: WYG1063/WYG1063-0206d.png}
+  - {type: variant, offset: 1196, length: 2, content: 空毗, krp: 徒永康之初以定䇿元功復封前邑録尚書事疾病就第又授太傅入參機衡五蹈九列七統三事諒闇之際三據冢宰和神人於宗伯理水土於下台訓五品於司徒耀三辰於上階光弼六世歴載三十自漢興以来鼎臣元輔耋艾老成勲被萬世與禄終始未有若公者焉春秋八十二建寧五年三月壬戌薨於位}
+  - {type: punctuation, offset: 1197, content: 。, id: KR4b0002_CHANT_005-bkkpn282}
+  - {type: 'tls:seg', offset: 1197, content: '', id: KR4b0002_CHANT_005-5a.41}
+  - {type: variant, offset: 1200, length: 357, content: 而維四方克錯其功往烈有常于是司監爰暨邦人僉以宰相繼踵咸出斯里秦一漢三而虞氏世焉雖有積善餘慶終身之致亦斯社之所相也乃與樹碑作頌以示後昆惟王建祀明事百神乃顧斯社于我兆民明德惟馨其慶聿彰自嬴及漢四輔代昌爰我虞宗乃世重光元勳既立錫茲土疆乃公乃侯帝載用康神人協祚且巨且長凡我里人盡受嘉祥刊銘金石永世不忘陳留太守胡公碑君諱碩字季叡交阯都尉之孫太傅安樂侯之子也其先與楚同姓別封于胡以國為氏臻乎漢奕世載德不替舊勳君幼有嘉表克岐克嶷不見異物習與性成孝于二親養色甯意蒸蒸雍雍曾閔顏萊無以尚也總角入學治孟氏易歐陽尚書韓氏詩博綜古文周覽篇籍言語造次必以經綸加之行己忠儉事施順恕公體所安與眾共之驕吝不萌于內喜慍不形于外可謂無競伊人溫恭淑慎者也初以公在司徒除郎中宿衛十年遭叔父憂以疾自免州郡交辟皆不就後以大將軍高第拜侍御史遷諫議大夫以將軍事免, WYG: 悼惜羣后傷懐詔五}
+  - {type: variant, offset: 1200, length: 357, content: 而維四方克錯其功往烈有常于是司監爰暨邦人僉以宰相繼踵咸出斯里秦一漢三而虞氏世焉雖有積善餘慶終身之致亦斯社之所相也乃與樹碑作頌以示後昆惟王建祀明事百神乃顧斯社于我兆民明德惟馨其慶聿彰自嬴及漢四輔代昌爰我虞宗乃世重光元勳既立錫茲土疆乃公乃侯帝載用康神人協祚且巨且長凡我里人盡受嘉祥刊銘金石永世不忘陳留太守胡公碑君諱碩字季叡交阯都尉之孫太傅安樂侯之子也其先與楚同姓別封于胡以國為氏臻乎漢奕世載德不替舊勳君幼有嘉表克岐克嶷不見異物習與性成孝于二親養色甯意蒸蒸雍雍曾閔顏萊無以尚也總角入學治孟氏易歐陽尚書韓氏詩博綜古文周覽篇籍言語造次必以經綸加之行己忠儉事施順恕公體所安與眾共之驕吝不萌于內喜慍不形于外可謂無競伊人溫恭淑慎者也初以公在司徒除郎中宿衛十年遭叔父憂以疾自免州郡交辟皆不就後以大將軍高第拜侍御史遷諫議大夫以將軍事免, krp: 悼惜羣后傷懐詔五}
+  - {type: punctuation, offset: 1204, content: ，, id: KR4b0002_CHANT_005-bkkpn283}
+  - {type: 'tls:seg', offset: 1204, content: '', id: KR4b0002_CHANT_005-5a.42}
+  - {type: punctuation, offset: 1208, content: ，, id: KR4b0002_CHANT_005-bkkpn284}
+  - {type: 'tls:seg', offset: 1208, content: '', id: KR4b0002_CHANT_005-5a.43}
+  - {type: punctuation, offset: 1212, content: 。, id: KR4b0002_CHANT_005-bkkpn285}
+  - {type: 'tls:seg', offset: 1212, content: '', id: KR4b0002_CHANT_005-5a.44}
+  - {type: punctuation, offset: 1216, content: ，, id: KR4b0002_CHANT_005-bkkpn286}
+  - {type: 'tls:seg', offset: 1216, content: '', id: KR4b0002_CHANT_005-5a.45}
+  - {type: punctuation, offset: 1220, content: ，, id: KR4b0002_CHANT_005-bkkpn287}
+  - {type: 'tls:seg', offset: 1220, content: '', id: KR4b0002_CHANT_005-5a.46}
+  - {type: punctuation, offset: 1226, content: ，, id: KR4b0002_CHANT_005-bkkpn288}
+  - {type: 'tls:seg', offset: 1226, content: '', id: KR4b0002_CHANT_005-5a.47}
+  - {type: punctuation, offset: 1230, content: ，, id: KR4b0002_CHANT_005-bkkpn289}
+  - {type: 'tls:seg', offset: 1230, content: '', id: KR4b0002_CHANT_005-5a.48}
+  - {type: punctuation, offset: 1239, content: 。, id: KR4b0002_CHANT_005-bkkpn290}
+  - {type: 'tls:seg', offset: 1239, content: '', id: KR4b0002_CHANT_005-5a.49}
+  - {type: punctuation, offset: 1245, content: ，, id: KR4b0002_CHANT_005-bkkpn291}
+  - {type: 'tls:seg', offset: 1245, content: '', id: KR4b0002_CHANT_005-5a.50}
+  - {type: punctuation, offset: 1249, content: ，, id: KR4b0002_CHANT_005-bkkpn292}
+  - {type: 'tls:seg', offset: 1249, content: '', id: KR4b0002_CHANT_005-5a.51}
+  - {type: punctuation, offset: 1256, content: 。, id: KR4b0002_CHANT_005-bkkpn293}
+  - {type: 'tls:seg', offset: 1256, content: '', id: KR4b0002_CHANT_005-5a.52}
+  - {type: punctuation, offset: 1262, content: ，, id: KR4b0002_CHANT_005-bkkpn294}
+  - {type: 'tls:seg', offset: 1262, content: '', id: KR4b0002_CHANT_005-5a.53}
+  - {type: punctuation, offset: 1266, content: 。, id: KR4b0002_CHANT_005-bkkpn295}
+  - {type: xml-element, offset: 1266, content: '', id: KR4b0002_CHANT_005-bkkxmlele18}
+  - {type: xml-element, offset: 1266, content: '', id: KR4b0002_CHANT_005-bkkxmlele19}
+  - {type: 'tls:seg', offset: 1266, content: '', id: KR4b0002_CHANT_005-6a.1}
+  - {type: 'tls:seg', offset: 1266, content: '', id: KR4b0002_CHANT_005-6a.2}
+  - {type: punctuation, offset: 1270, content: ，, id: KR4b0002_CHANT_005-bkkpn296}
+  - {type: 'tls:seg', offset: 1270, content: '', id: KR4b0002_CHANT_005-6a.3}
+  - {type: punctuation, offset: 1274, content: ，, id: KR4b0002_CHANT_005-bkkpn297}
+  - {type: 'tls:seg', offset: 1274, content: '', id: KR4b0002_CHANT_005-6a.4}
+  - {type: punctuation, offset: 1278, content: ，, id: KR4b0002_CHANT_005-bkkpn298}
+  - {type: 'tls:seg', offset: 1278, content: '', id: KR4b0002_CHANT_005-6a.5}
+  - {type: punctuation, offset: 1282, content: 。, id: KR4b0002_CHANT_005-bkkpn299}
+  - {type: 'tls:seg', offset: 1282, content: '', id: KR4b0002_CHANT_005-6a.6}
+  - {type: punctuation, offset: 1286, content: ，, id: KR4b0002_CHANT_005-bkkpn300}
+  - {type: 'tls:seg', offset: 1286, content: '', id: KR4b0002_CHANT_005-6a.7}
+  - {type: punctuation, offset: 1290, content: ，, id: KR4b0002_CHANT_005-bkkpn301}
+  - {type: 'tls:seg', offset: 1290, content: '', id: KR4b0002_CHANT_005-6a.8}
+  - {type: punctuation, offset: 1294, content: ，, id: KR4b0002_CHANT_005-bkkpn302}
+  - {type: 'tls:seg', offset: 1294, content: '', id: KR4b0002_CHANT_005-6a.9}
+  - {type: punctuation, offset: 1298, content: 。, id: KR4b0002_CHANT_005-bkkpn303}
+  - {type: 'tls:seg', offset: 1298, content: '', id: KR4b0002_CHANT_005-6a.10}
+  - {type: punctuation, offset: 1302, content: ，, id: KR4b0002_CHANT_005-bkkpn304}
+  - {type: 'tls:seg', offset: 1302, content: '', id: KR4b0002_CHANT_005-6a.11}
+  - {type: punctuation, offset: 1306, content: 。, id: KR4b0002_CHANT_005-bkkpn305}
+  - {type: 'tls:seg', offset: 1306, content: '', id: KR4b0002_CHANT_005-6a.12}
+  - {type: punctuation, offset: 1310, content: ，, id: KR4b0002_CHANT_005-bkkpn306}
+  - {type: 'tls:seg', offset: 1310, content: '', id: KR4b0002_CHANT_005-6a.13}
+  - {type: punctuation, offset: 1314, content: ，, id: KR4b0002_CHANT_005-bkkpn307}
+  - {type: 'tls:seg', offset: 1314, content: '', id: KR4b0002_CHANT_005-6a.14}
+  - {type: punctuation, offset: 1318, content: ，, id: KR4b0002_CHANT_005-bkkpn308}
+  - {type: 'tls:seg', offset: 1318, content: '', id: KR4b0002_CHANT_005-6a.15}
+  - {type: punctuation, offset: 1322, content: 。, id: KR4b0002_CHANT_005-bkkpn309}
+  - {type: 'tls:seg', offset: 1322, content: '', id: KR4b0002_CHANT_005-6a.16}
+  - {type: punctuation, offset: 1326, content: ，, id: KR4b0002_CHANT_005-bkkpn310}
+  - {type: 'tls:seg', offset: 1326, content: '', id: KR4b0002_CHANT_005-6a.17}
+  - {type: punctuation, offset: 1330, content: ，, id: KR4b0002_CHANT_005-bkkpn311}
+  - {type: 'tls:seg', offset: 1330, content: '', id: KR4b0002_CHANT_005-6a.18}
+  - {type: punctuation, offset: 1334, content: ，, id: KR4b0002_CHANT_005-bkkpn312}
+  - {type: 'tls:seg', offset: 1334, content: '', id: KR4b0002_CHANT_005-6a.19}
+  - {type: punctuation, offset: 1338, content: 。, id: KR4b0002_CHANT_005-bkkpn313}
+  - {type: 'tls:seg', offset: 1338, content: '', id: KR4b0002_CHANT_005-6a.20}
+  - {type: punctuation, offset: 1342, content: ，, id: KR4b0002_CHANT_005-bkkpn314}
+  - {type: 'tls:seg', offset: 1342, content: '', id: KR4b0002_CHANT_005-6a.21}
+  - {type: punctuation, offset: 1346, content: 。, id: KR4b0002_CHANT_005-bkkpn315}
+  - {type: xml-element, offset: 1346, content: '', id: KR4b0002_CHANT_005-bkkxmlele20}
+  - {type: xml-element, offset: 1346, content: '', id: KR4b0002_CHANT_005-bkkxmlele21}
+  - {type: 'tls:seg', offset: 1346, content: '', id: KR4b0002_CHANT_005-7a.1}
+  - {type: 'tls:seg', offset: 1346, content: '', id: KR4b0002_CHANT_005-7a.2}
+  - {type: punctuation, offset: 1346, content: 《, id: KR4b0002_CHANT_005-bkkpn316}
+  - {type: punctuation, offset: 1353, content: 》, id: KR4b0002_CHANT_005-bkkpn317}
+  - {type: xml-element, offset: 1353, content: '', id: KR4b0002_CHANT_005-bkkxmlele22}
+  - {type: xml-element, offset: 1353, content: '', id: KR4b0002_CHANT_005-bkkxmlele23}
+  - {type: 'tls:seg', offset: 1353, content: '', id: KR4b0002_CHANT_005-7a.3}
+  - {type: punctuation, offset: 1356, content: ，, id: KR4b0002_CHANT_005-bkkpn318}
+  - {type: 'tls:seg', offset: 1356, content: '', id: KR4b0002_CHANT_005-7a.4}
+  - {type: substitution, offset: 1358, original: 叡, replacement: 睿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2361}}
+  - {type: punctuation, offset: 1359, content: ，, id: KR4b0002_CHANT_005-bkkpn319}
+  - {type: 'tls:seg', offset: 1359, content: '', id: KR4b0002_CHANT_005-7a.5}
+  - {type: substitution, offset: 1360, original: 阯, replacement: 址, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0285}}
+  - {type: punctuation, offset: 1365, content: ，, id: KR4b0002_CHANT_005-bkkpn320}
+  - {type: 'tls:seg', offset: 1365, content: '', id: KR4b0002_CHANT_005-7a.6}
+  - {type: punctuation, offset: 1373, content: 。, id: KR4b0002_CHANT_005-bkkpn321}
+  - {type: 'tls:seg', offset: 1373, content: '', id: KR4b0002_CHANT_005-7a.7}
+  - {type: punctuation, offset: 1379, content: ，, id: KR4b0002_CHANT_005-bkkpn322}
+  - {type: 'tls:seg', offset: 1379, content: '', id: KR4b0002_CHANT_005-7a.8}
+  - {type: punctuation, offset: 1383, content: ，, id: KR4b0002_CHANT_005-bkkpn323}
+  - {type: 'tls:seg', offset: 1383, content: '', id: KR4b0002_CHANT_005-7a.9}
+  - {type: punctuation, offset: 1387, content: 。, id: KR4b0002_CHANT_005-bkkpn324}
+  - {type: 'tls:seg', offset: 1387, content: '', id: KR4b0002_CHANT_005-7a.10}
+  - {type: punctuation, offset: 1390, content: ，, id: KR4b0002_CHANT_005-bkkpn325}
+  - {type: 'tls:seg', offset: 1390, content: '', id: KR4b0002_CHANT_005-7a.11}
+  - {type: punctuation, offset: 1394, content: ，, id: KR4b0002_CHANT_005-bkkpn326}
+  - {type: 'tls:seg', offset: 1394, content: '', id: KR4b0002_CHANT_005-7a.12}
+  - {type: punctuation, offset: 1398, content: 。, id: KR4b0002_CHANT_005-bkkpn327}
+  - {type: 'tls:seg', offset: 1398, content: '', id: KR4b0002_CHANT_005-7a.13}
+  - {type: punctuation, offset: 1403, content: ，, id: KR4b0002_CHANT_005-bkkpn328}
+  - {type: 'tls:seg', offset: 1403, content: '', id: KR4b0002_CHANT_005-7a.14}
+  - {type: punctuation, offset: 1407, content: ，, id: KR4b0002_CHANT_005-bkkpn329}
+  - {type: 'tls:seg', offset: 1407, content: '', id: KR4b0002_CHANT_005-7a.15}
+  - {type: punctuation, offset: 1411, content: ，, id: KR4b0002_CHANT_005-bkkpn330}
+  - {type: 'tls:seg', offset: 1411, content: '', id: KR4b0002_CHANT_005-7a.16}
+  - {type: punctuation, offset: 1415, content: 。, id: KR4b0002_CHANT_005-bkkpn331}
+  - {type: 'tls:seg', offset: 1415, content: '', id: KR4b0002_CHANT_005-7a.17}
+  - {type: punctuation, offset: 1419, content: ，, id: KR4b0002_CHANT_005-bkkpn332}
+  - {type: 'tls:seg', offset: 1419, content: '', id: KR4b0002_CHANT_005-7a.18}
+  - {type: substitution, offset: 1421, original: 甯, replacement: 寧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0117}}
+  - {type: punctuation, offset: 1423, content: ，, id: KR4b0002_CHANT_005-bkkpn333}
+  - {type: 'tls:seg', offset: 1423, content: '', id: KR4b0002_CHANT_005-7a.19}
+  - {type: punctuation, offset: 1427, content: ，, id: KR4b0002_CHANT_005-bkkpn334}
+  - {type: 'tls:seg', offset: 1427, content: '', id: KR4b0002_CHANT_005-7a.20}
+  - {type: punctuation, offset: 1431, content: ，, id: KR4b0002_CHANT_005-bkkpn335}
+  - {type: 'tls:seg', offset: 1431, content: '', id: KR4b0002_CHANT_005-7a.21}
+  - {type: punctuation, offset: 1435, content: 。, id: KR4b0002_CHANT_005-bkkpn336}
+  - {type: 'tls:seg', offset: 1435, content: '', id: KR4b0002_CHANT_005-7a.22}
+  - {type: punctuation, offset: 1439, content: ，, id: KR4b0002_CHANT_005-bkkpn337}
+  - {type: 'tls:seg', offset: 1439, content: '', id: KR4b0002_CHANT_005-7a.23}
+  - {type: punctuation, offset: 1442, content: 《, id: KR4b0002_CHANT_005-bkkpn338}
+  - {type: punctuation, offset: 1443, content: 》, id: KR4b0002_CHANT_005-bkkpn339}
+  - {type: punctuation, offset: 1443, content: 、, id: KR4b0002_CHANT_005-bkkpn340}
+  - {type: punctuation, offset: 1445, content: 《, id: KR4b0002_CHANT_005-bkkpn341}
+  - {type: punctuation, offset: 1447, content: 》, id: KR4b0002_CHANT_005-bkkpn342}
+  - {type: punctuation, offset: 1447, content: 、, id: KR4b0002_CHANT_005-bkkpn343}
+  - {type: punctuation, offset: 1449, content: 《, id: KR4b0002_CHANT_005-bkkpn344}
+  - {type: punctuation, offset: 1450, content: 》, id: KR4b0002_CHANT_005-bkkpn345}
+  - {type: punctuation, offset: 1450, content: ，, id: KR4b0002_CHANT_005-bkkpn346}
+  - {type: 'tls:seg', offset: 1450, content: '', id: KR4b0002_CHANT_005-7a.24}
+  - {type: punctuation, offset: 1454, content: ，, id: KR4b0002_CHANT_005-bkkpn347}
+  - {type: 'tls:seg', offset: 1454, content: '', id: KR4b0002_CHANT_005-7a.25}
+  - {type: punctuation, offset: 1458, content: ，, id: KR4b0002_CHANT_005-bkkpn348}
+  - {type: 'tls:seg', offset: 1458, content: '', id: KR4b0002_CHANT_005-7a.26}
+  - {type: punctuation, offset: 1466, content: ，, id: KR4b0002_CHANT_005-bkkpn349}
+  - {type: 'tls:seg', offset: 1466, content: '', id: KR4b0002_CHANT_005-7a.27}
+  - {type: punctuation, offset: 1472, content: ，, id: KR4b0002_CHANT_005-bkkpn350}
+  - {type: 'tls:seg', offset: 1472, content: '', id: KR4b0002_CHANT_005-7a.28}
+  - {type: punctuation, offset: 1476, content: 。, id: KR4b0002_CHANT_005-bkkpn351}
+  - {type: 'tls:seg', offset: 1476, content: '', id: KR4b0002_CHANT_005-7a.29}
+  - {type: punctuation, offset: 1480, content: ，, id: KR4b0002_CHANT_005-bkkpn352}
+  - {type: 'tls:seg', offset: 1480, content: '', id: KR4b0002_CHANT_005-7a.30}
+  - {type: substitution, offset: 1481, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 1484, content: ，, id: KR4b0002_CHANT_005-bkkpn353}
+  - {type: 'tls:seg', offset: 1484, content: '', id: KR4b0002_CHANT_005-7a.31}
+  - {type: punctuation, offset: 1490, content: ，, id: KR4b0002_CHANT_005-bkkpn354}
+  - {type: 'tls:seg', offset: 1490, content: '', id: KR4b0002_CHANT_005-7a.32}
+  - {type: punctuation, offset: 1496, content: 。, id: KR4b0002_CHANT_005-bkkpn355}
+  - {type: 'tls:seg', offset: 1496, content: '', id: KR4b0002_CHANT_005-7a.33}
+  - {type: punctuation, offset: 1502, content: ，, id: KR4b0002_CHANT_005-bkkpn356}
+  - {type: 'tls:seg', offset: 1502, content: '', id: KR4b0002_CHANT_005-7a.34}
+  - {type: punctuation, offset: 1508, content: 。, id: KR4b0002_CHANT_005-bkkpn357}
+  - {type: 'tls:seg', offset: 1508, content: '', id: KR4b0002_CHANT_005-7a.35}
+  - {type: punctuation, offset: 1514, content: ，, id: KR4b0002_CHANT_005-bkkpn358}
+  - {type: 'tls:seg', offset: 1514, content: '', id: KR4b0002_CHANT_005-7a.36}
+  - {type: punctuation, offset: 1517, content: ，, id: KR4b0002_CHANT_005-bkkpn359}
+  - {type: 'tls:seg', offset: 1517, content: '', id: KR4b0002_CHANT_005-7a.37}
+  - {type: punctuation, offset: 1521, content: ，, id: KR4b0002_CHANT_005-bkkpn360}
+  - {type: 'tls:seg', offset: 1521, content: '', id: KR4b0002_CHANT_005-7a.38}
+  - {type: punctuation, offset: 1525, content: ，, id: KR4b0002_CHANT_005-bkkpn361}
+  - {type: 'tls:seg', offset: 1525, content: '', id: KR4b0002_CHANT_005-7a.39}
+  - {type: punctuation, offset: 1529, content: ，, id: KR4b0002_CHANT_005-bkkpn362}
+  - {type: 'tls:seg', offset: 1529, content: '', id: KR4b0002_CHANT_005-7a.40}
+  - {type: punctuation, offset: 1536, content: ，, id: KR4b0002_CHANT_005-bkkpn363}
+  - {type: 'tls:seg', offset: 1536, content: '', id: KR4b0002_CHANT_005-7a.41}
+  - {type: punctuation, offset: 1543, content: ，, id: KR4b0002_CHANT_005-bkkpn364}
+  - {type: 'tls:seg', offset: 1543, content: '', id: KR4b0002_CHANT_005-7a.42}
+  - {type: punctuation, offset: 1547, content: ，, id: KR4b0002_CHANT_005-bkkpn365}
+  - {type: 'tls:seg', offset: 1547, content: '', id: KR4b0002_CHANT_005-7a.43}
+  - {type: punctuation, offset: 1552, content: ，, id: KR4b0002_CHANT_005-bkkpn366}
+  - {type: 'tls:seg', offset: 1552, content: '', id: KR4b0002_CHANT_005-7a.44}
+  - {type: punctuation, offset: 1558, content: ，, id: KR4b0002_CHANT_005-bkkpn367}
+  - {type: 'tls:seg', offset: 1558, content: '', id: KR4b0002_CHANT_005-7a.45}
+  - {type: variant, offset: 1558, length: 30, content: 舉賢良方正不詣公車建寧元年召拜議郎納忠盡規匪懈于位遷侍中虎賁, WYG: ''}
+  - {type: variant, offset: 1558, length: 30, content: 舉賢良方正不詣公車建寧元年召拜議郎納忠盡規匪懈于位遷侍中虎賁, krp: ''}
+  - {type: punctuation, offset: 1563, content: ，, id: KR4b0002_CHANT_005-bkkpn368}
+  - {type: 'tls:seg', offset: 1563, content: '', id: KR4b0002_CHANT_005-7a.46}
+  - {type: punctuation, offset: 1567, content: 。, id: KR4b0002_CHANT_005-bkkpn369}
+  - {type: 'tls:seg', offset: 1567, content: '', id: KR4b0002_CHANT_005-7a.47}
+  - {type: punctuation, offset: 1571, content: ，, id: KR4b0002_CHANT_005-bkkpn370}
+  - {type: 'tls:seg', offset: 1571, content: '', id: KR4b0002_CHANT_005-7a.48}
+  - {type: punctuation, offset: 1575, content: ，, id: KR4b0002_CHANT_005-bkkpn371}
+  - {type: 'tls:seg', offset: 1575, content: '', id: KR4b0002_CHANT_005-7a.49}
+  - {type: punctuation, offset: 1579, content: ，, id: KR4b0002_CHANT_005-bkkpn372}
+  - {type: 'tls:seg', offset: 1579, content: '', id: KR4b0002_CHANT_005-7a.50}
+  - {type: punctuation, offset: 1583, content: ，, id: KR4b0002_CHANT_005-bkkpn373}
+  - {type: 'tls:seg', offset: 1583, content: '', id: KR4b0002_CHANT_005-7a.51}
+  - {type: variant, offset: 1590, length: 13, content: 將是年遭疾屢上印綬詔書聽許, WYG: 将任崇奉册贈}
+  - {type: variant, offset: 1590, length: 13, content: 將是年遭疾屢上印綬詔書聽許, krp: 将任崇奉册贈}
+  - {type: punctuation, offset: 1591, content: 。, id: KR4b0002_CHANT_005-bkkpn374}
+  - {type: 'tls:seg', offset: 1591, content: '', id: KR4b0002_CHANT_005-7a.52}
+  - {type: punctuation, offset: 1595, content: ，, id: KR4b0002_CHANT_005-bkkpn375}
+  - {type: 'tls:seg', offset: 1595, content: '', id: KR4b0002_CHANT_005-7a.53}
+  - {type: punctuation, offset: 1599, content: ，, id: KR4b0002_CHANT_005-bkkpn376}
+  - {type: 'tls:seg', offset: 1599, content: '', id: KR4b0002_CHANT_005-7a.54}
+  - {type: punctuation, offset: 1603, content: ，, id: KR4b0002_CHANT_005-bkkpn377}
+  - {type: 'tls:seg', offset: 1603, content: '', id: KR4b0002_CHANT_005-7a.55}
+  - {type: variant, offset: 1604, length: 329, content: 侍中養疾其年七月被尚書召不任應命詔使謁者劉悝齎印綬即拜陳留太守君聞使者至加朝服拖紳使者致詔君以手自擊陳辭謝恩其月二十一日遣生奉章食後還與丞相荅意氣精了是日疾遂大漸刻漏未分奄忽而卒時年四十一天子憫悼詔使謁者王謙弔且送葬以中牢具祠賜錢五萬布百疋贈穀三千斛同位畢至赴弔雲集生榮未艾歿有餘哀于是遐邇搢紳爰暨門人相與嘆述君德追痛不永怛切情憭無不永懷行由己作名自人成先民既邁賴茲頌聲嗟哉明哲如何勿銘乃作辭曰猗歟懿德令聞有彰祗服其訓克構克堂孝思維則文藝丕光敦率忠恕眾悅其良綏弱以仁不云我彊爰自登朝進退以方見機而作如鴻之翔乃位常伯恪處左右兼掌虎賁禁戎允理遘茲虐痾帝用悼止俾守陳留庶篤其祉王人既詔景命不俟嗚呼昊天殲我英士如可贖也敦不百己哀哉永傷萬年是紀君諱碩字季叡交阯都尉之孫, WYG: ''}
+  - {type: variant, offset: 1604, length: 329, content: 侍中養疾其年七月被尚書召不任應命詔使謁者劉悝齎印綬即拜陳留太守君聞使者至加朝服拖紳使者致詔君以手自擊陳辭謝恩其月二十一日遣生奉章食後還與丞相荅意氣精了是日疾遂大漸刻漏未分奄忽而卒時年四十一天子憫悼詔使謁者王謙弔且送葬以中牢具祠賜錢五萬布百疋贈穀三千斛同位畢至赴弔雲集生榮未艾歿有餘哀于是遐邇搢紳爰暨門人相與嘆述君德追痛不永怛切情憭無不永懷行由己作名自人成先民既邁賴茲頌聲嗟哉明哲如何勿銘乃作辭曰猗歟懿德令聞有彰祗服其訓克構克堂孝思維則文藝丕光敦率忠恕眾悅其良綏弱以仁不云我彊爰自登朝進退以方見機而作如鴻之翔乃位常伯恪處左右兼掌虎賁禁戎允理遘茲虐痾帝用悼止俾守陳留庶篤其祉王人既詔景命不俟嗚呼昊天殲我英士如可贖也敦不百己哀哉永傷萬年是紀君諱碩字季叡交阯都尉之孫, krp: ''}
+  - {type: punctuation, offset: 1608, content: 。, id: KR4b0002_CHANT_005-bkkpn378}
+  - {type: 'tls:seg', offset: 1608, content: '', id: KR4b0002_CHANT_005-7a.56}
+  - {type: punctuation, offset: 1612, content: ，, id: KR4b0002_CHANT_005-bkkpn379}
+  - {type: 'tls:seg', offset: 1612, content: '', id: KR4b0002_CHANT_005-7a.57}
+  - {type: punctuation, offset: 1616, content: ，, id: KR4b0002_CHANT_005-bkkpn380}
+  - {type: 'tls:seg', offset: 1616, content: '', id: KR4b0002_CHANT_005-7a.58}
+  - {type: punctuation, offset: 1620, content: ，, id: KR4b0002_CHANT_005-bkkpn381}
+  - {type: 'tls:seg', offset: 1620, content: '', id: KR4b0002_CHANT_005-7a.59}
+  - {type: punctuation, offset: 1629, content: ，, id: KR4b0002_CHANT_005-bkkpn382}
+  - {type: 'tls:seg', offset: 1629, content: '', id: KR4b0002_CHANT_005-7a.60}
+  - {type: punctuation, offset: 1635, content: ，, id: KR4b0002_CHANT_005-bkkpn383}
+  - {type: 'tls:seg', offset: 1635, content: '', id: KR4b0002_CHANT_005-7a.61}
+  - {type: punctuation, offset: 1640, content: ，, id: KR4b0002_CHANT_005-bkkpn384}
+  - {type: 'tls:seg', offset: 1640, content: '', id: KR4b0002_CHANT_005-7a.62}
+  - {type: punctuation, offset: 1645, content: ，, id: KR4b0002_CHANT_005-bkkpn385}
+  - {type: 'tls:seg', offset: 1645, content: '', id: KR4b0002_CHANT_005-7a.63}
+  - {type: punctuation, offset: 1649, content: ，, id: KR4b0002_CHANT_005-bkkpn386}
+  - {type: 'tls:seg', offset: 1649, content: '', id: KR4b0002_CHANT_005-7a.64}
+  - {type: punctuation, offset: 1654, content: ，, id: KR4b0002_CHANT_005-bkkpn387}
+  - {type: 'tls:seg', offset: 1654, content: '', id: KR4b0002_CHANT_005-7a.65}
+  - {type: punctuation, offset: 1658, content: ，, id: KR4b0002_CHANT_005-bkkpn388}
+  - {type: 'tls:seg', offset: 1658, content: '', id: KR4b0002_CHANT_005-7a.66}
+  - {type: punctuation, offset: 1664, content: ，, id: KR4b0002_CHANT_005-bkkpn389}
+  - {type: 'tls:seg', offset: 1664, content: '', id: KR4b0002_CHANT_005-7a.67}
+  - {type: punctuation, offset: 1668, content: ，, id: KR4b0002_CHANT_005-bkkpn390}
+  - {type: 'tls:seg', offset: 1668, content: '', id: KR4b0002_CHANT_005-7a.68}
+  - {type: punctuation, offset: 1671, content: ，, id: KR4b0002_CHANT_005-bkkpn391}
+  - {type: 'tls:seg', offset: 1671, content: '', id: KR4b0002_CHANT_005-7a.69}
+  - {type: substitution, offset: 1674, original: 荅, replacement: 答, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3494}}
+  - {type: punctuation, offset: 1675, content: ，, id: KR4b0002_CHANT_005-bkkpn392}
+  - {type: 'tls:seg', offset: 1675, content: '', id: KR4b0002_CHANT_005-7a.70}
+  - {type: punctuation, offset: 1679, content: 。, id: KR4b0002_CHANT_005-bkkpn393}
+  - {type: 'tls:seg', offset: 1679, content: '', id: KR4b0002_CHANT_005-7a.71}
+  - {type: punctuation, offset: 1685, content: ，, id: KR4b0002_CHANT_005-bkkpn394}
+  - {type: 'tls:seg', offset: 1685, content: '', id: KR4b0002_CHANT_005-7a.72}
+  - {type: punctuation, offset: 1689, content: ，, id: KR4b0002_CHANT_005-bkkpn395}
+  - {type: 'tls:seg', offset: 1689, content: '', id: KR4b0002_CHANT_005-7a.73}
+  - {type: punctuation, offset: 1693, content: ，, id: KR4b0002_CHANT_005-bkkpn396}
+  - {type: 'tls:seg', offset: 1693, content: '', id: KR4b0002_CHANT_005-7a.74}
+  - {type: punctuation, offset: 1698, content: 。, id: KR4b0002_CHANT_005-bkkpn397}
+  - {type: 'tls:seg', offset: 1698, content: '', id: KR4b0002_CHANT_005-7a.75}
+  - {type: punctuation, offset: 1702, content: ，, id: KR4b0002_CHANT_005-bkkpn398}
+  - {type: 'tls:seg', offset: 1702, content: '', id: KR4b0002_CHANT_005-7a.76}
+  - {type: punctuation, offset: 1709, content: ，, id: KR4b0002_CHANT_005-bkkpn399}
+  - {type: 'tls:seg', offset: 1709, content: '', id: KR4b0002_CHANT_005-7a.77}
+  - {type: punctuation, offset: 1712, content: ，, id: KR4b0002_CHANT_005-bkkpn400}
+  - {type: 'tls:seg', offset: 1712, content: '', id: KR4b0002_CHANT_005-7a.78}
+  - {type: punctuation, offset: 1717, content: ，, id: KR4b0002_CHANT_005-bkkpn401}
+  - {type: 'tls:seg', offset: 1717, content: '', id: KR4b0002_CHANT_005-7a.79}
+  - {type: punctuation, offset: 1721, content: ，, id: KR4b0002_CHANT_005-bkkpn402}
+  - {type: 'tls:seg', offset: 1721, content: '', id: KR4b0002_CHANT_005-7a.80}
+  - {type: substitution, offset: 1723, original: 疋, replacement: 匹, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0036}}
+  - {type: punctuation, offset: 1724, content: ，, id: KR4b0002_CHANT_005-bkkpn403}
+  - {type: 'tls:seg', offset: 1724, content: '', id: KR4b0002_CHANT_005-7a.81}
+  - {type: punctuation, offset: 1729, content: 。, id: KR4b0002_CHANT_005-bkkpn404}
+  - {type: 'tls:seg', offset: 1729, content: '', id: KR4b0002_CHANT_005-7a.82}
+  - {type: punctuation, offset: 1733, content: ，, id: KR4b0002_CHANT_005-bkkpn405}
+  - {type: 'tls:seg', offset: 1733, content: '', id: KR4b0002_CHANT_005-7a.83}
+  - {type: punctuation, offset: 1737, content: ，, id: KR4b0002_CHANT_005-bkkpn406}
+  - {type: 'tls:seg', offset: 1737, content: '', id: KR4b0002_CHANT_005-7a.84}
+  - {type: punctuation, offset: 1741, content: ，, id: KR4b0002_CHANT_005-bkkpn407}
+  - {type: 'tls:seg', offset: 1741, content: '', id: KR4b0002_CHANT_005-7a.85}
+  - {type: punctuation, offset: 1745, content: 。, id: KR4b0002_CHANT_005-bkkpn408}
+  - {type: 'tls:seg', offset: 1745, content: '', id: KR4b0002_CHANT_005-7a.86}
+  - {type: punctuation, offset: 1751, content: ，, id: KR4b0002_CHANT_005-bkkpn409}
+  - {type: 'tls:seg', offset: 1751, content: '', id: KR4b0002_CHANT_005-7a.87}
+  - {type: punctuation, offset: 1755, content: ，, id: KR4b0002_CHANT_005-bkkpn410}
+  - {type: 'tls:seg', offset: 1755, content: '', id: KR4b0002_CHANT_005-7a.88}
+  - {type: punctuation, offset: 1761, content: ，, id: KR4b0002_CHANT_005-bkkpn411}
+  - {type: 'tls:seg', offset: 1761, content: '', id: KR4b0002_CHANT_005-7a.89}
+  - {type: punctuation, offset: 1765, content: ，, id: KR4b0002_CHANT_005-bkkpn412}
+  - {type: 'tls:seg', offset: 1765, content: '', id: KR4b0002_CHANT_005-7a.90}
+  - {type: punctuation, offset: 1769, content: ，, id: KR4b0002_CHANT_005-bkkpn413}
+  - {type: 'tls:seg', offset: 1769, content: '', id: KR4b0002_CHANT_005-7a.91}
+  - {type: punctuation, offset: 1773, content: 。, id: KR4b0002_CHANT_005-bkkpn414}
+  - {type: 'tls:seg', offset: 1773, content: '', id: KR4b0002_CHANT_005-7a.92}
+  - {type: punctuation, offset: 1777, content: ，, id: KR4b0002_CHANT_005-bkkpn415}
+  - {type: 'tls:seg', offset: 1777, content: '', id: KR4b0002_CHANT_005-7a.93}
+  - {type: punctuation, offset: 1781, content: ，, id: KR4b0002_CHANT_005-bkkpn416}
+  - {type: 'tls:seg', offset: 1781, content: '', id: KR4b0002_CHANT_005-7a.94}
+  - {type: punctuation, offset: 1785, content: ，, id: KR4b0002_CHANT_005-bkkpn417}
+  - {type: 'tls:seg', offset: 1785, content: '', id: KR4b0002_CHANT_005-7a.95}
+  - {type: punctuation, offset: 1789, content: 。, id: KR4b0002_CHANT_005-bkkpn418}
+  - {type: 'tls:seg', offset: 1789, content: '', id: KR4b0002_CHANT_005-7a.96}
+  - {type: punctuation, offset: 1793, content: ，, id: KR4b0002_CHANT_005-bkkpn419}
+  - {type: 'tls:seg', offset: 1793, content: '', id: KR4b0002_CHANT_005-7a.97}
+  - {type: punctuation, offset: 1797, content: 。, id: KR4b0002_CHANT_005-bkkpn420}
+  - {type: 'tls:seg', offset: 1797, content: '', id: KR4b0002_CHANT_005-7a.98}
+  - {type: punctuation, offset: 1801, content: ：, id: KR4b0002_CHANT_005-bkkpn421}
+  - {type: 'tls:seg', offset: 1801, content: '', id: KR4b0002_CHANT_005-7a.99}
+  - {type: punctuation, offset: 1801, content: 「, id: KR4b0002_CHANT_005-bkkpn422}
+  - {type: punctuation, offset: 1805, content: ，, id: KR4b0002_CHANT_005-bkkpn423}
+  - {type: 'tls:seg', offset: 1805, content: '', id: KR4b0002_CHANT_005-7a.100}
+  - {type: punctuation, offset: 1809, content: 。, id: KR4b0002_CHANT_005-bkkpn424}
+  - {type: 'tls:seg', offset: 1809, content: '', id: KR4b0002_CHANT_005-7a.101}
+  - {type: punctuation, offset: 1813, content: ，, id: KR4b0002_CHANT_005-bkkpn425}
+  - {type: 'tls:seg', offset: 1813, content: '', id: KR4b0002_CHANT_005-7a.102}
+  - {type: punctuation, offset: 1817, content: 。, id: KR4b0002_CHANT_005-bkkpn426}
+  - {type: 'tls:seg', offset: 1817, content: '', id: KR4b0002_CHANT_005-7a.103}
+  - {type: punctuation, offset: 1821, content: ，, id: KR4b0002_CHANT_005-bkkpn427}
+  - {type: 'tls:seg', offset: 1821, content: '', id: KR4b0002_CHANT_005-7a.104}
+  - {type: punctuation, offset: 1825, content: 。, id: KR4b0002_CHANT_005-bkkpn428}
+  - {type: 'tls:seg', offset: 1825, content: '', id: KR4b0002_CHANT_005-7a.105}
+  - {type: punctuation, offset: 1829, content: ，, id: KR4b0002_CHANT_005-bkkpn429}
+  - {type: 'tls:seg', offset: 1829, content: '', id: KR4b0002_CHANT_005-7a.106}
+  - {type: substitution, offset: 1829, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 1833, content: 。, id: KR4b0002_CHANT_005-bkkpn430}
+  - {type: 'tls:seg', offset: 1833, content: '', id: KR4b0002_CHANT_005-7a.107}
+  - {type: punctuation, offset: 1837, content: ，, id: KR4b0002_CHANT_005-bkkpn431}
+  - {type: 'tls:seg', offset: 1837, content: '', id: KR4b0002_CHANT_005-7a.108}
+  - {type: punctuation, offset: 1841, content: 。, id: KR4b0002_CHANT_005-bkkpn432}
+  - {type: 'tls:seg', offset: 1841, content: '', id: KR4b0002_CHANT_005-7a.109}
+  - {type: punctuation, offset: 1845, content: ，, id: KR4b0002_CHANT_005-bkkpn433}
+  - {type: 'tls:seg', offset: 1845, content: '', id: KR4b0002_CHANT_005-7a.110}
+  - {type: punctuation, offset: 1849, content: 。, id: KR4b0002_CHANT_005-bkkpn434}
+  - {type: 'tls:seg', offset: 1849, content: '', id: KR4b0002_CHANT_005-7a.111}
+  - {type: punctuation, offset: 1853, content: ，, id: KR4b0002_CHANT_005-bkkpn435}
+  - {type: 'tls:seg', offset: 1853, content: '', id: KR4b0002_CHANT_005-7a.112}
+  - {type: punctuation, offset: 1857, content: 。, id: KR4b0002_CHANT_005-bkkpn436}
+  - {type: 'tls:seg', offset: 1857, content: '', id: KR4b0002_CHANT_005-7a.113}
+  - {type: punctuation, offset: 1861, content: ，, id: KR4b0002_CHANT_005-bkkpn437}
+  - {type: 'tls:seg', offset: 1861, content: '', id: KR4b0002_CHANT_005-7a.114}
+  - {type: punctuation, offset: 1865, content: ，, id: KR4b0002_CHANT_005-bkkpn438}
+  - {type: 'tls:seg', offset: 1865, content: '', id: KR4b0002_CHANT_005-7a.115}
+  - {type: punctuation, offset: 1869, content: 。, id: KR4b0002_CHANT_005-bkkpn439}
+  - {type: 'tls:seg', offset: 1869, content: '', id: KR4b0002_CHANT_005-7a.116}
+  - {type: punctuation, offset: 1873, content: ，, id: KR4b0002_CHANT_005-bkkpn440}
+  - {type: 'tls:seg', offset: 1873, content: '', id: KR4b0002_CHANT_005-7a.117}
+  - {type: punctuation, offset: 1877, content: 。, id: KR4b0002_CHANT_005-bkkpn441}
+  - {type: 'tls:seg', offset: 1877, content: '', id: KR4b0002_CHANT_005-7a.118}
+  - {type: punctuation, offset: 1881, content: ，, id: KR4b0002_CHANT_005-bkkpn442}
+  - {type: 'tls:seg', offset: 1881, content: '', id: KR4b0002_CHANT_005-7a.119}
+  - {type: punctuation, offset: 1885, content: ，, id: KR4b0002_CHANT_005-bkkpn443}
+  - {type: 'tls:seg', offset: 1885, content: '', id: KR4b0002_CHANT_005-7a.120}
+  - {type: punctuation, offset: 1889, content: ，, id: KR4b0002_CHANT_005-bkkpn444}
+  - {type: 'tls:seg', offset: 1889, content: '', id: KR4b0002_CHANT_005-7a.121}
+  - {type: punctuation, offset: 1893, content: ，, id: KR4b0002_CHANT_005-bkkpn445}
+  - {type: 'tls:seg', offset: 1893, content: '', id: KR4b0002_CHANT_005-7a.122}
+  - {type: punctuation, offset: 1897, content: 。, id: KR4b0002_CHANT_005-bkkpn446}
+  - {type: 'tls:seg', offset: 1897, content: '', id: KR4b0002_CHANT_005-7a.123}
+  - {type: punctuation, offset: 1901, content: ，, id: KR4b0002_CHANT_005-bkkpn447}
+  - {type: 'tls:seg', offset: 1901, content: '', id: KR4b0002_CHANT_005-7a.124}
+  - {type: punctuation, offset: 1905, content: ，, id: KR4b0002_CHANT_005-bkkpn448}
+  - {type: 'tls:seg', offset: 1905, content: '', id: KR4b0002_CHANT_005-7a.125}
+  - {type: punctuation, offset: 1909, content: ，, id: KR4b0002_CHANT_005-bkkpn449}
+  - {type: 'tls:seg', offset: 1909, content: '', id: KR4b0002_CHANT_005-7a.126}
+  - {type: punctuation, offset: 1913, content: 。, id: KR4b0002_CHANT_005-bkkpn450}
+  - {type: 'tls:seg', offset: 1913, content: '', id: KR4b0002_CHANT_005-7a.127}
+  - {type: punctuation, offset: 1917, content: ，, id: KR4b0002_CHANT_005-bkkpn451}
+  - {type: 'tls:seg', offset: 1917, content: '', id: KR4b0002_CHANT_005-7a.128}
+  - {type: punctuation, offset: 1921, content: 。, id: KR4b0002_CHANT_005-bkkpn452}
+  - {type: punctuation, offset: 1921, content: 」, id: KR4b0002_CHANT_005-bkkpn453}
+  - {type: xml-element, offset: 1921, content: '', id: KR4b0002_CHANT_005-bkkxmlele24}
+  - {type: xml-element, offset: 1921, content: '', id: KR4b0002_CHANT_005-bkkxmlele25}
+  - {type: 'tls:seg', offset: 1921, content: '', id: KR4b0002_CHANT_005-8a.1}
+  - {type: 'tls:seg', offset: 1921, content: '', id: KR4b0002_CHANT_005-8a.2}
+  - {type: punctuation, offset: 1924, content: ，, id: KR4b0002_CHANT_005-bkkpn454}
+  - {type: 'tls:seg', offset: 1924, content: '', id: KR4b0002_CHANT_005-8a.3}
+  - {type: substitution, offset: 1926, original: 叡, replacement: 睿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2361}}
+  - {type: punctuation, offset: 1927, content: ，, id: KR4b0002_CHANT_005-bkkpn455}
+  - {type: 'tls:seg', offset: 1927, content: '', id: KR4b0002_CHANT_005-8a.4}
+  - {type: substitution, offset: 1928, original: 阯, replacement: 址, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0285}}
+  - {type: punctuation, offset: 1933, content: ，, id: KR4b0002_CHANT_005-bkkpn456}
+  - {type: 'tls:seg', offset: 1933, content: '', id: KR4b0002_CHANT_005-8a.5}
+  - {type: variant, offset: 1939, length: 1, content: 之, WYG: 印綬拜室家}
+  - {type: variant, offset: 1939, length: 1, content: 之, krp: 印綬拜室家}
+  - {type: variant, offset: 1941, length: 5, content: 也順帝時為, WYG: 一人}
+  - {type: variant, offset: 1941, length: 5, content: 也順帝時為, krp: 一人}
+  - {type: punctuation, offset: 1942, content: 。, id: KR4b0002_CHANT_005-bkkpn457}
+  - {type: 'tls:seg', offset: 1942, content: '', id: KR4b0002_CHANT_005-8a.6}
+  - {type: punctuation, offset: 1948, content: ，, id: KR4b0002_CHANT_005-bkkpn458}
+  - {type: 'tls:seg', offset: 1948, content: '', id: KR4b0002_CHANT_005-8a.7}
+  - {type: variant, offset: 1948, length: 0, content: '', WYG: 賜東園秘器賜絲帛含歛之備中謁者董詡弔祠䕶喪錢布賻賜率禮有加賜諡曰文恭昭顯行迹四月丁酉塟於洛陽塋故吏濟隂池喜感公之義率慕黄鳥之哀推尋雅意彷徨舊土休績丕烈宜宣於此乃樹石作頌用揚徳音詞曰於皇上徳懿鑠孔純大孝昭備思順履信膺期命世保兹舊門淵泉休茂彪炳其文爰賛天機翼翼惟恭夙夜出納紹跡虞龍賦政於外神化𤣥通普被汝南越用熈雍帝曰休哉命公三事乃耀柔嘉式是百司股肱元首庻績咸治二氣爕雍五徵来備勲格皇天澤洽后土封建南藩受兹介祜玉藻在冕毳服艾輔輅車雕驂四牡修扈賛事上帝祗祀宗祖陟降盈虧與時消息旣明且哲保身遺則同軌旦奭光充區域生榮死哀流統罔極太傅胡公碑維漢二十有一世建寧五年春三月既生魄八日壬戌太傅安樂郷侯胡公薨越若来四月辛酉塟我君文恭侯於是掾太原王允鴈門畢整屬扶風曽宙潁州殷歴等僉謂公之徳也柔而不犯威而不猛文而不華實而不朴靜而不滯動而不躁總天地之中和覽生民之上操聰明膚敏兼質先覺渉觀憲法契濶文學睹臯陶之闈閫探孔子之房奥然而約之以禮守之以恭寛之以納衆汎愛多容其誘人也恂恂焉怡怡焉能使䝉惑開析偽戾優順逸惰勤信及其創基發跡機宻聖朝其知其能夙夜惟寅以允帝命是以頻繁機極三升而不出焉乃還談其舊章彌綸古訓貫萬品研精微用補前臣之所闕十年而無愆强記同乎富平周慎過於博士偶山甫乎喉舌匹虞龍而納言惟帝命公以二郡其為政也導人以徳帥物以已敦以忠肅勵以知恥人恱其化夫樂其和士相勉於公朝民勸行於私家徽纆縈而靡係鞭朴棄而無加洋洋乎若徳宣治嚴以為威寛以為福而已哉五作卿士七蹈相位太僕司農太傅司空各一司徒特進各二太常太尉各三光輔六世歴載三十有餘其致治也通水泉於潤下蕃后土於稼穡訓五品於羣黎叅人物於區域耀三辰於渾元協大中於皇極傳聖徳於幼冲率旦奭於舊職譬彼四時功成則退在盈思中升隆以順建封邑於南土踐殊號於特進榮祚統業垂乎來𦙍公自二郡及登相位凡所辟用遂至大位者故司徒中山祝括其餘登堂閣據賦政䇿勲樹功流化者葢不可勝載惟我末臣頑蔽無聞仰慕羣賢惡乎可及自公寢疾至於薨斃叅與嘗禱列在喪位雖庻物戮力不愆於禮進睹墳塋几筵靈設退顧堂廡音儀永闕感悼傷懷心肝若割相與累次徳行撰舉功勲刋之於碑用慰哀思其詞曰煥文徳伊朝后應期運作漢輔喜中興膏民庻澤洪渟亶攸序亘地區充天宇轔髙逵踵遐武揚景烈􅂷不朽仰邃古耀昆後胡公碑銘公諱廣字伯始南郡華容人也其先自媯姓建國南土曰胡子春秋書焉列於諸侯公其後也考以徳行純懿官至交趾都尉公寛裕仁愛覆載博大研道知㡬窮理盡性凡聖哲之遺教文武之末墜罔有不綜年二十七察孝亷除郎中尚書侍郎左丞尚書僕射内正機衡允釐其職文敏暢乎庻事宻靜周乎樞機帝用嘉之遷濟隂太守公乃布愷悌宣柔嘉通神化導靈和揚恵風以養真激清流以盪邪取忠肅於不言消奸宄於爪牙是以君子勤禮小人知恥鞠推息於官曹刑戮廢於朝市餘貨委於路衢餘種棲於畎畆遷汝南太守増修前業考績既明入作司農實掌金糓之淵藪和均闗石王府以充遂作司徒昭敷五教進作太尉宣暢渾元人倫輯睦日月重光遭國不造帝祚無主援立孝}
+  - {type: page-break, offset: 1948, content: '', id: KR4b0002_WYG_005-24a, image: WYG1063/WYG1063-0207a.png}
+  - {type: page-break, offset: 1948, content: '', id: KR4b0002_WYG_005-24b, image: WYG1063/WYG1063-0207b.png}
+  - {type: page-break, offset: 1948, content: '', id: KR4b0002_WYG_005-25a, image: WYG1063/WYG1063-0207c.png}
+  - {type: page-break, offset: 1948, content: '', id: KR4b0002_WYG_005-25b, image: WYG1063/WYG1063-0207d.png}
+  - {type: page-break, offset: 1948, content: '', id: KR4b0002_WYG_005-26a, image: WYG1063/WYG1063-0208a.png}
+  - {type: page-break, offset: 1948, content: '', id: KR4b0002_WYG_005-26b, image: WYG1063/WYG1063-0208b.png}
+  - {type: page-break, offset: 1948, content: '', id: KR4b0002_WYG_005-27a, image: WYG1063/WYG1063-0208c.png}
+  - {type: variant, offset: 1948, length: 0, content: '', krp: 賜東園秘器賜絲帛含歛之備中謁者董詡弔祠䕶喪錢布賻賜率禮有加賜諡曰文恭昭顯行迹四月丁酉塟於洛陽塋故吏濟隂池喜感公之義率慕黄鳥之哀推尋雅意彷徨舊土休績丕烈宜宣於此乃樹石作頌用揚徳音詞曰於皇上徳懿鑠孔純大孝昭備思順履信膺期命世保兹舊門淵泉休茂彪炳其文爰賛天機翼翼惟恭夙夜出納紹跡虞龍賦政於外神化𤣥通普被汝南越用熈雍帝曰休哉命公三事乃耀柔嘉式是百司股肱元首庻績咸治二氣爕雍五徵来備勲格皇天澤洽后土封建南藩受兹介祜玉藻在冕毳服艾輔輅車雕驂四牡修扈賛事上帝祗祀宗祖陟降盈虧與時消息旣明且哲保身遺則同軌旦奭光充區域生榮死哀流統罔極太傅胡公碑維漢二十有一世建寧五年春三月既生魄八日壬戌太傅安樂郷侯胡公薨越若来四月辛酉塟我君文恭侯於是掾太原王允鴈門畢整屬扶風曽宙潁州殷歴等僉謂公之徳也柔而不犯威而不猛文而不華實而不朴靜而不滯動而不躁總天地之中和覽生民之上操聰明膚敏兼質先覺渉觀憲法契濶文學睹臯陶之闈閫探孔子之房奥然而約之以禮守之以恭寛之以納衆汎愛多容其誘人也恂恂焉怡怡焉能使䝉惑開析偽戾優順逸惰勤信及其創基發跡機宻聖朝其知其能夙夜惟寅以允帝命是以頻繁機極三升而不出焉乃還談其舊章彌綸古訓貫萬品研精微用補前臣之所闕十年而無愆强記同乎富平周慎過於博士偶山甫乎喉舌匹虞龍而納言惟帝命公以二郡其為政也導人以徳帥物以已敦以忠肅勵以知恥人恱其化夫樂其和士相勉於公朝民勸行於私家徽纆縈而靡係鞭朴棄而無加洋洋乎若徳宣治嚴以為威寛以為福而已哉五作卿士七蹈相位太僕司農太傅司空各一司徒特進各二太常太尉各三光輔六世歴載三十有餘其致治也通水泉於潤下蕃后土於稼穡訓五品於羣黎叅人物於區域耀三辰於渾元協大中於皇極傳聖徳於幼冲率旦奭於舊職譬彼四時功成則退在盈思中升隆以順建封邑於南土踐殊號於特進榮祚統業垂乎來𦙍公自二郡及登相位凡所辟用遂至大位者故司徒中山祝括其餘登堂閣據賦政䇿勲樹功流化者葢不可勝載惟我末臣頑蔽無聞仰慕羣賢惡乎可及自公寢疾至於薨斃叅與嘗禱列在喪位雖庻物戮力不愆於禮進睹墳塋几筵靈設退顧堂廡音儀永闕感悼傷懷心肝若割相與累次徳行撰舉功勲刋之於碑用慰哀思其詞曰煥文徳伊朝后應期運作漢輔喜中興膏民庻澤洪渟亶攸序亘地區充天宇轔髙逵踵遐武揚景烈垂不朽仰邃古耀昆後胡公碑銘公諱廣字伯始南郡華容人也其先自媯姓建國南土曰胡子春秋書焉列於諸侯公其後也考以徳行純懿官至交趾都尉公寛裕仁愛覆載博大研道知㡬窮理盡性凡聖哲之遺教文武之末墜罔有不綜年二十七察孝亷除郎中尚書侍郎左丞尚書僕射内正機衡允釐其職文敏暢乎庻事宻靜周乎樞機帝用嘉之遷濟隂太守公乃布愷悌宣柔嘉通神化導靈和揚恵風以養真激清流以盪邪取忠肅於不言消奸宄於爪牙是以君子勤禮小人知恥鞠推息於官曹刑戮廢於朝市餘貨委於路衢餘種棲於畎畆遷汝南太守増修前業考績既明入作司農實掌金糓之淵藪和均闗石王府以充遂作司徒昭敷五教進作太尉宣暢渾元人倫輯睦日月重光遭國不造帝祚無主援立孝}
+  - {type: variant, offset: 1949, length: 0, content: '', WYG: 以紹宗緒用首謀定䇿封安樂郷侯户邑之數加於羣公入録機事聴納總已致位就第復拜司空敷土導川俾順其性功遂身退告疾固辭乃為特進爰以休息又拜太常典司三禮敬恭禋祀神明嘉歆永世豐年聿懷多福復拜太尉尋申前業又以特進逍遥致位又拜太常遘疾不夷遜位歸爵遷於舊都徵拜太中大夫延和末年聖主革止倖臣誅斃引公為尚書命以二千石居官委以閫外之事釐改度量以新國家𢎞綱既整衮闕以補乃拜太僕車正馬閑六騶習馴遷太常司徒質}
+  - {type: page-break, offset: 1949, content: '', id: KR4b0002_WYG_005-27b, image: WYG1063/WYG1063-0208d.png}
+  - {type: variant, offset: 1949, length: 0, content: '', krp: 以紹宗緒用首謀定䇿封安樂郷侯户邑之數加於羣公入録機事聴納總已致位就第復拜司空敷土導川俾順其性功遂身退告疾固辭乃為特進爰以休息又拜太常典司三禮敬恭禋祀神明嘉歆永世豐年聿懷多福復拜太尉尋申前業又以特進逍遥致位又拜太常遘疾不夷遜位歸爵遷於舊都徵拜太中大夫延和末年聖主革止倖臣誅斃引公為尚書命以二千石居官委以閫外之事釐改度量以新國家𢎞綱既整衮闕以補乃拜太僕車正馬閑六騶習馴遷太常司徒質}
+  - {type: variant, offset: 1950, length: 0, content: '', WYG: 晏駕推建聖祠復封故邑與叅機宻寢疾告退復拜太傅録尚書事於}
+  - {type: page-break, offset: 1950, content: '', id: KR4b0002_WYG_005-28a, image: WYG1063/WYG1063-0209a.png}
+  - {type: variant, offset: 1950, length: 0, content: '', krp: 晏駕推建聖祠復封故邑與叅機宻寢疾告退復拜太傅録尚書事於}
+  - {type: variant, offset: 1951, length: 0, content: '', WYG: 春秋髙矣繼親在堂朝夕定省不違子道旁無几杖言不稱老居喪致哀率禮不越其接下答賔雖幼賤降等禮従謙厚尊而彌恭勞思萬機身勤心苦雖老萊子嬰兒其服方叔克壮其猷公旦勤於吐握正考父俯而循禮曷以尚兹夫烝烝至孝徳本也體和履忠行極也博聞周覽上通也勤勞王家茂功也用能十登三事篤受介祉亮皇業於六工嘉丕績於九有窮生人之光寵享黄耉之遐紀蹈明徳以保身與福禄乎終始年八十有二建寧五年春壬戌薨於位天子悼痛贈䇿賜誄諡曰文恭如前傅之儀而有加焉禮也故吏司徒許詡等相與欽慕崧高蒸民之作取言時計功之則論集行跡銘諸琬琰其詞曰伊漢元輔時惟文恭聰明叡哲思心瘁容畢力天機帝休其庸賦政於外有邈其蹤進作卿士粤登上公百揆時序五典克従萬邦黎獻共惟時雍勲烈既建爵土乃封七被三事再作特進𢎞惟幼冲作傅以訓赫赫猗公邦家之鎮澤被華夏遺愛不倫日與月與齊光並運存榮亡顯沒而不冺胡太傅祠前銘天鑒有漢山岳降靈於肅文恭應期誕生好是懿徳柔恵且貞爰在初服皇嘉其聲納於機宻機宻惟清守於三邦三邦事寧越尹三卿百揆時序七受帝命作此元輔左右六世靖綏土宇蠢彼羣生保頼亶叙紹跡龍夷繼軌山甫}
+  - {type: page-break, offset: 1951, content: '', id: KR4b0002_WYG_005-28b, image: WYG1063/WYG1063-0209b.png}
+  - {type: page-break, offset: 1951, content: '', id: KR4b0002_WYG_005-29a, image: WYG1063/WYG1063-0209c.png}
+  - {type: variant, offset: 1951, length: 0, content: '', krp: 春秋髙矣繼親在堂朝夕定省不違子道旁無几杖言不稱老居喪致哀率禮不越其接下答賔雖幼賤降等禮従謙厚尊而彌恭勞思萬機身勤心苦雖老萊子嬰兒其服方叔克壮其猷公旦勤於吐握正考父俯而循禮曷以尚兹夫烝烝至孝徳本也體和履忠行極也博聞周覽上通也勤勞王家茂功也用能十登三事篤受介祉亮皇業於六工嘉丕績於九有窮生人之光寵享黄耉之遐紀蹈明徳以保身與福禄乎終始年八十有二建寧五年春壬戌薨於位天子悼痛贈䇿賜誄諡曰文恭如前傅之儀而有加焉禮也故吏司徒許詡等相與欽慕崧高蒸民之作取言時計功之則論集行跡銘諸琬琰其詞曰伊漢元輔時惟文恭聰明叡哲思心瘁容畢力天機帝休其庸賦政於外有邈其蹤進作卿士粤登上公百揆時序五典克従萬邦黎獻共惟時雍勲烈既建爵土乃封七被三事再作特進𢎞惟幼冲作傅以訓赫赫猗公邦家之鎮澤被華夏遺愛不倫日與月與齊光並運存榮亡顯沒而不冺胡太傅祠前銘天鑒有漢山岳降靈於肅文恭應期誕生好是懿徳柔恵且貞爰在初服皇嘉其聲納於機宻機宻惟清守於三邦三邦事寧越尹三卿百揆時序七受帝命作此元輔左右六世靖綏土宇蠢彼羣生保頼亶叙紹跡龍夷繼軌山甫}
+  - {type: variant, offset: 1952, length: 0, content: '', WYG: 國不造仍世短祚援立聖嗣得公之謨帝曰文恭朕嘉君功為邑安樂以祐其庸登位特進於異羣公休命丕顯光寵克彰公拜稽首是對是揚藹藹惟公民斯攸望春秋既暮倐爾乃喪不慗是遺俾屏於皇新廟奕奕於以烝嘗子子孫孫承嗣無疆胡廣黄瓊頌巖巖山岳配天作輔降神有周生申及甫允兹漢室誕育二后曰胡曰黄方軌齊武惟道之淵惟徳之藪股肱元首代作心膂天生蒸民有則有類我胡我黄鍾厥純懿巍巍特進仍踐其位赫赫三事七佩其紱奕奕四牡沃若六轡衮職龍章其文有蔚參曜乾台窮寵極貴功加八荒羣生以遂超哉邈乎莫與為二司空楊公碑公諱秉字}
+  - {type: page-break, offset: 1952, content: '', id: KR4b0002_WYG_005-29b, image: WYG1063/WYG1063-0209d.png}
+  - {type: page-break, offset: 1952, content: '', id: KR4b0002_WYG_005-30a, image: WYG1063/WYG1063-0210a.png}
+  - {type: variant, offset: 1952, length: 0, content: '', krp: 國不造仍世短祚援立聖嗣得公之謨帝曰文恭朕嘉君功為邑安樂以祐其庸登位特進於異羣公休命丕顯光寵克彰公拜稽首是對是揚藹藹惟公民斯攸望春秋既暮倐爾乃喪不慗是遺俾屏於皇新廟奕奕於以烝嘗子子孫孫承嗣無疆胡廣黄瓊頌巖巖山岳配天作輔降神有周生申及甫允兹漢室誕育二后曰胡曰黄方軌齊武惟道之淵惟徳之藪股肱元首代作心膂天生蒸民有則有類我胡我黄鍾厥純懿巍巍特進仍踐其位赫赫三事七佩其紱奕奕四牡沃若六轡衮職龍章其文有蔚參曜乾台窮寵極貴功加八荒羣生以遂超哉邈乎莫與為二司空楊公碑公諱秉字}
+  - {type: variant, offset: 1953, length: 2, content: 父憂, WYG: 節𢎞農華隂人其先葢周武王之穆晉唐叔之後也末葉}
+  - {type: variant, offset: 1953, length: 2, content: 父憂, krp: 節𢎞農華隂人其先葢周武王之穆晉唐叔之後也末葉}
+  - {type: punctuation, offset: 1955, content: ，, id: KR4b0002_CHANT_005-bkkpn459}
+  - {type: 'tls:seg', offset: 1955, content: '', id: KR4b0002_CHANT_005-8a.8}
+  - {type: variant, offset: 1956, length: 1, content: 疾, WYG: 支子食邑於楊因氏焉周室既微裔胄無緒暨漢興烈祖楊喜佐命征代封赤泉侯嗣子業紱冕相繼公之丕考以忠謇亮弼輔孝安登司徒太尉公承夙緒世篤儒教以歐陽尚書京氏易誨受四方學者}
+  - {type: page-break, offset: 1956, content: '', id: KR4b0002_WYG_005-30b, image: WYG1063/WYG1063-0210b.png}
+  - {type: variant, offset: 1956, length: 1, content: 疾, krp: 支子食邑於楊因氏焉周室既微裔胄無緒暨漢興烈祖楊喜佐命征代封赤泉侯嗣子業紱冕相繼公之丕考以忠謇亮弼輔孝安登司徒太尉公承夙緒世篤儒教以歐陽尚書京氏易誨受四方學者}
+  - {type: variant, offset: 1958, length: 6, content: 免荊州將軍比, WYG: 遠而至葢踰三千初}
+  - {type: variant, offset: 1958, length: 6, content: 免荊州將軍比, krp: 遠而至葢踰三千初}
+  - {type: punctuation, offset: 1959, content: 。, id: KR4b0002_CHANT_005-bkkpn460}
+  - {type: 'tls:seg', offset: 1959, content: '', id: KR4b0002_CHANT_005-8a.9}
+  - {type: punctuation, offset: 1965, content: ，, id: KR4b0002_CHANT_005-bkkpn461}
+  - {type: 'tls:seg', offset: 1965, content: '', id: KR4b0002_CHANT_005-8a.10}
+  - {type: variant, offset: 1965, length: 8, content: 輒辭疾後以高等拜, WYG: 司空舉髙第授}
+  - {type: variant, offset: 1965, length: 8, content: 輒辭疾後以高等拜, krp: 司空舉髙第授}
+  - {type: punctuation, offset: 1968, content: 。, id: KR4b0002_CHANT_005-bkkpn462}
+  - {type: 'tls:seg', offset: 1968, content: '', id: KR4b0002_CHANT_005-8a.11}
+  - {type: variant, offset: 1977, length: 2, content: 諫議, WYG: 豫州兖州刺史任城相徵入勸講拜太中}
+  - {type: variant, offset: 1977, length: 2, content: 諫議, krp: 豫州兖州刺史任城相徵入勸講拜太中}
+  - {type: punctuation, offset: 1981, content: ，, id: KR4b0002_CHANT_005-bkkpn463}
+  - {type: 'tls:seg', offset: 1981, content: '', id: KR4b0002_CHANT_005-8a.12}
+  - {type: variant, offset: 1981, length: 4, content: 舉賢良方, WYG: 左中郎将尚書出補右扶風留拜光禄大夫遭權嬖貴盛六年守靜外戚火燔乃遷太僕太卿公事絀位浹辰之間俾位河南憤疾豪強見遘姦黨用嬰疾廢起家復拜太常遂陟三司沙汰虚冗料簡貞實抽援表達與之同蘭芳任鼎重従駕南廵為朝碩徳然知權過於寵私富侔國大臣苛察望變復還條表以聞啓導上怒其時所免州牧郡守五十餘人饕戾是黜英才是列善否有章京夏清肅在位七載年七十有四延熹八年五月丙戌薨朝廷惜焉寵賜有加公自奉嚴勑重遵禮度量材授任當官而行不為義絀疾是苛政益固其守厨無宿肉器不鏤雕夙䘮嬪儷妾不嬖御可謂立身無過之地}
+  - {type: page-break, offset: 1981, content: '', id: KR4b0002_WYG_005-31a, image: WYG1063/WYG1063-0210c.png}
+  - {type: variant, offset: 1981, length: 4, content: 舉賢良方, krp: 左中郎将尚書出補右扶風留拜光禄大夫遭權嬖貴盛六年守靜外戚火燔乃遷太僕太卿公事絀位浹辰之間俾位河南憤疾豪強見遘姦黨用嬰疾廢起家復拜太常遂陟三司沙汰虚冗料簡貞實抽援表達與之同蘭芳任鼎重従駕南廵為朝碩徳然知權過於寵私富侔國大臣苛察望變復還條表以聞啓導上怒其時所免州牧郡守五十餘人饕戾是黜英才是列善否有章京夏清肅在位七載年七十有四延熹八年五月丙戌薨朝廷惜焉寵賜有加公自奉嚴勑重遵禮度量材授任當官而行不為義絀疾是苛政益固其守厨無宿肉器不鏤雕夙䘮嬪儷妾不嬖御可謂立身無過之地}
+  - {type: punctuation, offset: 1986, content: ，, id: KR4b0002_CHANT_005-bkkpn464}
+  - {type: 'tls:seg', offset: 1986, content: '', id: KR4b0002_CHANT_005-8a.13}
+  - {type: variant, offset: 1986, length: 1, content: 病, WYG: 直清儉該備者矣昔仲尼嘗垂三戒而公免焉故能匡朝盡直獻可去奸忠侔前後聲塞宇宙非黄中純白窮達一致其惡能立功立事敷聞於下昭升於上若兹巍巍者乎於是門人學徒相與刋石樹碑表勒鴻勲讃懿徳傳億年於戲公惟岳靈天挺徳翼至神氣絪縕仁哲生應台任作邦楨帝欽亮訪典刑道}
+  - {type: page-break, offset: 1986, content: '', id: KR4b0002_WYG_005-31b, image: WYG1063/WYG1063-0210d.png}
+  - {type: variant, offset: 1986, length: 1, content: 病, krp: 直清儉該備者矣昔仲尼嘗垂三戒而公免焉故能匡朝盡直獻可去奸忠侔前後聲塞宇宙非黄中純白窮達一致其惡能立功立事敷聞於下昭升於上若兹巍巍者乎於是門人學徒相與刋石樹碑表勒鴻勲讃懿徳傳億年於戲公惟岳靈天挺徳翼至神氣絪縕仁哲生應台任作邦楨帝欽亮訪典刑道}
+  - {type: variant, offset: 1988, length: 1, content: 詣, WYG: 惑迄有成光遐邇穆其清司空臨晉侯楊公碑皇帝遣中謁者陳遂侍御史馬助持節送柩陳遵桓典蘭臺令史十人将羽林騎鉦車介士前後鼓吹以驃騎将軍官屬及司空法駕與公卿尚書三臺以下塟我文烈侯三年九月甲申小祥㑹如初四年九月戊申大祥公卿尚書三臺以下㑹如小祥之禮公之祖納忠於前朝以罹艱禍父隠約蟄瘁治家師導惟儉之尚公生值歉褊資賄屢空手執勤役逺渉道里以修經術險阻艱難曷所不嘗特以其靜則貞一審固動則不違則度含容覆載無競伊人謀無不忠言無不信自在弱冠布衣之中固已流芳名著茂實公孫同倫莫能齊焉者矣州郡禮招莫之能屈委百里位辟}
+  - {type: page-break, offset: 1988, content: '', id: KR4b0002_WYG_005-32a, image: WYG1063/WYG1063-0211a.png}
+  - {type: page-break, offset: 1988, content: '', id: KR4b0002_WYG_005-32b, image: WYG1063/WYG1063-0211b.png}
+  - {type: variant, offset: 1988, length: 1, content: 詣, krp: 惑迄有成光遐邇穆其清司空臨晉侯楊公碑皇帝遣中謁者陳遂侍御史馬助持節送柩陳遵桓典蘭臺令史十人将羽林騎鉦車介士前後鼓吹以驃騎将軍官屬及司空法駕與公卿尚書三臺以下塟我文烈侯三年九月甲申小祥㑹如初四年九月戊申大祥公卿尚書三臺以下㑹如小祥之禮公之祖納忠於前朝以罹艱禍父隠約蟄瘁治家師導惟儉之尚公生值歉褊資賄屢空手執勤役逺渉道里以修經術險阻艱難曷所不嘗特以其靜則貞一審固動則不違則度含容覆載無競伊人謀無不忠言無不信自在弱冠布衣之中固已流芳名著茂實公孫同倫莫能齊焉者矣州郡禮招莫之能屈委百里位辟}
+  - {type: punctuation, offset: 1991, content: 。, id: KR4b0002_CHANT_005-bkkpn465}
+  - {type: 'tls:seg', offset: 1991, content: '', id: KR4b0002_CHANT_005-8a.14}
+  - {type: variant, offset: 1991, length: 0, content: '', WYG: 令自侍御史侍中已往道為帝師徳為世表體尊名重階級彌崇而公處以恭遜行以固慎徳大而心小居髙而志降夫驕吝之訓周公其猶病諸而公脫然以為行首不亦泰乎及其所以匡輔本朝忠言嘉謀造膝危辭當事而行言從計納亦不敢宣宻誡潛功貽於帝躬家無遺草論者不見嗟乎誠為達事君之體得人臣之上儀者已公素不貴歸非不樂引美故雖彷彿猶不敢載以順公之雅初受封自以功不副賞前後固辭章凡十上憂慍悄悄形於容色雖不克従情㫖昭顯晩節為廷尉公曰昔在三后成功惟殷於民而臯陶不與焉葢吝之也及為特進又曰惟漢重臣中興以来克稱斯位者其惟髙宻元侯乎吾何徳以堪諸寢疾顧命無辭要言約戒忠儉而已孤彪銜恤永思綴輯所履以賛銘之銘曰赫赫烈侯卓爾超倫於惟楊公乃華降神故能明哲徳亞聖人受兹介福位極人臣包羅五典本道根真為國之師誨上經文頻歴鄉校五登鼎鉉}
+  - {type: page-break, offset: 1991, content: '', id: KR4b0002_WYG_005-33a, image: WYG1063/WYG1063-0211c.png}
+  - {type: page-break, offset: 1991, content: '', id: KR4b0002_WYG_005-33b, image: WYG1063/WYG1063-0211d.png}
+  - {type: variant, offset: 1991, length: 0, content: '', krp: 令自侍御史侍中已往道為帝師徳為世表體尊名重階級彌崇而公處以恭遜行以固慎徳大而心小居髙而志降夫驕吝之訓周公其猶病諸而公脫然以為行首不亦泰乎及其所以匡輔本朝忠言嘉謀造膝危辭當事而行言從計納亦不敢宣宻誡潛功貽於帝躬家無遺草論者不見嗟乎誠為達事君之體得人臣之上儀者已公素不貴歸非不樂引美故雖彷彿猶不敢載以順公之雅初受封自以功不副賞前後固辭章凡十上憂慍悄悄形於容色雖不克従情㫖昭顯晩節為廷尉公曰昔在三后成功惟殷於民而臯陶不與焉葢吝之也及為特進又曰惟漢重臣中興以来克稱斯位者其惟髙宻元侯乎吾何徳以堪諸寢疾顧命無辭要言約戒忠儉而已孤彪銜恤永思綴輯所履以賛銘之銘曰赫赫烈侯卓爾超倫於惟楊公乃華降神故能明哲徳亞聖人受兹介福位極人臣包羅五典本道根真為國之師誨上經文頻歴鄉校五登鼎鉉}
+  - {type: variant, offset: 1992, length: 2, content: 寧元, WYG: 名著忠確越前賢攘災興化蟊蠈不臻風雨以時屢獲有}
+  - {type: variant, offset: 1992, length: 2, content: 寧元, krp: 名著忠確越前賢攘災興化蟊蠈不臻風雨以時屢獲有}
+  - {type: variant, offset: 1995, length: 9, content: 七月拜陳留太守病加, WYG: 三葉宰相應祚於天臨晉是侯子子孫孫億兆}
+  - {type: variant, offset: 1995, length: 9, content: 七月拜陳留太守病加, krp: 三葉宰相應祚於天臨晉是侯子子孫孫億兆}
+  - {type: punctuation, offset: 1997, content: ，, id: KR4b0002_CHANT_005-bkkpn466}
+  - {type: 'tls:seg', offset: 1997, content: '', id: KR4b0002_CHANT_005-8a.15}
+  - {type: punctuation, offset: 2002, content: ，, id: KR4b0002_CHANT_005-bkkpn467}
+  - {type: 'tls:seg', offset: 2002, content: '', id: KR4b0002_CHANT_005-8a.16}
+  - {type: punctuation, offset: 2004, content: ，, id: KR4b0002_CHANT_005-bkkpn468}
+  - {type: 'tls:seg', offset: 2004, content: '', id: KR4b0002_CHANT_005-8a.17}
+  - {type: variant, offset: 2005, length: 25, content: 任應召詔使謁者劉悝即授印綬二十一日卒詔出遣使者王謙, WYG: 窮如山之堅四時潔祀}
+  - {type: variant, offset: 2005, length: 25, content: 任應召詔使謁者劉悝即授印綬二十一日卒詔出遣使者王謙, krp: 窮如山之堅四時潔祀}
+  - {type: punctuation, offset: 2008, content: 。, id: KR4b0002_CHANT_005-bkkpn469}
+  - {type: 'tls:seg', offset: 2008, content: '', id: KR4b0002_CHANT_005-8a.18}
+  - {type: punctuation, offset: 2018, content: ，, id: KR4b0002_CHANT_005-bkkpn470}
+  - {type: 'tls:seg', offset: 2018, content: '', id: KR4b0002_CHANT_005-8a.19}
+  - {type: punctuation, offset: 2023, content: 。, id: KR4b0002_CHANT_005-bkkpn471}
+  - {type: 'tls:seg', offset: 2023, content: '', id: KR4b0002_CHANT_005-8a.20}
+  - {type: variant, offset: 2031, length: 0, content: '', WYG: 承所尊祀事孔明奉亡如存馥馥芬芬用慰顯䰟蔡}
+  - {type: variant, offset: 2031, length: 0, content: '', krp: 承所尊祀事孔明奉亡如存馥馥芬芬用慰顯䰟蔡}
+  - {type: variant, offset: 2032, length: 6, content: 牢具祠特賜錢, WYG: 郎集巻}
+  - {type: variant, offset: 2032, length: 6, content: 牢具祠特賜錢, krp: 郎集巻}
+  - {type: punctuation, offset: 2035, content: ，, id: KR4b0002_CHANT_005-bkkpn472}
+  - {type: 'tls:seg', offset: 2035, content: '', id: KR4b0002_CHANT_005-8a.21}
+  - {type: variant, offset: 2039, length: 224, content: 萬布一百疋贈穀三千斛儔類赴送遠近鱗集于是陳留主簿高吉蔡軫等咸以郡選充備官屬來迎者三十四人奔驚跋涉願承清化逢天之戚不獲延祚痛心絕望忉怛永慕乃相與衰絰庭位號咷靈柩將窆申敕脩儀煢煢在疚輿服寮御部引各執其職路人感愴觀者嘆息蓋三綱之序與竝育以舊奉新嗟我行人敢不自勗遂樹碑作銘以表令德於藐下國瞻仰俊乂欽見我君爰綏我惠式昭績恩有勞其顇昊天不弔景命顛墜悠悠蒸黎惆悵喪氣政雖未宣古之遺愛祁祁我君習習冠蓋脩誠以迓曾不東邁靈魂裵𧙪靡所瞻逮惟其傷矣胸肝摧碎勒銘告哀傳于萬代, WYG: ''}
+  - {type: variant, offset: 2039, length: 224, content: 萬布一百疋贈穀三千斛儔類赴送遠近鱗集于是陳留主簿高吉蔡軫等咸以郡選充備官屬來迎者三十四人奔驚跋涉願承清化逢天之戚不獲延祚痛心絕望忉怛永慕乃相與衰絰庭位號咷靈柩將窆申敕脩儀煢煢在疚輿服寮御部引各執其職路人感愴觀者嘆息蓋三綱之序與竝育以舊奉新嗟我行人敢不自勗遂樹碑作銘以表令德於藐下國瞻仰俊乂欽見我君爰綏我惠式昭績恩有勞其顇昊天不弔景命顛墜悠悠蒸黎惆悵喪氣政雖未宣古之遺愛祁祁我君習習冠蓋脩誠以迓曾不東邁靈魂裵𧙪靡所瞻逮惟其傷矣胸肝摧碎勒銘告哀傳于萬代, krp: ''}
+  - {type: punctuation, offset: 2040, content: ，, id: KR4b0002_CHANT_005-bkkpn473}
+  - {type: 'tls:seg', offset: 2040, content: '', id: KR4b0002_CHANT_005-8a.22}
+  - {type: substitution, offset: 2043, original: 疋, replacement: 匹, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0036}}
+  - {type: punctuation, offset: 2044, content: ，, id: KR4b0002_CHANT_005-bkkpn474}
+  - {type: 'tls:seg', offset: 2044, content: '', id: KR4b0002_CHANT_005-8a.23}
+  - {type: punctuation, offset: 2049, content: ，, id: KR4b0002_CHANT_005-bkkpn475}
+  - {type: 'tls:seg', offset: 2049, content: '', id: KR4b0002_CHANT_005-8a.24}
+  - {type: punctuation, offset: 2053, content: ，, id: KR4b0002_CHANT_005-bkkpn476}
+  - {type: 'tls:seg', offset: 2053, content: '', id: KR4b0002_CHANT_005-8a.25}
+  - {type: punctuation, offset: 2057, content: 。, id: KR4b0002_CHANT_005-bkkpn477}
+  - {type: 'tls:seg', offset: 2057, content: '', id: KR4b0002_CHANT_005-8a.26}
+  - {type: punctuation, offset: 2068, content: ，, id: KR4b0002_CHANT_005-bkkpn478}
+  - {type: 'tls:seg', offset: 2068, content: '', id: KR4b0002_CHANT_005-8a.27}
+  - {type: punctuation, offset: 2072, content: ，, id: KR4b0002_CHANT_005-bkkpn479}
+  - {type: 'tls:seg', offset: 2072, content: '', id: KR4b0002_CHANT_005-8a.28}
+  - {type: punctuation, offset: 2076, content: ，, id: KR4b0002_CHANT_005-bkkpn480}
+  - {type: 'tls:seg', offset: 2076, content: '', id: KR4b0002_CHANT_005-8a.29}
+  - {type: punctuation, offset: 2083, content: 。, id: KR4b0002_CHANT_005-bkkpn481}
+  - {type: 'tls:seg', offset: 2083, content: '', id: KR4b0002_CHANT_005-8a.30}
+  - {type: punctuation, offset: 2087, content: ，, id: KR4b0002_CHANT_005-bkkpn482}
+  - {type: 'tls:seg', offset: 2087, content: '', id: KR4b0002_CHANT_005-8a.31}
+  - {type: punctuation, offset: 2091, content: 。, id: KR4b0002_CHANT_005-bkkpn483}
+  - {type: 'tls:seg', offset: 2091, content: '', id: KR4b0002_CHANT_005-8a.32}
+  - {type: punctuation, offset: 2095, content: ，, id: KR4b0002_CHANT_005-bkkpn484}
+  - {type: 'tls:seg', offset: 2095, content: '', id: KR4b0002_CHANT_005-8a.33}
+  - {type: punctuation, offset: 2099, content: ，, id: KR4b0002_CHANT_005-bkkpn485}
+  - {type: 'tls:seg', offset: 2099, content: '', id: KR4b0002_CHANT_005-8a.34}
+  - {type: substitution, offset: 2101, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
+  - {type: punctuation, offset: 2103, content: ，, id: KR4b0002_CHANT_005-bkkpn486}
+  - {type: 'tls:seg', offset: 2103, content: '', id: KR4b0002_CHANT_005-8a.35}
+  - {type: punctuation, offset: 2107, content: 。, id: KR4b0002_CHANT_005-bkkpn487}
+  - {type: 'tls:seg', offset: 2107, content: '', id: KR4b0002_CHANT_005-8a.36}
+  - {type: punctuation, offset: 2112, content: ，, id: KR4b0002_CHANT_005-bkkpn488}
+  - {type: 'tls:seg', offset: 2112, content: '', id: KR4b0002_CHANT_005-8a.37}
+  - {type: punctuation, offset: 2116, content: 。, id: KR4b0002_CHANT_005-bkkpn489}
+  - {type: 'tls:seg', offset: 2116, content: '', id: KR4b0002_CHANT_005-8a.38}
+  - {type: punctuation, offset: 2120, content: ，, id: KR4b0002_CHANT_005-bkkpn490}
+  - {type: 'tls:seg', offset: 2120, content: '', id: KR4b0002_CHANT_005-8a.39}
+  - {type: substitution, offset: 2122, original: 脩, replacement: 修, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0760}}
+  - {type: punctuation, offset: 2124, content: ，, id: KR4b0002_CHANT_005-bkkpn491}
+  - {type: 'tls:seg', offset: 2124, content: '', id: KR4b0002_CHANT_005-8a.40}
+  - {type: punctuation, offset: 2128, content: 。, id: KR4b0002_CHANT_005-bkkpn492}
+  - {type: 'tls:seg', offset: 2128, content: '', id: KR4b0002_CHANT_005-8a.41}
+  - {type: punctuation, offset: 2134, content: ，, id: KR4b0002_CHANT_005-bkkpn493}
+  - {type: 'tls:seg', offset: 2134, content: '', id: KR4b0002_CHANT_005-8a.42}
+  - {type: punctuation, offset: 2138, content: 。, id: KR4b0002_CHANT_005-bkkpn494}
+  - {type: 'tls:seg', offset: 2138, content: '', id: KR4b0002_CHANT_005-8a.43}
+  - {type: punctuation, offset: 2142, content: ，, id: KR4b0002_CHANT_005-bkkpn495}
+  - {type: 'tls:seg', offset: 2142, content: '', id: KR4b0002_CHANT_005-8a.44}
+  - {type: punctuation, offset: 2146, content: 。, id: KR4b0002_CHANT_005-bkkpn496}
+  - {type: 'tls:seg', offset: 2146, content: '', id: KR4b0002_CHANT_005-8a.45}
+  - {type: punctuation, offset: 2154, content: ，, id: KR4b0002_CHANT_005-bkkpn497}
+  - {type: 'tls:seg', offset: 2154, content: '', id: KR4b0002_CHANT_005-8a.46}
+  - {type: punctuation, offset: 2158, content: ，, id: KR4b0002_CHANT_005-bkkpn498}
+  - {type: 'tls:seg', offset: 2158, content: '', id: KR4b0002_CHANT_005-8a.47}
+  - {type: punctuation, offset: 2162, content: ，, id: KR4b0002_CHANT_005-bkkpn499}
+  - {type: 'tls:seg', offset: 2162, content: '', id: KR4b0002_CHANT_005-8a.48}
+  - {type: punctuation, offset: 2166, content: 。, id: KR4b0002_CHANT_005-bkkpn500}
+  - {type: 'tls:seg', offset: 2166, content: '', id: KR4b0002_CHANT_005-8a.49}
+  - {type: punctuation, offset: 2171, content: ，, id: KR4b0002_CHANT_005-bkkpn501}
+  - {type: 'tls:seg', offset: 2171, content: '', id: KR4b0002_CHANT_005-8a.50}
+  - {type: punctuation, offset: 2175, content: 。, id: KR4b0002_CHANT_005-bkkpn502}
+  - {type: xml-element, offset: 2175, content: '', id: KR4b0002_CHANT_005-bkkxmlele26}
+  - {type: xml-element, offset: 2175, content: '', id: KR4b0002_CHANT_005-bkkxmlele27}
+  - {type: 'tls:seg', offset: 2175, content: '', id: KR4b0002_CHANT_005-9a.1}
+  - {type: 'tls:seg', offset: 2175, content: '', id: KR4b0002_CHANT_005-9a.2}
+  - {type: punctuation, offset: 2179, content: ，, id: KR4b0002_CHANT_005-bkkpn503}
+  - {type: 'tls:seg', offset: 2179, content: '', id: KR4b0002_CHANT_005-9a.3}
+  - {type: punctuation, offset: 2183, content: 。, id: KR4b0002_CHANT_005-bkkpn504}
+  - {type: 'tls:seg', offset: 2183, content: '', id: KR4b0002_CHANT_005-9a.4}
+  - {type: punctuation, offset: 2187, content: ，, id: KR4b0002_CHANT_005-bkkpn505}
+  - {type: 'tls:seg', offset: 2187, content: '', id: KR4b0002_CHANT_005-9a.5}
+  - {type: punctuation, offset: 2191, content: 。, id: KR4b0002_CHANT_005-bkkpn506}
+  - {type: 'tls:seg', offset: 2191, content: '', id: KR4b0002_CHANT_005-9a.6}
+  - {type: punctuation, offset: 2195, content: ，, id: KR4b0002_CHANT_005-bkkpn507}
+  - {type: 'tls:seg', offset: 2195, content: '', id: KR4b0002_CHANT_005-9a.7}
+  - {type: substitution, offset: 2198, original: 顇, replacement: 悴, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1148}}
+  - {type: punctuation, offset: 2199, content: 。, id: KR4b0002_CHANT_005-bkkpn508}
+  - {type: 'tls:seg', offset: 2199, content: '', id: KR4b0002_CHANT_005-9a.8}
+  - {type: punctuation, offset: 2203, content: ，, id: KR4b0002_CHANT_005-bkkpn509}
+  - {type: 'tls:seg', offset: 2203, content: '', id: KR4b0002_CHANT_005-9a.9}
+  - {type: punctuation, offset: 2207, content: 。, id: KR4b0002_CHANT_005-bkkpn510}
+  - {type: 'tls:seg', offset: 2207, content: '', id: KR4b0002_CHANT_005-9a.10}
+  - {type: punctuation, offset: 2211, content: ，, id: KR4b0002_CHANT_005-bkkpn511}
+  - {type: 'tls:seg', offset: 2211, content: '', id: KR4b0002_CHANT_005-9a.11}
+  - {type: punctuation, offset: 2215, content: 。, id: KR4b0002_CHANT_005-bkkpn512}
+  - {type: 'tls:seg', offset: 2215, content: '', id: KR4b0002_CHANT_005-9a.12}
+  - {type: punctuation, offset: 2219, content: ，, id: KR4b0002_CHANT_005-bkkpn513}
+  - {type: 'tls:seg', offset: 2219, content: '', id: KR4b0002_CHANT_005-9a.13}
+  - {type: punctuation, offset: 2223, content: 。, id: KR4b0002_CHANT_005-bkkpn514}
+  - {type: 'tls:seg', offset: 2223, content: '', id: KR4b0002_CHANT_005-9a.14}
+  - {type: punctuation, offset: 2227, content: ，, id: KR4b0002_CHANT_005-bkkpn515}
+  - {type: 'tls:seg', offset: 2227, content: '', id: KR4b0002_CHANT_005-9a.15}
+  - {type: punctuation, offset: 2231, content: 。, id: KR4b0002_CHANT_005-bkkpn516}
+  - {type: 'tls:seg', offset: 2231, content: '', id: KR4b0002_CHANT_005-9a.16}
+  - {type: substitution, offset: 2231, original: 脩, replacement: 修, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0760}}
+  - {type: punctuation, offset: 2235, content: ，, id: KR4b0002_CHANT_005-bkkpn517}
+  - {type: 'tls:seg', offset: 2235, content: '', id: KR4b0002_CHANT_005-9a.17}
+  - {type: punctuation, offset: 2239, content: 。, id: KR4b0002_CHANT_005-bkkpn518}
+  - {type: 'tls:seg', offset: 2239, content: '', id: KR4b0002_CHANT_005-9a.18}
+  - {type: substitution, offset: 2241, original: 裵, replacement: 裴, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3405}}
+  - {type: punctuation, offset: 2243, content: ，, id: KR4b0002_CHANT_005-bkkpn519}
+  - {type: 'tls:seg', offset: 2243, content: '', id: KR4b0002_CHANT_005-9a.19}
+  - {type: punctuation, offset: 2247, content: 。, id: KR4b0002_CHANT_005-bkkpn520}
+  - {type: 'tls:seg', offset: 2247, content: '', id: KR4b0002_CHANT_005-9a.20}
+  - {type: punctuation, offset: 2251, content: ，, id: KR4b0002_CHANT_005-bkkpn521}
+  - {type: 'tls:seg', offset: 2251, content: '', id: KR4b0002_CHANT_005-9a.21}
+  - {type: punctuation, offset: 2255, content: ，, id: KR4b0002_CHANT_005-bkkpn522}
+  - {type: 'tls:seg', offset: 2255, content: '', id: KR4b0002_CHANT_005-9a.22}
+  - {type: punctuation, offset: 2259, content: ，, id: KR4b0002_CHANT_005-bkkpn523}
+  - {type: 'tls:seg', offset: 2259, content: '', id: KR4b0002_CHANT_005-9a.23}
+  - {type: punctuation, offset: 2263, content: 。, id: KR4b0002_CHANT_005-bkkpn524}
+  - {type: xml-element, offset: 2263, content: '', id: KR4b0002_CHANT_005-bkkxmlele28}
+  back: []
+hash: sha256:dbd091f134163b74b55c6902dafba9cc9166fe68bffbcec8c626e6e9c75cbf81

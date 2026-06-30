@@ -1,0 +1,212 @@
+canonical_identifier: bkk:krp/KR4b0002/v1
+canonical_location: https://kanripo.org/bkk/KR4b0002/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 蔡中郎集
+  identifiers:
+    krp: KR4b0002
+  tags:
+    tls-dates: dat05000
+    kr-categories: KR4b
+    tls-internal: swl
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0002.xml
+  edition:
+    short: bkk
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+- short: WYG
+  label: 【四庫全書・文淵閣】
+- short: krp
+assets:
+  parts:
+  - {seq: 1, filename: KR4b0002_001.yaml, hash: 'sha256:8adbf2ae335ae3e0b2e7a7cecc26f73daad29f367f4c4ffae76d304ea970b5bc'}
+  - {seq: 2, filename: KR4b0002_002.yaml, hash: 'sha256:9d015f580b6c5026df9bf80f844d32ad7e9dca7b5e9b368aff002c9db341859b'}
+  - {seq: 3, filename: KR4b0002_003.yaml, hash: 'sha256:3ecf7c9380f7043688e14928914ecf9aa7b6cd9465387aa65020e75e2cba18bb'}
+  - {seq: 4, filename: KR4b0002_004.yaml, hash: 'sha256:dc1a6123f114fbf7fcc22e9636a6e93c0475d86ffde07d3e90101d4b6e1cf6e5'}
+  - {seq: 5, filename: KR4b0002_005.yaml, hash: 'sha256:a6598c98a10de36297fc07281e87d42ab47a2d4da4ff77f0d4e990041509c145'}
+  - {seq: 6, filename: KR4b0002_006.yaml, hash: 'sha256:596a5af5c4bbc2c49128196c283a143041e9971c94b7c62a3f2b147d30dab1b1'}
+  - {seq: 7, filename: KR4b0002_007.yaml, hash: 'sha256:688b8da6e2a001fd754ad2e4e47cc8662719f3d88732a0fcc4e528c5e4adac4f'}
+  - {seq: 8, filename: KR4b0002_008.yaml, hash: 'sha256:c3d14f7d67b01bb75881619db980d4fd394be42d7c214f3762c8563b14d61a96'}
+  - {seq: 9, filename: KR4b0002_009.yaml, hash: 'sha256:2da98546f6b40715e78c4df05fff7b5afc3e1634193d68a0851f3e287b7b0b8e'}
+  - {seq: 10, filename: KR4b0002_010.yaml, hash: 'sha256:0d2f1d5eb284121d09eb2c6df73600c070eaeb2e673606b468113619b916d211'}
+  - {seq: 11, filename: KR4b0002_011.yaml, hash: 'sha256:7946e4c29284db879c53e3ea285e5cd597c661a281e1a8539670493cb7111421'}
+  - {seq: 12, filename: KR4b0002_012.yaml, hash: 'sha256:d3385978354bb99fa5bfec09afe1660a62ff33719056d23a9851cf175aeb80d1'}
+  - {seq: 13, filename: KR4b0002_013.yaml, hash: 'sha256:29235240abede02c27c57dea54431a4a1db6d305f39c53549ec467bc6064a54c'}
+  - {seq: 14, filename: KR4b0002_014.yaml, hash: 'sha256:44039084a0b2cfbe9af2ddfdf1a0f7b8a5b6f16c7b53e59cfeaa791cc1be4481'}
+  - {seq: 15, filename: KR4b0002_015.yaml, hash: 'sha256:a83d8ece02ed3d5e6bf62e483c95ef9721f83a957cd1664604ed09b0f59c5023'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4b0002_001.markers.yaml, hash: 'sha256:b3ce11496b4e90d96cf0937d34d8660fcfb31296b5d8560cd3f527f4682037a2'}
+  - {seq: 2, role: markers, filename: assets/KR4b0002_002.markers.yaml, hash: 'sha256:cd83e014d2b0cc18784761b30d16f61c8de7714baf4d48c6b4db33a60611370a'}
+  - {seq: 3, role: markers, filename: assets/KR4b0002_003.markers.yaml, hash: 'sha256:1329b4f818ebe03125775c002516a16d1f3f08d4691aab137679cd913840c318'}
+  - {seq: 4, role: markers, filename: assets/KR4b0002_004.markers.yaml, hash: 'sha256:5da82d2390231f0368760ef25a114a39b627e4b3c50417fca9fd5fe12acfbfe8'}
+  - {seq: 5, role: markers, filename: assets/KR4b0002_005.markers.yaml, hash: 'sha256:dbd091f134163b74b55c6902dafba9cc9166fe68bffbcec8c626e6e9c75cbf81'}
+  - {seq: 6, role: markers, filename: assets/KR4b0002_006.markers.yaml, hash: 'sha256:d5bd047e9d56ab3a537834998a3194bd4747afcf3604124b2d4dbbd2cf1b095f'}
+  - {seq: 7, role: markers, filename: assets/KR4b0002_007.markers.yaml, hash: 'sha256:eee45b80e38bcc2db7775e9505b5cd8ca311b39dc8afd7326affb87ba164e0ca'}
+  - {seq: 8, role: markers, filename: assets/KR4b0002_008.markers.yaml, hash: 'sha256:e0aba173853516cf7e95d7701491879e1cdc74867fc5ac0e95ffb78c478c83bc'}
+  - {seq: 9, role: markers, filename: assets/KR4b0002_009.markers.yaml, hash: 'sha256:dcf4bcaf65e12953e249cde5bb3697ea8a04ec50ae88ac543c7c5fc49e56f5d4'}
+  - {seq: 10, role: markers, filename: assets/KR4b0002_010.markers.yaml, hash: 'sha256:8f31b96535e584ba2896b656cbe03c13fb3f5edd61cb0f4e4901eda10e0538aa'}
+  - {seq: 11, role: markers, filename: assets/KR4b0002_011.markers.yaml, hash: 'sha256:d8f7ad150f8c5099e5b3f0c1ade7d8035385ee2ca87bb729a87dbf3106546a49'}
+  - {seq: 12, role: markers, filename: assets/KR4b0002_012.markers.yaml, hash: 'sha256:c2a8ad8b86b2ecf6a874388dd3ad7ff64703b03588314497cc362f2d4600d8e0'}
+  - {seq: 13, role: markers, filename: assets/KR4b0002_013.markers.yaml, hash: 'sha256:025d7856dd37ffa41b6776d75c3c3a8144fb5b6e8ade6a11523a8f1e15006bb7'}
+  - {seq: 14, role: markers, filename: assets/KR4b0002_014.markers.yaml, hash: 'sha256:17e0d3fbedf69fbd0d97cb91ddd25984908bdcb768774ed3bca7402d4f6debe4'}
+  - {seq: 15, role: markers, filename: assets/KR4b0002_015.markers.yaml, hash: 'sha256:6e659f2b1dcd949ebbd59d9e9d58bc4b23d6fcf87314b4575b551299bdbd0a8d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4b0002_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 4944
+  label: 蔡中郎集卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4b0002_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 4669
+  label: 蔡中郎集卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4b0002_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 4333
+  label: 蔡中郎集卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4b0002_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 4259
+  label: 蔡中郎集卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4b0002_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 2263
+  label: 蔡中郎集卷五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4b0002_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 2188
+  label: 蔡中郎集卷六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4b0002_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 5437
+  label: 蔡中郎集卷七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4b0002_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 2049
+  label: 蔡中郎集卷八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4b0002_CHANT_009-1a.1-h
+    span:
+    - body
+    - 0
+    - 3270
+  label: 蔡中郎集卷九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4b0002_CHANT_010-1a.1-h
+    span:
+    - body
+    - 0
+    - 3808
+  label: 蔡中郎集卷十
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR4b0002_CHANT_011-1a.1-h
+    span:
+    - body
+    - 0
+    - 4327
+  label: 蔡中郎集卷十一
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR4b0002_CHANT_012-1a.1-h
+    span:
+    - body
+    - 0
+    - 2400
+  label: 蔡中郎外集卷一
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR4b0002_CHANT_013-1a.1-h
+    span:
+    - body
+    - 0
+    - 3650
+  label: 蔡中郎外集卷二
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR4b0002_CHANT_014-1a.1-h
+    span:
+    - body
+    - 0
+    - 1776
+  label: 蔡中郎外集卷三
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR4b0002_CHANT_015-1a.1-h
+    span:
+    - body
+    - 0
+    - 9899
+  label: 蔡中郎外集卷四
+  type: section
+  level: 1
+hash: sha256:21d3f259efdc7ea659ebb95eb066a517c680f6856f0bd14d3d2b567c8ae27fb1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
