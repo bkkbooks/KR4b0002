@@ -11,5 +11,6 @@ markers:
   - {type: 'kr:newline', offset: 1, content: '
 
       ', id: KR4b0002_SBCK_003-bkkkrnewl2}
+  - {type: 'voice:problem', offset: 1, length: 0, id: KR4b0002_SBCK_003-bkkvprob1, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 1 with no matching '('}
   back: []
-hash: sha256:65ca79b2c0f2d3bf469e0d4cc49094951f985a805647823c1510baa969ee9653
+hash: sha256:90eb8a6203def016a1633abb766c386db13228511d5c4e8f24095fc1c73320ae

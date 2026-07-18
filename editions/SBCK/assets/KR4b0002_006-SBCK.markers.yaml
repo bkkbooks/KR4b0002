@@ -10,6 +10,7 @@ markers:
       ', id: KR4b0002_SBCK_006-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR4b0002_SBCK_006-front02}
   - {type: indent, offset: 0, content: 　　, id: KR4b0002_SBCK_006-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR4b0002_SBCK_006-bkkvprob1, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: 'kr:newline', offset: 3, content: '
 
       ', id: KR4b0002_SBCK_006-bkkkrnewl2}
@@ -11369,4 +11370,4 @@ markers:
 
       ', id: KR4b0002_SBCK_006-bkkkrnewl1655}
   back: []
-hash: sha256:38b8379aac27f6d239137aff3ad1051d8728bec3c64d0b0c932f5d3bfa9f7b9c
+hash: sha256:831e2edfbee5b87d36f1c47464087d5722c219ef8c26e57edb68e92735ccd7b0

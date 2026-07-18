@@ -19,6 +19,7 @@ markers:
   - {type: indent, offset: 4, content: 　　　　　　　, id: KR4b0002_krp_000-bkkind2}
   - {type: variant, offset: 4, length: 371, content: 别集類一漢提要臣等謹案蔡中郎集六巻漢蔡邕撰隋志載後漢左中郎將蔡邕集十二巻註曰梁有二十巻録一巻則其集至隋巳非完本舊唐志乃仍作二十巻當有官書佚脱而民間傳本未亡故復出也宋志著録僅十巻則又經散亡非其舊本矣此本為雍正中陳留所刋文與詩共得九十四首證以張溥百三家集刋本多寡增損互有出入巻首歐静序論姜伯淮劉鎮南碑斷非邕作以年月考之其説良是張本刪去劉碑不為無見然以伯淮為邕前輩宜有邕文遂改建安二年為熹平二年則近于武斷矣張本又載薦董卓表而陳留本無之其事范書不載或疑為後人贋作然劉克莊後村詩話已排詆此表與揚雄劇秦美新同稱則宋本寔有此文不自張本始載後漢諸史自袁范二家以外尚有謝承薛瑩張璠華嶠謝沈袁崧司馬彪諸家今皆散佚亦難以史所未載斷其事之必無或新本刋于陳留以桑梓之情欲為隱諱故削之以滅其迹歟乾隆四十五年十一月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀蔡中郎集原, SBCK: ''}
   - {type: punctuation, offset: 8, content: (, id: KR4b0002_krp_000-bkkpn1}
+  - {type: voice, offset: 8, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 9, content: /, id: KR4b0002_krp_000-bkkpn2}
   - {type: punctuation, offset: 9, content: ), id: KR4b0002_krp_000-bkkpn3}
   - {type: 'kr:newline', offset: 9, content: '
@@ -32,6 +33,7 @@ markers:
   - {type: line-break, offset: 11, content: '', id: KR4b0002_WYG_000-1a04}
   - {type: indent, offset: 11, content: 　　　　, id: KR4b0002_krp_000-bkkind4}
   - {type: punctuation, offset: 11, content: (, id: KR4b0002_krp_000-bkkpn4}
+  - {type: voice, offset: 11, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 12, content: /, id: KR4b0002_krp_000-bkkpn5}
   - {type: punctuation, offset: 12, content: ), id: KR4b0002_krp_000-bkkpn6}
   - {type: 'kr:newline', offset: 28, content: '
@@ -143,12 +145,15 @@ markers:
   - {type: line-break, offset: 349, content: '', id: KR4b0002_WYG_000-2a08}
   - {type: indent, offset: 349, content: 　　　　　　　, id: KR4b0002_krp_000-bkkind24}
   - {type: punctuation, offset: 352, content: (, id: KR4b0002_krp_000-bkkpn7}
+  - {type: voice, offset: 352, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 353, content: /, id: KR4b0002_krp_000-bkkpn8}
   - {type: punctuation, offset: 353, content: ), id: KR4b0002_krp_000-bkkpn9}
   - {type: punctuation, offset: 355, content: (, id: KR4b0002_krp_000-bkkpn10}
+  - {type: voice, offset: 355, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 356, content: /, id: KR4b0002_krp_000-bkkpn11}
   - {type: punctuation, offset: 356, content: ), id: KR4b0002_krp_000-bkkpn12}
   - {type: punctuation, offset: 359, content: (, id: KR4b0002_krp_000-bkkpn13}
+  - {type: voice, offset: 359, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 360, content: /, id: KR4b0002_krp_000-bkkpn14}
   - {type: punctuation, offset: 360, content: ), id: KR4b0002_krp_000-bkkpn15}
   - {type: 'kr:newline', offset: 363, content: '
@@ -163,6 +168,7 @@ markers:
   - {type: indent, offset: 364, content: 　, id: KR4b0002_krp_000-bkkind26}
   - {type: indent, offset: 365, content: 　, id: KR4b0002_krp_000-bkkind27}
   - {type: punctuation, offset: 366, content: (, id: KR4b0002_krp_000-bkkpn16}
+  - {type: voice, offset: 366, length: 1, name: note, id: n6}
   - {type: punctuation, offset: 367, content: /, id: KR4b0002_krp_000-bkkpn17}
   - {type: punctuation, offset: 367, content: ), id: KR4b0002_krp_000-bkkpn18}
   - {type: indent, offset: 368, content: 　, id: KR4b0002_krp_000-bkkind28}
@@ -600,4 +606,4 @@ markers:
   - {type: page-break, offset: 869, content: '', id: KR4b0002_SBCK_010-11a}
   - {type: page-break, offset: 869, content: '', id: KR4b0002_SBCK_010-11b}
   back: []
-hash: sha256:dc925369f044abb3cf13228e3c678bc89d5658ff3ea3af3846586b8939aee072
+hash: sha256:22e4ac2e5acf348cb6f7b39ecb82f4f3603834c0cd7f60da4854a52d80c77c30

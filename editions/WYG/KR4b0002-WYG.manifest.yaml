@@ -27,11 +27,11 @@ assets:
   - {seq: 5, filename: KR4b0002_005-WYG.yaml, hash: 'sha256:7b7e1859948bd2e613379b36abc3b2e526e116f7216c9158bbc6d12ed8bcaa63'}
   - {seq: 6, filename: KR4b0002_006-WYG.yaml, hash: 'sha256:28adc9f7911dd2c3160609c89a3aefff160ae98a644e84e8f506a32fba3cbf43'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4b0002_000-WYG.markers.yaml, hash: 'sha256:9ad168dbea3113040bd42bdf6fb755c583cf7b777ec91f4d51325b9c433aaa8a'}
-  - {seq: 1, role: markers, filename: assets/KR4b0002_001-WYG.markers.yaml, hash: 'sha256:a6f580f6817b5d752d68f600429af6bf4eb2293d001658bb000232c6fee75e04'}
+  - {seq: 0, role: markers, filename: assets/KR4b0002_000-WYG.markers.yaml, hash: 'sha256:2c068fca8282908854f29ac47132a7771b8fc5181b5ac265d2e1074b3c6d7102'}
+  - {seq: 1, role: markers, filename: assets/KR4b0002_001-WYG.markers.yaml, hash: 'sha256:378b2e59522f562068a3380467212b903813f158ab60883dd28645bead9ac430'}
   - {seq: 2, role: markers, filename: assets/KR4b0002_002-WYG.markers.yaml, hash: 'sha256:0fd2cec776484b00000ad58c106b4cd572d2ed4a87203cb8dc91ffd12e1a8855'}
   - {seq: 3, role: markers, filename: assets/KR4b0002_003-WYG.markers.yaml, hash: 'sha256:5448e92d3923c816d7330d221b6cf33acf31d3f1f9e3ddec8f726f350dd5cdf0'}
-  - {seq: 4, role: markers, filename: assets/KR4b0002_004-WYG.markers.yaml, hash: 'sha256:60b60850ceccc1b4ad49f18c9fea997030c7ca1bec448a477142ec170e11f193'}
+  - {seq: 4, role: markers, filename: assets/KR4b0002_004-WYG.markers.yaml, hash: 'sha256:486e250236376ec5bd24c79acc6fdf1a1128020b908adffb8ecdf607c1c9a4b5'}
   - {seq: 5, role: markers, filename: assets/KR4b0002_005-WYG.markers.yaml, hash: 'sha256:9512ce215f52b4a9705e95a143bc528f562fdc7bc0797221d784fcdaae4027ae'}
   - {seq: 6, role: markers, filename: assets/KR4b0002_006-WYG.markers.yaml, hash: 'sha256:adabdd3e8a20a7096d610e3e69c67c9bfa2cfdc556e90e1c4562fe71edabf1d1'}
 table_of_contents:
@@ -115,4 +115,4 @@ table_of_contents:
   label: 卷六
   type: section
   level: 1
-hash: sha256:69824a62cf0c73020befa401cacc56f44eee09dcda9a643ff12300f5cb9e84ab
+hash: sha256:0d67bc1fc3ee450d9d91505fb22fd9c4424c8b19046dd4f991e0380f0960d530

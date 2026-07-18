@@ -27,11 +27,11 @@ assets:
   - {seq: 5, filename: KR4b0002_005-krp.yaml, hash: 'sha256:1cf83353443e1adf1c2d444a553b107e116ee4b791f6cf79bba96ebc8d848b8d'}
   - {seq: 6, filename: KR4b0002_006-krp.yaml, hash: 'sha256:6b54af5f3144b371e6aff358ea4d7b82bb5878234607111ca290c5b36ee68308'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4b0002_000-krp.markers.yaml, hash: 'sha256:dc925369f044abb3cf13228e3c678bc89d5658ff3ea3af3846586b8939aee072'}
-  - {seq: 1, role: markers, filename: assets/KR4b0002_001-krp.markers.yaml, hash: 'sha256:9ffdf62d42ede905e527c067414128f37808fcdcca15a03404efc5fbe6ebdd17'}
+  - {seq: 0, role: markers, filename: assets/KR4b0002_000-krp.markers.yaml, hash: 'sha256:22e4ac2e5acf348cb6f7b39ecb82f4f3603834c0cd7f60da4854a52d80c77c30'}
+  - {seq: 1, role: markers, filename: assets/KR4b0002_001-krp.markers.yaml, hash: 'sha256:ab90dc9752d693c1e03b79f8cea4540cc9c4682eae36ad9c9b8100b7415766e9'}
   - {seq: 2, role: markers, filename: assets/KR4b0002_002-krp.markers.yaml, hash: 'sha256:b025eb221c0d4fcd24b593df73d4d6a5a17d270879e5fe9e5480ed6891675de6'}
   - {seq: 3, role: markers, filename: assets/KR4b0002_003-krp.markers.yaml, hash: 'sha256:536a9280b720f3560f72b4a68697400ab61b5c90655c46c8edef71853c8dad1c'}
-  - {seq: 4, role: markers, filename: assets/KR4b0002_004-krp.markers.yaml, hash: 'sha256:e2f8494f0ec4e535becb885990bc6e116f2e59411d9539b72551bca05357e913'}
+  - {seq: 4, role: markers, filename: assets/KR4b0002_004-krp.markers.yaml, hash: 'sha256:ba3725784e36a5d8a56492ec68c0ac9b3c4a4e3df6b830637c930e85061b1460'}
   - {seq: 5, role: markers, filename: assets/KR4b0002_005-krp.markers.yaml, hash: 'sha256:63736dd2f35e97e73e286ea279b3191efc646429ed76f56c356ab8ed906311fa'}
   - {seq: 6, role: markers, filename: assets/KR4b0002_006-krp.markers.yaml, hash: 'sha256:5630afad5abe4046f75950ec6ebc23a5487d24142274fa6899a5014fdf5546a7'}
 table_of_contents:
@@ -115,4 +115,4 @@ table_of_contents:
   label: 卷六
   type: section
   level: 1
-hash: sha256:88d28430fa2e3214527f4ea25ff02dce80445b8ec31d834dbd90ae1aadff595f
+hash: sha256:85b8fa0d8826005a466d279a59585a61dee49baf6ca868b39ae50fcb978bc504
